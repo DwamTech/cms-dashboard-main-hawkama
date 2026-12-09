@@ -1,0 +1,19 @@
+{
+  "version": "0.2.6",
+  "backend": {
+    "repository": "DwamTech/DwamCMS",
+    "commit": "1bcce6f61534c207a1b69000ab314ef3496d3d4a"
+  },
+  "dashboardBase": "147c0c7961c3e96492db6e71792d33128baa7485",
+  "registryHash": "8d7c91e158036377dd612cb74e7339d89d378bdaac309f696447b3212b19e73c",
+  "routesHash": "fb9204801e46ca12c7262f70397b5c957aa1b80f40993c01c1d9d133a10f6326",
+  "verification": {
+    "date": "2026-11-29",
+    "runtime": "contracts/runtime-evidence.json",
+    "coverage": "contracts/COVERAGE.md",
+    "usability": "checklists/USABILITY.md",
+    "procedure": "checklists/release-gate.md",
+    "featureSuites": "contracts/feature-suites-evidence.json",
+    "historicalPaymentBackend": "c97b89050a4e18172e9b5c0eaa4702138c8055da"
+  }
+}

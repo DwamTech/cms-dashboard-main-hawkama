@@ -1,0 +1,117 @@
+{
+  "public": [
+    {
+      "viewport": 1440,
+      "screen": "public-card",
+      "src": "http://127.0.0.1:8000/api/public/donation-project-media/1/file",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "viewport": 1440,
+      "screen": "public-card-refresh",
+      "src": "http://127.0.0.1:8000/api/public/donation-project-media/1/file",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "viewport": 1440,
+      "screen": "public-detail",
+      "src": "http://127.0.0.1:8000/api/public/donation-project-media/1/file",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "viewport": 1440,
+      "screen": "public-detail-refresh",
+      "src": "http://127.0.0.1:8000/api/public/donation-project-media/1/file",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "viewport": 390,
+      "screen": "public-card",
+      "src": "http://127.0.0.1:8000/api/public/donation-project-media/1/file",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "viewport": 390,
+      "screen": "public-card-refresh",
+      "src": "http://127.0.0.1:8000/api/public/donation-project-media/1/file",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "viewport": 390,
+      "screen": "public-detail",
+      "src": "http://127.0.0.1:8000/api/public/donation-project-media/1/file",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "viewport": 390,
+      "screen": "public-detail-refresh",
+      "src": "http://127.0.0.1:8000/api/public/donation-project-media/1/file",
+      "width": 1448,
+      "height": 1086
+    }
+  ],
+  "dashboard": [],
+  "network": [
+    {
+      "width": 1440,
+      "path": "http://127.0.0.1:8000/api/public/donation-project-media/1/file",
+      "status": 200,
+      "mime": "image/png"
+    },
+    {
+      "width": 1440,
+      "path": "http://127.0.0.1:8000/api/public/donation-project-media/1/file",
+      "status": 304
+    },
+    {
+      "width": 1440,
+      "path": "http://127.0.0.1:8000/api/public/donation-project-media/1/file",
+      "status": 304
+    },
+    {
+      "width": 1440,
+      "path": "http://127.0.0.1:8000/api/public/donation-project-media/1/file",
+      "status": 304
+    },
+    {
+      "width": 390,
+      "path": "http://127.0.0.1:8000/api/public/donation-project-media/1/file",
+      "status": 200,
+      "mime": "image/png"
+    },
+    {
+      "width": 390,
+      "path": "http://127.0.0.1:8000/api/public/donation-project-media/1/file",
+      "status": 304
+    },
+    {
+      "width": 390,
+      "path": "http://127.0.0.1:8000/api/public/donation-project-media/1/file",
+      "status": 304
+    },
+    {
+      "width": 390,
+      "path": "http://127.0.0.1:8000/api/public/donation-project-media/1/file",
+      "status": 304
+    }
+  ],
+  "errors": [],
+  "authenticatedDashboard": false,
+  "http": {
+    "url": "http://127.0.0.1:8000/api/public/donation-project-media/1/file",
+    "status": 200,
+    "mime": "image/png",
+    "cache": "max-age=0, must-revalidate, no-cache, private",
+    "bytes": 1573697,
+    "sha256": "8dba7d1c803540156c9865e398f4228786df78a04d848752dfee196ab0f6d041",
+    "pngSignature": "89504e470d0a1a0a"
+  },
+  "publicDenials": "unknown and forbidden-category locators 404; unauthenticated Admin/Gallery/BFF 401"
+}

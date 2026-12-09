@@ -1,0 +1,35 @@
+{
+  "topology": "Real Laravel + isolated SQLite; actual production Next builds",
+  "passed": false,
+  "checks": [
+    {
+      "width": 1440,
+      "case": "real login admin; HttpOnly/SameSite/Secure cookie accepted on loopback"
+    }
+  ],
+  "screenshots": [
+    {
+      "filename": "1440-category-created.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    }
+  ],
+  "requests": [
+    {
+      "width": 1440,
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "method": "POST",
+      "path": "/api/donations/categories",
+      "status": 201
+    }
+  ],
+  "page_errors": [],
+  "failure": {
+    "stage": "1440 project create",
+    "message": "locator.click: Error: strict mode violation: getByRole('option', { name: 'تصنيف اختبار التكامل', exact: true }) resolved to 2 elements:\n    1) <button type=\"button\" role=\"option\" aria-selected=\"false\" class=\"ui-select-option\" id=\"project-category-listbox-option-1\">…</button> aka locator('#project-category-listbox-option-1')\n    2) <button type=\"button\" role=\"option\" aria-selected=\"false\" class=\"ui-select-option\" id=\"project-category-listbox-option-2\">…</button> aka locator('#project-category-listbox-option-2')\n\nCall log:\n\u001b[2m  - waiting for getByRole('option', { name: 'تصنيف اختبار التكامل', exact: true })\u001b[22m\n"
+  }
+}

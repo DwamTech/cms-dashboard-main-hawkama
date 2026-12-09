@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "total_dissertations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "universities_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "specializations_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "total_dissertations",
+        "universities_count",
+        "specializations_count"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ]
+}

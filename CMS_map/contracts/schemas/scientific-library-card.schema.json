@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "slug": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "short_title": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "content_type": {
+      "type": "string"
+    },
+    "scientific_field": {
+      "type": "string"
+    },
+    "pages_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "cover_url": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "views_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "reader_available": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "id",
+    "slug",
+    "title",
+    "short_title",
+    "description",
+    "content_type",
+    "scientific_field",
+    "pages_count",
+    "cover_url",
+    "views_count",
+    "reader_available"
+  ]
+}

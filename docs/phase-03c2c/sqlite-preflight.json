@@ -1,0 +1,15 @@
+{
+  "driver": "sqlite",
+  "database": "C:\\Users\\Copy\\AppData\\Local\\Temp\\donations-03c2c-8saiWn\\exclusive.sqlite",
+  "new_empty_database_before_migration": true,
+  "environment": "testing",
+  "currency": "KWD",
+  "payments_enabled": false,
+  "paymob_enabled": false,
+  "mail": "array",
+  "account_count": 8,
+  "synthetic_donors": 2,
+  "synthetic_records": 3,
+  "app_class_snapshot": "C:\\Users\\Copy\\AppData\\Local\\Temp\\donations-03c2c-8saiWn\\backend\\app\\Models\\User.php",
+  "paymob_effective_confirmation": "financial-audit.json (payments.gateways.paymob.enabled)"
+}

@@ -1,0 +1,22 @@
+{
+  "backendCommit": "c97b89050a4e18172e9b5c0eaa4702138c8055da",
+  "origin": "https://github.com/DwamTech/DwamCMS/actions/runs/45927001109/job/140270654037",
+  "artifact": "donations-concurrency-junit",
+  "mode": "previously-accepted-mysql-with-fake-gateway",
+  "suiteTests": 82,
+  "suiteAssertions": 818,
+  "operationCases": [
+    {
+      "operation": "donation-checkout",
+      "class": "DonationCheckoutMySqlTest",
+      "case": "test_guest_checkout_requires_a_valid_donation_and_browser_bound_capability",
+      "assertions": 21
+    },
+    {
+      "operation": "donation-guest-payment",
+      "class": "DonationPaymentCreationMySqlTest",
+      "case": "test_guest_payment_capability_is_donation_and_browser_bound_then_consumed_after_creation",
+      "assertions": 17
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+.stack {
+  display: grid;
+  gap: var(--space-4);
+  min-inline-size: 0;
+}
+.filters,
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: var(--space-3);
+}
+.filters > div {
+  display: grid;
+  gap: var(--space-2);
+  min-inline-size: 0;
+  flex: 1 1 12rem;
+}
+.table {
+  inline-size: 100%;
+  border-collapse: collapse;
+}
+.table th,
+.table td {
+  text-align: start;
+  padding: var(--space-3);
+  border-block-end: 1px solid var(--color-border);
+  overflow-wrap: anywhere;
+}
+.table caption {
+  text-align: start;
+  padding: var(--space-3);
+}
+.table p {
+  margin-block: var(--space-2);
+}
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: var(--space-4);
+}
+.facts div {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+.facts dd {
+  margin: 0;
+  font-weight: 600;
+}
+.money {
+  direction: ltr;
+  white-space: nowrap;
+}
+@media (max-width: 500px) {
+  .money {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}

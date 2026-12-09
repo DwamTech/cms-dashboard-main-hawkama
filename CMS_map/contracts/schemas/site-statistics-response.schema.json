@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Site statistics response",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "count": {
+            "type": "integer"
+          },
+          "href": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "key",
+          "label",
+          "count",
+          "href"
+        ],
+        "additionalProperties": true
+      }
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "contract_version": {
+          "type": "integer"
+        },
+        "count": {
+          "type": "integer"
+        },
+        "generated_at": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "contract_version",
+        "count",
+        "generated_at"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "data",
+    "meta"
+  ],
+  "additionalProperties": true
+}

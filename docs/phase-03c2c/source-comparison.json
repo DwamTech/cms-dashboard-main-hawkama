@@ -1,0 +1,7 @@
+{
+  "source_files_compared": 3001,
+  "mismatches": [],
+  "backend_config_cache_in_original": false,
+  "snapshot_environment_files_loaded": false,
+  "snapshot_next_only_config_change": "Turbopack filesystem root includes existing dependency junctions; security headers unchanged"
+}

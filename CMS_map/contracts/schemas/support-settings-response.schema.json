@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Support settings response",
+  "type": "object",
+  "properties": {
+    "site_status": {
+      "type": "string"
+    },
+    "individual_support_enabled": {
+      "type": "boolean"
+    },
+    "institutional_support_enabled": {
+      "type": "boolean"
+    },
+    "module_articles_enabled": {
+      "type": "boolean"
+    },
+    "module_audios_enabled": {
+      "type": "boolean"
+    },
+    "module_listening_enabled": {
+      "type": "boolean"
+    },
+    "module_hadith_cards_enabled": {
+      "type": "boolean"
+    },
+    "module_visuals_enabled": {
+      "type": "boolean"
+    },
+    "module_galleries_enabled": {
+      "type": "boolean"
+    },
+    "module_library_enabled": {
+      "type": "boolean"
+    },
+    "module_dissertations_enabled": {
+      "type": "boolean"
+    },
+    "module_scientific_fatwas_enabled": {
+      "type": "boolean"
+    },
+    "module_scientific_videos_enabled": {
+      "type": "boolean"
+    },
+    "module_links_enabled": {
+      "type": "boolean"
+    },
+    "module_feedback_enabled": {
+      "type": "boolean"
+    },
+    "module_hadith_discussions_enabled": {
+      "type": "boolean"
+    },
+    "module_ijazat_enabled": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "site_status",
+    "individual_support_enabled",
+    "institutional_support_enabled",
+    "module_articles_enabled",
+    "module_audios_enabled",
+    "module_listening_enabled",
+    "module_hadith_cards_enabled",
+    "module_visuals_enabled",
+    "module_galleries_enabled",
+    "module_library_enabled",
+    "module_dissertations_enabled",
+    "module_scientific_fatwas_enabled",
+    "module_scientific_videos_enabled",
+    "module_links_enabled",
+    "module_feedback_enabled"
+  ],
+  "additionalProperties": true
+}

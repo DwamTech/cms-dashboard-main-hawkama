@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "otp": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^[0-9]{6}$",
+          "writeOnly": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "token": {
+      "anyOf": [
+        {
+          "type": "string",
+          "writeOnly": true
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "password": {
+      "type": "string",
+      "minLength": 8,
+      "writeOnly": true
+    },
+    "password_confirmation": {
+      "type": "string",
+      "minLength": 8,
+      "writeOnly": true
+    }
+  },
+  "required": [
+    "email",
+    "password",
+    "password_confirmation"
+  ],
+  "anyOf": [
+    {
+      "required": [
+        "otp"
+      ],
+      "properties": {
+        "otp": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "required": [
+        "token"
+      ],
+      "properties": {
+        "token": {
+          "type": "string"
+        }
+      }
+    }
+  ]
+}

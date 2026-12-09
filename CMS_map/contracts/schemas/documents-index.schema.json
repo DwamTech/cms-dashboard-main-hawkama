@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "current_page": {
+      "type": "integer"
+    },
+    "data": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "$ref": "governance-document.schema.json"
+          },
+          {
+            "$ref": "generic-document.schema.json"
+          }
+        ]
+      }
+    },
+    "first_page_url": {
+      "type": "string"
+    },
+    "from": {},
+    "last_page": {
+      "type": "integer"
+    },
+    "last_page_url": {
+      "type": "string"
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "url": {},
+          "label": {
+            "type": "string"
+          },
+          "page": {},
+          "active": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "url",
+          "label",
+          "page",
+          "active"
+        ],
+        "additionalProperties": true
+      }
+    },
+    "next_page_url": {},
+    "path": {
+      "type": "string"
+    },
+    "per_page": {
+      "type": "integer"
+    },
+    "prev_page_url": {},
+    "to": {},
+    "total": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "current_page",
+    "data",
+    "first_page_url",
+    "from",
+    "last_page",
+    "last_page_url",
+    "links",
+    "next_page_url",
+    "path",
+    "per_page",
+    "prev_page_url",
+    "to",
+    "total"
+  ],
+  "additionalProperties": true
+}

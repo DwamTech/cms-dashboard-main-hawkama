@@ -1,0 +1,679 @@
+{
+    "schema": 1,
+    "source": "config/dashboard_modules.php + config/dashboard_module_runtime.php + App\\Support\\DashboardModules",
+    "semantics": {
+        "missing_activation_setting": "runtime activation: legacy_config_key value when set, otherwise enabled",
+        "active": "desired switch AND required_schema present AND external_dependencies satisfied",
+        "public": "active AND public visibility setting (default true when unset)",
+        "support_intake": "active AND support_intake_setting == \"true\"; enabling a module never reopens intake"
+    },
+    "module_count": 35,
+    "modules": [
+        {
+            "key": "articles",
+            "activation_setting": "dashboard_module:articles",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_ARTICLES_ENABLED",
+            "legacy_dashboard_env_default": true,
+            "legacy_config_key": null,
+            "required_schema": {
+                "articles": [
+                    "is_pinned"
+                ],
+                "article_media": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [
+                {
+                    "scope": "articles",
+                    "setting": "dashboard_public:articles"
+                }
+            ],
+            "support_intake_setting": null,
+            "in_minimal_profile": true
+        },
+        {
+            "key": "activities",
+            "activation_setting": "dashboard_module:activities",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_ACTIVITIES_ENABLED",
+            "legacy_dashboard_env_default": true,
+            "legacy_config_key": null,
+            "required_schema": {
+                "articles": [],
+                "article_media": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "pages",
+            "activation_setting": "dashboard_module:pages",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_PAGES_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": "pages.enabled",
+            "required_schema": {
+                "pages": [
+                    "draft_revision_id",
+                    "published_revision_id"
+                ],
+                "page_revisions": [],
+                "page_media_assets": [],
+                "page_revision_media": [],
+                "page_preview_tokens": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": true
+        },
+        {
+            "key": "sections",
+            "activation_setting": "dashboard_module:sections",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_SECTIONS_ENABLED",
+            "legacy_dashboard_env_default": true,
+            "legacy_config_key": null,
+            "required_schema": {
+                "sections": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": true
+        },
+        {
+            "key": "governance",
+            "activation_setting": "dashboard_module:governance",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_GOVERNANCE_ENABLED",
+            "legacy_dashboard_env_default": true,
+            "legacy_config_key": null,
+            "required_schema": {
+                "books": [],
+                "documents": [],
+                "governance_pages": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "programs",
+            "activation_setting": "dashboard_module:programs",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_PROGRAMS_ENABLED",
+            "legacy_dashboard_env_default": true,
+            "legacy_config_key": null,
+            "required_schema": {
+                "books": [],
+                "section_pages": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "applications",
+            "activation_setting": "dashboard_module:applications",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_APPLICATIONS_ENABLED",
+            "legacy_dashboard_env_default": true,
+            "legacy_config_key": null,
+            "required_schema": {
+                "membership_applications": [],
+                "volunteer_applications": [],
+                "job_applications": [],
+                "guide_applications": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "supportIndividual",
+            "activation_setting": "dashboard_module:supportIndividual",
+            "legacy_dashboard_env": null,
+            "legacy_dashboard_env_default": true,
+            "legacy_config_key": null,
+            "required_schema": {
+                "individual_support_requests": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": "individual_support_enabled",
+            "in_minimal_profile": false
+        },
+        {
+            "key": "supportInstitutional",
+            "activation_setting": "dashboard_module:supportInstitutional",
+            "legacy_dashboard_env": null,
+            "legacy_dashboard_env_default": true,
+            "legacy_config_key": null,
+            "required_schema": {
+                "institutional_support_requests": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": "institutional_support_enabled",
+            "in_minimal_profile": false
+        },
+        {
+            "key": "feedback",
+            "activation_setting": "dashboard_module:feedback",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_FEEDBACK_ENABLED",
+            "legacy_dashboard_env_default": true,
+            "legacy_config_key": null,
+            "required_schema": {
+                "feedback_submissions": [
+                    "public_reply",
+                    "replied_at"
+                ]
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [
+                {
+                    "scope": "feedback",
+                    "setting": "dashboard_public:feedback"
+                }
+            ],
+            "support_intake_setting": null,
+            "in_minimal_profile": true
+        },
+        {
+            "key": "galleryMedia",
+            "activation_setting": "dashboard_module:galleryMedia",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_GALLERY_MEDIA_ENABLED",
+            "legacy_dashboard_env_default": true,
+            "legacy_config_key": null,
+            "required_schema": {
+                "galleries": [],
+                "gallery_images": [],
+                "gallery_media": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [
+                {
+                    "scope": "galleries",
+                    "setting": "dashboard_public:galleries"
+                }
+            ],
+            "support_intake_setting": null,
+            "in_minimal_profile": true
+        },
+        {
+            "key": "legacyVisuals",
+            "activation_setting": "dashboard_module:legacyVisuals",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_LEGACY_VISUALS_ENABLED",
+            "legacy_dashboard_env_default": true,
+            "legacy_config_key": null,
+            "required_schema": {
+                "visuals": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [
+                {
+                    "scope": "visuals",
+                    "setting": "dashboard_public:visuals"
+                }
+            ],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "library",
+            "activation_setting": "dashboard_module:library",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_LIBRARY_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": null,
+            "required_schema": {
+                "books": [],
+                "book_series": [],
+                "scientific_library_items": [],
+                "section_pages": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [
+                {
+                    "scope": "library",
+                    "setting": "dashboard_public:library"
+                }
+            ],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "dissertations",
+            "activation_setting": "dashboard_module:dissertations",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_DISSERTATIONS_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": null,
+            "required_schema": {
+                "dissertations": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [
+                {
+                    "scope": "dissertations",
+                    "setting": "dashboard_public:dissertations"
+                }
+            ],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "listening",
+            "activation_setting": "dashboard_module:listening",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_LISTENING_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": null,
+            "required_schema": {
+                "listening_series": [],
+                "listening_sessions": [],
+                "audios": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [
+                {
+                    "scope": "audios",
+                    "setting": "dashboard_public:audios"
+                },
+                {
+                    "scope": "listening",
+                    "setting": "dashboard_public:listening"
+                }
+            ],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "hadithCards",
+            "activation_setting": "dashboard_module:hadithCards",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_HADITH_CARDS_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": null,
+            "required_schema": {
+                "hadith_cards": [],
+                "hadith_card_projects": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [
+                {
+                    "scope": "hadith_cards",
+                    "setting": "dashboard_public:hadith_cards"
+                }
+            ],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "ijazat",
+            "activation_setting": "dashboard_module:ijazat",
+            "legacy_dashboard_env": null,
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": "dashboard_modules.ijazat_default",
+            "required_schema": {
+                "ijazat": [
+                    "published_at",
+                    "pdf_path",
+                    "video_path"
+                ]
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [
+                {
+                    "scope": "ijazat",
+                    "setting": "dashboard_public:ijazat"
+                }
+            ],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "hadithDiscussions",
+            "activation_setting": "dashboard_module:hadithDiscussions",
+            "legacy_dashboard_env": null,
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": "dashboard_modules.hadith_discussions_default",
+            "required_schema": {
+                "hadith_discussions": [
+                    "published_at",
+                    "pdf_path",
+                    "word_path"
+                ]
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [
+                {
+                    "scope": "hadith_discussions",
+                    "setting": "dashboard_public:hadith_discussions"
+                }
+            ],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "scientificFatwas",
+            "activation_setting": "dashboard_module:scientificFatwas",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_SCIENTIFIC_FATWAS_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": null,
+            "required_schema": {
+                "scientific_fatwa_items": [],
+                "scientific_fatwa_categories": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [
+                {
+                    "scope": "scientific_fatwas",
+                    "setting": "dashboard_public:scientific_fatwas"
+                }
+            ],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "scientificVideos",
+            "activation_setting": "dashboard_module:scientificVideos",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_SCIENTIFIC_VIDEOS_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": null,
+            "required_schema": {
+                "scientific_video_items": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [
+                {
+                    "scope": "scientific_videos",
+                    "setting": "dashboard_public:scientific_videos"
+                }
+            ],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "libraryIndexes",
+            "activation_setting": "dashboard_module:libraryIndexes",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_LIBRARY_INDEXES_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": null,
+            "required_schema": {
+                "library_index_golden_visits": [],
+                "library_index_guest_visits": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "librarySubjectIndexes",
+            "activation_setting": "dashboard_module:librarySubjectIndexes",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_LIBRARY_SUBJECT_INDEXES_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": "library_subject_indexes.enabled",
+            "required_schema": {
+                "library_subject_indexes": [
+                    "type",
+                    "pdf_path"
+                ],
+                "library_subject_index_items": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "libraryAlphaIndexes",
+            "activation_setting": "dashboard_module:libraryAlphaIndexes",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_LIBRARY_ALPHA_INDEXES_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": "library_subject_indexes.enabled",
+            "required_schema": {
+                "library_subject_indexes": [
+                    "type",
+                    "pdf_path"
+                ],
+                "library_subject_index_items": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "comments",
+            "activation_setting": "dashboard_module:comments",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_COMMENTS_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": "comments.enabled",
+            "required_schema": {
+                "public_content_comments": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "tourGuides",
+            "activation_setting": "dashboard_module:tourGuides",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_TOUR_GUIDES_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": "tour_guides.enabled",
+            "required_schema": {
+                "tour_guides": [],
+                "tour_requests": [],
+                "tour_request_status_logs": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "tourism",
+            "activation_setting": "dashboard_module:tourism",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_TOURISM_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": "tourism.enabled",
+            "required_schema": {
+                "tour_guides": [],
+                "tour_requests": [],
+                "guide_tours": [],
+                "guide_tour_slots": [],
+                "tour_packages": [],
+                "tour_package_slots": [],
+                "tour_bookings": [],
+                "tourism_past_trips": [],
+                "tourism_past_trip_media": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "donations",
+            "activation_setting": "dashboard_module:donations",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_DONATIONS_ENABLED",
+            "legacy_dashboard_env_default": true,
+            "legacy_config_key": "donations.enabled",
+            "required_schema": {
+                "donation_projects": [],
+                "donation_project_categories": [],
+                "donation_project_media": [],
+                "donations": [],
+                "donors": [],
+                "donation_project_updates": [],
+                "donation_receipts": [],
+                "donation_reservations": [],
+                "donation_ledger_entries": [],
+                "payments": [],
+                "payment_attempts": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "store",
+            "activation_setting": "dashboard_module:store",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_STORE_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": null,
+            "required_schema": {
+                "products": [],
+                "product_images": [],
+                "product_categories": [],
+                "product_category": [],
+                "product_variants": [],
+                "carts": [],
+                "cart_items": [],
+                "orders": [],
+                "order_items": [],
+                "invoices": [],
+                "coupons": [],
+                "return_requests": [],
+                "user_addresses": [],
+                "credit_notes": [],
+                "commerce_settings": [],
+                "delivery_zones": [],
+                "store_customer_notifications": [],
+                "store_password_reset_otps": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "bookings",
+            "activation_setting": "dashboard_module:bookings",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_BOOKINGS_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": null,
+            "required_schema": {
+                "bookings": [],
+                "booking_settings": [],
+                "booking_slots": [],
+                "availability_schedules": [],
+                "availability_exceptions": [],
+                "booking_status_logs": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "aiContent",
+            "activation_setting": "dashboard_module:aiContent",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_AI_CONTENT_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": "ai_content.enabled",
+            "required_schema": {
+                "ai_content_requests": []
+            },
+            "external_dependencies": [
+                "ai_content.provider.key",
+                "ai_content.provider.model"
+            ],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "aiImages",
+            "activation_setting": "dashboard_module:aiImages",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_AI_IMAGES_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": "ai_images.enabled",
+            "required_schema": {
+                "ai_image_requests": [],
+                "ai_image_variants": [],
+                "ai_image_presets": [],
+                "ai_image_request_audits": []
+            },
+            "external_dependencies": [
+                "ai_documents.openrouter_api_key"
+            ],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "aiDocuments",
+            "activation_setting": "dashboard_module:aiDocuments",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_AI_DOCUMENTS_ENABLED",
+            "legacy_dashboard_env_default": false,
+            "legacy_config_key": "ai_documents.enabled",
+            "required_schema": {
+                "books": [],
+                "ai_documents": [],
+                "ai_document_versions": [],
+                "ai_document_chunks": [
+                    "embedding"
+                ],
+                "ai_usage_records": [],
+                "ai_document_chat_requests": [],
+                "ai_conversations": [],
+                "ai_conversation_messages": [
+                    "client_message_id"
+                ]
+            },
+            "external_dependencies": [
+                "database:pgsql+pgvector",
+                "ai_documents (valid provider configuration)"
+            ],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "testimonials",
+            "activation_setting": "dashboard_module:testimonials",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_TESTIMONIALS_ENABLED",
+            "legacy_dashboard_env_default": null,
+            "legacy_config_key": null,
+            "required_schema": {
+                "articles": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": false
+        },
+        {
+            "key": "emailManagement",
+            "activation_setting": "dashboard_module:emailManagement",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_EMAIL_MANAGEMENT_ENABLED",
+            "legacy_dashboard_env_default": null,
+            "legacy_config_key": null,
+            "required_schema": {
+                "site_contacts": [
+                    "mail_url"
+                ]
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": true
+        },
+        {
+            "key": "facilityStats",
+            "activation_setting": "dashboard_module:facilityStats",
+            "legacy_dashboard_env": "DASHBOARD_MODULE_FACILITY_STATS_ENABLED",
+            "legacy_dashboard_env_default": true,
+            "legacy_config_key": null,
+            "required_schema": {
+                "site_statistics": []
+            },
+            "external_dependencies": [],
+            "public_visibility_scopes": [],
+            "support_intake_setting": null,
+            "in_minimal_profile": true
+        }
+    ]
+}

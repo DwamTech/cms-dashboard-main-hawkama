@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Site articles home",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "is_pinned": {
+            "type": "boolean"
+          },
+          "content_type": {
+            "enum": [
+              "news",
+              "testimonial",
+              "activity"
+            ]
+          },
+          "slug": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "excerpt": {
+            "type": "string"
+          },
+          "featured_image_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "date_label": {
+            "type": "string"
+          },
+          "reading_minutes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "reading_time_label": {
+            "type": "string"
+          },
+          "views_count": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "content_type",
+          "slug",
+          "title",
+          "category",
+          "excerpt",
+          "featured_image_url",
+          "date_label",
+          "reading_minutes",
+          "reading_time_label",
+          "views_count"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "articles_count": {
+          "type": "integer"
+        },
+        "categories_count": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "articles_count",
+        "categories_count"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "data",
+    "stats"
+  ],
+  "additionalProperties": false
+}

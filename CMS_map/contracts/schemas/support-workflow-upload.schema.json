@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "request_number": {
+      "type": "string"
+    },
+    "phone_number": {
+      "type": "string"
+    },
+    "type": {
+      "enum": [
+        "individual",
+        "institutional"
+      ]
+    },
+    "closure_receipt": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "binary",
+          "description": "PDF, JPG, JPEG or PNG"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "project_report": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "binary",
+          "description": "PDF, DOC or DOCX"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "support_letter_response": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "binary",
+          "description": "Institutional-only on Tourist Mecca; PDF, JPG, JPEG or PNG"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "request_number",
+    "phone_number",
+    "type"
+  ]
+}

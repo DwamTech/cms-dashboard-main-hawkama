@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hadith cards projects response",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "array",
+      "items": {
+        "$ref": "hadith-project-detail.schema.json#/properties/data"
+      }
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "projects_count": {
+          "type": "integer"
+        },
+        "cards_count": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "projects_count",
+        "cards_count"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "data",
+    "stats"
+  ],
+  "additionalProperties": true
+}

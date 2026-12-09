@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scientific library catalog response",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "array",
+      "items": {
+        "$ref": "scientific-library-card.schema.json"
+      }
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "additionalProperties": true
+}

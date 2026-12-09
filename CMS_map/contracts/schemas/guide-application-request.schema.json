@@ -1,0 +1,270 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 255
+    },
+    "national_id": {
+      "type": "string",
+      "pattern": "^[0-9]{10}$"
+    },
+    "birth_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Must be before today"
+    },
+    "gender": {
+      "enum": [
+        "male",
+        "female"
+      ]
+    },
+    "phone": {
+      "type": "string",
+      "pattern": "^\\+?[0-9]+$",
+      "description": "Tourist Mecca requires 05 followed by eight digits"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "maxLength": 255
+    },
+    "account_username": {
+      "type": "string",
+      "minLength": 4,
+      "maxLength": 50,
+      "pattern": "^[A-Za-z0-9._-]+$"
+    },
+    "password": {
+      "type": "string",
+      "minLength": 8,
+      "description": "Requires at least one letter and one number"
+    },
+    "password_confirmation": {
+      "type": "string",
+      "minLength": 8,
+      "description": "Must equal password"
+    },
+    "accepted_terms": {
+      "enum": [
+        true,
+        1,
+        "1",
+        "yes",
+        "on",
+        "true"
+      ]
+    },
+    "blood_type": {
+      "enum": [
+        "A+",
+        "A-",
+        "B+",
+        "B-",
+        "AB+",
+        "AB-",
+        "O+",
+        "O-"
+      ]
+    },
+    "education_level": {
+      "type": "string",
+      "maxLength": 255,
+      "description": "Tourist Mecca enum: high-school, diploma, bachelor, master, phd"
+    },
+    "academic_specialization": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "skills": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 3000
+    },
+    "languages": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 2000
+    },
+    "years_of_experience": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 80
+    },
+    "experience_field": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "experience_scope": {
+      "type": "string",
+      "maxLength": 3000
+    },
+    "previous_guiding_audience": {
+      "enum": [
+        "none",
+        "individual",
+        "group",
+        "company",
+        "campaign",
+        "all"
+      ]
+    },
+    "is_employed": {
+      "type": "boolean"
+    },
+    "current_work_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 255
+    },
+    "current_job": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 255
+    },
+    "affiliated_entity": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 255
+    },
+    "tour_guidance_scope": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "tour_routes": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 3000
+    },
+    "tours_count": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100000
+    },
+    "tour_scope": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 3000
+    },
+    "has_tour_guide_license": {
+      "type": "boolean"
+    },
+    "tour_guide_license_expires_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "cv": {
+      "type": "string",
+      "format": "binary",
+      "description": "PDF, DOC or DOCX, up to 10240 KiB"
+    },
+    "identity_image": {
+      "type": "string",
+      "format": "binary",
+      "description": "JPG, JPEG, PNG or WebP, up to 5120 KiB"
+    },
+    "personal_photo": {
+      "type": "string",
+      "format": "binary",
+      "description": "JPG, JPEG, PNG or WebP, up to 5120 KiB"
+    },
+    "tour_guide_license_file": {
+      "type": "string",
+      "format": "binary",
+      "description": "PDF, JPG, JPEG, PNG or WebP, up to 10240 KiB"
+    }
+  },
+  "required": [
+    "full_name",
+    "national_id",
+    "birth_date",
+    "gender",
+    "phone",
+    "email",
+    "account_username",
+    "password",
+    "password_confirmation",
+    "accepted_terms",
+    "blood_type",
+    "education_level",
+    "academic_specialization",
+    "skills",
+    "languages",
+    "years_of_experience",
+    "experience_field",
+    "experience_scope",
+    "previous_guiding_audience",
+    "is_employed",
+    "tour_guidance_scope",
+    "tour_routes",
+    "tours_count",
+    "tour_scope",
+    "has_tour_guide_license",
+    "cv",
+    "identity_image",
+    "personal_photo"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "is_employed": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "current_work_type",
+          "current_job",
+          "affiliated_entity"
+        ],
+        "properties": {
+          "current_work_type": {
+            "type": "string"
+          },
+          "current_job": {
+            "type": "string"
+          },
+          "affiliated_entity": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "has_tour_guide_license": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "tour_guide_license_file",
+          "tour_guide_license_expires_at"
+        ],
+        "properties": {
+          "tour_guide_license_expires_at": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      }
+    }
+  ]
+}

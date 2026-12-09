@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 150
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "maxLength": 190
+    },
+    "question": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 9500
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 255
+    },
+    "category_id": {
+      "type": "integer"
+    },
+    "category": {
+      "type": "string",
+      "maxLength": 180
+    },
+    "consent": {
+      "enum": [
+        true,
+        1,
+        "1",
+        "yes",
+        "on",
+        "true"
+      ]
+    }
+  },
+  "required": [
+    "name",
+    "email",
+    "question",
+    "title",
+    "consent"
+  ],
+  "additionalProperties": false,
+  "anyOf": [
+    {
+      "required": [
+        "category_id"
+      ]
+    },
+    {
+      "required": [
+        "category"
+      ]
+    }
+  ]
+}

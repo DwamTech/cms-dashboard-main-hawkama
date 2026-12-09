@@ -1,0 +1,148 @@
+.stack {
+  display: grid;
+  gap: var(--space-4);
+  min-inline-size: 0;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: var(--space-4);
+}
+.metric {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-5);
+}
+.metric strong {
+  font-size: 2rem;
+}
+.sectionHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-block-end: 1.25rem;
+}
+.sectionHeading h2 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+.sectionHeading p,
+.overviewNote {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  line-height: 1.9;
+}
+.campaignMetrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.campaignMetric {
+  padding: 1.25rem;
+  display: grid;
+  gap: 0.65rem;
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  background: #f7faf8;
+  min-inline-size: 0;
+}
+.campaignMetric strong {
+  font-size: 2rem;
+  line-height: 1.3;
+}
+.campaignMetric small {
+  line-height: 1.8;
+  color: var(--color-text-muted);
+}
+.active {
+  background: #edf7f1;
+  border-color: #b8d8c5;
+}
+.funded {
+  background: #edf5fb;
+  border-color: #bdd3e4;
+}
+.expired {
+  background: #fff6eb;
+  border-color: #e8ceac;
+}
+.lifecycleGrid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+.lifecycleItem {
+  display: grid;
+  gap: 0.6rem;
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+}
+.lifecycleItem:hover {
+  background: #f3f7f3;
+}
+.lifecycleItem strong {
+  font-size: 1.6rem;
+}
+.lifecycleItem small {
+  color: var(--color-text-muted);
+}
+.overviewNote {
+  margin-block: 1.25rem 0;
+  padding-block-start: 1rem;
+  border-block-start: 1px solid var(--color-border);
+}
+@media (max-width: 850px) {
+  .campaignMetrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .lifecycleGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 520px) {
+  .campaignMetrics {
+    grid-template-columns: 1fr;
+  }
+  .lifecycleGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: var(--space-4);
+}
+.filters label {
+  display: grid;
+  gap: var(--space-2);
+  flex: 1 1 12rem;
+}
+.table {
+  border-collapse: collapse;
+  inline-size: 100%;
+}
+.table th:first-child {
+  inline-size: 25%;
+}
+.table th,
+.table td {
+  text-align: start;
+  padding: var(--space-3);
+  border-block-end: 1px solid var(--color-border);
+  overflow-wrap: anywhere;
+}
+.money {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+}
+.pagination {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  align-items: center;
+}

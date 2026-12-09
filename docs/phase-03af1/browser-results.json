@@ -1,0 +1,616 @@
+{
+  "result": "PASS",
+  "observations": [
+    "desktop overview: visible Arabic content, no document overflow",
+    "desktop projects: visible Arabic content, no document overflow",
+    "Pagination requests page 2; filters submit a GET and reset page",
+    "empty: overview and projects states verified",
+    "unavailable: overview and projects states verified",
+    "Upstream 403 redirects to no-access; denied viewer hides menu and issues no project request",
+    "admin: both Donations routes authorized; known permission session metadata validates",
+    "mixed: both Donations routes authorized; known permission session metadata validates",
+    "category: both Donations routes denied; no module navigation or project reads",
+    "projectManager: both Donations routes denied; no module navigation or project reads",
+    "categoryManager: both Donations routes denied; no module navigation or project reads",
+    "denied: both Donations routes denied; no module navigation or project reads",
+    "mobile overview: visible Arabic content, no document overflow",
+    "mobile projects: visible Arabic content, no document overflow"
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": "?per_page=1"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": "?per_page=1&status=published"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": "?page=2"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": "?per_page=15&country_code=EG"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": "?per_page=1"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": "?per_page=1&status=published"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": "?per_page=1"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": "?per_page=1&status=published"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": "?per_page=1"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": "?per_page=1&status=published"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": "?per_page=1"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": "?per_page=1&status=published"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": "?per_page=1"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": "?per_page=1&status=published"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": ""
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": ""
+    }
+  ]
+}

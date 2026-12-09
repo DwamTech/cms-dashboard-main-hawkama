@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Site contact phones response",
+  "type": "object",
+  "properties": {
+    "support_phone": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "management_phone": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "backup_phone": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "whatsapp": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "support_phone",
+    "management_phone",
+    "backup_phone",
+    "whatsapp"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,229 @@
+{
+  "topology": "Real Laravel + isolated SQLite; actual production Next builds",
+  "passed": false,
+  "checks": [
+    {
+      "width": 1440,
+      "case": "real login admin; HttpOnly/SameSite/Secure cookie accepted on loopback"
+    },
+    {
+      "width": 1440,
+      "case": "real login admin; HttpOnly/SameSite/Secure cookie accepted on loopback"
+    },
+    {
+      "width": 1440,
+      "case": "real login admin; HttpOnly/SameSite/Secure cookie accepted on loopback"
+    },
+    {
+      "width": 1440,
+      "case": "real login donor; HttpOnly/SameSite/Secure cookie accepted on loopback"
+    }
+  ],
+  "screenshots": [
+    {
+      "filename": "1440-category-created.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-project-created.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-project-edited.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-publish.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-media-loaded.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-public-home.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-public-list.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-public-category.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-public-media.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-pause.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-public-paused.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-resume.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-public-resumed.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-records-exact.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-records-page2.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-records-utc.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-record-detail.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-donors.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-donor-detail.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-history.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-scoped-detail.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-records-exact.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-records-page2.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-records-utc.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-record-detail.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-donors.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-donor-detail.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-history.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-scoped-detail.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    },
+    {
+      "filename": "1440-scoped-cross-donor.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    }
+  ],
+  "requests": [
+    {
+      "width": 1440,
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "method": "POST",
+      "path": "/api/donations/categories",
+      "status": 201
+    },
+    {
+      "width": 1440,
+      "method": "POST",
+      "path": "/api/donations/projects",
+      "status": 201
+    },
+    {
+      "width": 1440,
+      "method": "PATCH",
+      "path": "/api/donations/projects/4",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "method": "POST",
+      "path": "/api/donations/projects/4/publish",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "method": "POST",
+      "path": "/api/donations/projects/4/media",
+      "status": 201
+    },
+    {
+      "width": 1440,
+      "method": "GET",
+      "path": "/api/donations/projects/4",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "method": "POST",
+      "path": "/api/donations/projects/4/media",
+      "status": 201
+    },
+    {
+      "width": 1440,
+      "method": "POST",
+      "path": "/api/donations/projects/4/pause",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "method": "POST",
+      "path": "/api/donations/projects/4/resume",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200
+    }
+  ],
+  "page_errors": [],
+  "failure": {
+    "stage": "1440 login donor",
+    "message": "page.goto: net::ERR_ABORTED at http://127.0.0.1:3381/dashboard/donations/donors\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3381/dashboard/donations/donors\", waiting until \"load\"\u001b[22m\n"
+  }
+}

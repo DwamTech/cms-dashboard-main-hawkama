@@ -1,0 +1,1 @@
+import{AuditView}from"@/features/tourism/presentation/audit-view";import{requireDashboardPermission}from"@/server/dal/app-auth-guards";export default async function Page(){await requireDashboardPermission("tourism.audit_logs.view");return <AuditView/>}

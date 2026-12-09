@@ -1,0 +1,1967 @@
+{
+  "result": "PASS",
+  "observations": [
+    "1440px: exact-string creation/201, duplicate reference, target precision, category page2, immutable reference, unchanged inactive category/target omission, target financial restriction, all five lifecycle actions/confirmations/duplicate locks, expired publication window, unresolved reservations, stale transition, viewer, manage-only, category permission, denied/empty/unavailable/missing; no document overflow or page errors",
+    "390px: exact-string creation/201, duplicate reference, target precision, category page2, immutable reference, unchanged inactive category/target omission, target financial restriction, all five lifecycle actions/confirmations/duplicate locks, expired publication window, unresolved reservations, stale transition, viewer, manage-only, category permission, denied/empty/unavailable/missing; no document overflow or page errors",
+    "Unconfigured server currency: disabled creation and direct BFF POST503 without upstream mutation"
+  ],
+  "screenshots": [
+    "1440-target-validation.png",
+    "1440-reference-validation.png",
+    "1440-create-confirmed.png",
+    "1440-detail.png",
+    "1440-edit-hydrated.png",
+    "1440-edit-funding-cairo.png",
+    "1440-target-immutable-422.png",
+    "1440-publish-rejected-confirmation.png",
+    "1440-publish-422.png",
+    "1440-publish-confirmation.png",
+    "1440-pause-confirmation.png",
+    "1440-resume-confirmation.png",
+    "1440-close-reservations-confirmation.png",
+    "1440-reservation-conflict.png",
+    "1440-close-confirmation.png",
+    "1440-archive-confirmation.png",
+    "1440-archived.png",
+    "1440-stale-transition.png",
+    "1440-viewer-detail.png",
+    "1440-no-category-permission.png",
+    "1440-manage-only-create.png",
+    "1440-denied.png",
+    "1440-empty-list.png",
+    "1440-unavailable.png",
+    "1440-missing.png",
+    "390-target-validation.png",
+    "390-reference-validation.png",
+    "390-create-confirmed.png",
+    "390-detail.png",
+    "390-edit-hydrated.png",
+    "390-edit-funding-cairo.png",
+    "390-target-immutable-422.png",
+    "390-publish-rejected-confirmation.png",
+    "390-publish-422.png",
+    "390-publish-confirmation.png",
+    "390-pause-confirmation.png",
+    "390-resume-confirmation.png",
+    "390-close-reservations-confirmation.png",
+    "390-reservation-conflict.png",
+    "390-close-confirmation.png",
+    "390-archive-confirmation.png",
+    "390-archived.png",
+    "390-stale-transition.png",
+    "390-viewer-detail.png",
+    "390-no-category-permission.png",
+    "390-manage-only-create.png",
+    "390-denied.png",
+    "390-empty-list.png",
+    "390-unavailable.png",
+    "390-missing.png",
+    "390-unverified-currency.png"
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=2&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "query": "",
+      "persona": "admin",
+      "body": {
+        "title": "مشروع جديد للاختبار",
+        "short_description": null,
+        "description": null,
+        "country_code": null,
+        "beneficiary_count": null,
+        "donation_project_category_id": null,
+        "target_amount": "12.34",
+        "acceptance_starts_at": null,
+        "acceptance_ends_at": null,
+        "reference": "PRJ-1"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "query": "",
+      "persona": "admin",
+      "body": {
+        "title": "مشروع جديد للاختبار",
+        "short_description": null,
+        "description": null,
+        "country_code": null,
+        "beneficiary_count": null,
+        "donation_project_category_id": 101,
+        "target_amount": "12.34",
+        "acceptance_starts_at": "2026-11-01T10:00:00.000Z",
+        "acceptance_ends_at": "2027-11-01T10:00:00.000Z",
+        "reference": "NEW-1440"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=2&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=2&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin",
+      "body": {
+        "title": "عنوان بعد التعديل",
+        "short_description": "مشروع اصطناعي للاختبار",
+        "description": "وصف تجريبي طويل\nلا يحتوي على بيانات حقيقية.",
+        "country_code": "EG",
+        "beneficiary_count": 100
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=2&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin",
+      "body": {
+        "title": "عنوان بعد التعديل",
+        "short_description": "مشروع اصطناعي للاختبار",
+        "description": "وصف تجريبي طويل\nلا يحتوي على بيانات حقيقية.",
+        "country_code": "EG",
+        "beneficiary_count": 100,
+        "target_amount": "999.99"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/publish",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/publish",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/pause",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/resume",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/close",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/close",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/archive",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/publish",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "noCategories"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "noCategories"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "noCategories"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "query": "",
+      "persona": "writeOnly",
+      "body": {
+        "title": "إنشاء دون عرض",
+        "short_description": null,
+        "description": null,
+        "country_code": null,
+        "beneficiary_count": null,
+        "target_amount": "2.00",
+        "acceptance_starts_at": null,
+        "acceptance_ends_at": null,
+        "reference": "WRITE-1440"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "categories"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "categories"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "categories"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "categories"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "categories"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/999",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=2&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "query": "",
+      "persona": "admin",
+      "body": {
+        "title": "مشروع جديد للاختبار",
+        "short_description": null,
+        "description": null,
+        "country_code": null,
+        "beneficiary_count": null,
+        "donation_project_category_id": null,
+        "target_amount": "12.34",
+        "acceptance_starts_at": null,
+        "acceptance_ends_at": null,
+        "reference": "PRJ-1"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "query": "",
+      "persona": "admin",
+      "body": {
+        "title": "مشروع جديد للاختبار",
+        "short_description": null,
+        "description": null,
+        "country_code": null,
+        "beneficiary_count": null,
+        "donation_project_category_id": 101,
+        "target_amount": "12.34",
+        "acceptance_starts_at": "2026-11-01T10:00:00.000Z",
+        "acceptance_ends_at": "2027-11-01T10:00:00.000Z",
+        "reference": "NEW-390"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=2&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=2&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin",
+      "body": {
+        "title": "عنوان بعد التعديل",
+        "short_description": "مشروع اصطناعي للاختبار",
+        "description": "وصف تجريبي طويل\nلا يحتوي على بيانات حقيقية.",
+        "country_code": "EG",
+        "beneficiary_count": 100
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=2&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin",
+      "body": {
+        "title": "عنوان بعد التعديل",
+        "short_description": "مشروع اصطناعي للاختبار",
+        "description": "وصف تجريبي طويل\nلا يحتوي على بيانات حقيقية.",
+        "country_code": "EG",
+        "beneficiary_count": 100,
+        "target_amount": "999.99"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/publish",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/publish",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/pause",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/resume",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/close",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/close",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/archive",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/publish",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "noCategories"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "noCategories"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "noCategories"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "query": "",
+      "persona": "writeOnly",
+      "body": {
+        "title": "إنشاء دون عرض",
+        "short_description": null,
+        "description": null,
+        "country_code": null,
+        "beneficiary_count": null,
+        "target_amount": "2.00",
+        "acceptance_starts_at": null,
+        "acceptance_ends_at": null,
+        "reference": "WRITE-390"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "categories"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "categories"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "categories"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "categories"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "categories"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/999",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    }
+  ]
+}

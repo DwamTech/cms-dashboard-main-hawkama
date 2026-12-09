@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const before = JSON.parse(fs.readFileSync(new URL('./baseline-tests.json', import.meta.url)));
+const after = JSON.parse(fs.readFileSync(new URL('./full-tests.json', import.meta.url)));
+const names = report => report.testResults.flatMap(file => file.assertionResults.map(test => ({ file: file.name.replaceAll('\\', '/'), name: test.fullName, status: test.status })));
+const baseline = names(before), current = names(after);
+const missing = baseline.filter(test => !current.some(item => item.file === test.file && item.name === test.name && item.status === 'passed'));
+const report = { baseline: { tests: baseline.length, passed: before.numPassedTests, files: before.testResults.length }, final: { tests: after.numTotalTests, passed: after.numPassedTests, failed: after.numFailedTests, files: after.testResults.length }, newRecordTests: current.filter(test => test.file.includes('/records/')).length, removedOrFailingOriginalNames: missing };
+fs.writeFileSync(new URL('./test-results.json', import.meta.url), JSON.stringify(report, null, 2));
+console.log(JSON.stringify(report));
+if (missing.length || after.numFailedTests || baseline.length !== 1494) process.exitCode = 1;

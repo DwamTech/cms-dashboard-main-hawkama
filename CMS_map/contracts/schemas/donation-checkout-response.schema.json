@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Donation checkout response",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "properties": {
+        "checkout_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "expires_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "expiry_source": {
+          "const": "local_redirect_deadline"
+        }
+      },
+      "required": [
+        "checkout_url",
+        "expires_at",
+        "expiry_source"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "additionalProperties": false
+}

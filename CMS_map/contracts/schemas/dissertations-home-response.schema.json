@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dissertations home response",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "array",
+      "items": {
+        "$ref": "dissertation-card.schema.json"
+      }
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "total_dissertations": {
+          "type": "integer"
+        },
+        "universities_count": {
+          "type": "integer"
+        },
+        "specializations_count": {
+          "type": "integer"
+        },
+        "supervised_count": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "total_dissertations",
+        "universities_count",
+        "specializations_count",
+        "supervised_count"
+      ],
+      "additionalProperties": true
+    },
+    "specializations": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "data",
+    "stats",
+    "specializations"
+  ],
+  "additionalProperties": true
+}

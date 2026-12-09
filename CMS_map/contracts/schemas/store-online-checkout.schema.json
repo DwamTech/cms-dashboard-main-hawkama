@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "payment_id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "attempt_id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "processing",
+            "succeeded",
+            "failed",
+            "cancelled",
+            "expired",
+            "requires_review"
+          ]
+        },
+        "checkout_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "expires_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "payment_id",
+        "attempt_id",
+        "status",
+        "checkout_url",
+        "expires_at"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ]
+}

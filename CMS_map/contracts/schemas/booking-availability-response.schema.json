@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Booking availability response",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "array"
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "booking_enabled": {
+          "type": "boolean"
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "booking_enabled"
+      ],
+      "additionalProperties": true
+    },
+    "message": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "data",
+    "meta"
+  ],
+  "additionalProperties": false
+}

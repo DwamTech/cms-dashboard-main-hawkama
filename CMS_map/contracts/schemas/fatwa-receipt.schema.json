@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "success": {
+      "const": true
+    },
+    "message": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "reference_number": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "new",
+            "answered",
+            "archived"
+          ]
+        },
+        "status_label": {
+          "type": "string"
+        },
+        "category_id": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "category": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "reference_number",
+        "status",
+        "status_label",
+        "category_id",
+        "category"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "success",
+    "message",
+    "data"
+  ],
+  "additionalProperties": false
+}

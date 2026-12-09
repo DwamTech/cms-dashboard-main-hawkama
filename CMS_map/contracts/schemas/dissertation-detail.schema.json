@@ -1,0 +1,200 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "slug": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "researcher_name": {
+          "type": "string"
+        },
+        "university": {
+          "type": "string"
+        },
+        "specialization": {
+          "type": "string"
+        },
+        "participation_type": {
+          "type": "string"
+        },
+        "degree": {
+          "type": "string"
+        },
+        "college": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "abstract": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "views_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "participation_description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_type": {
+          "enum": [
+            "file",
+            "link",
+            "embed",
+            null
+          ]
+        },
+        "file_path": {
+          "type": "null"
+        },
+        "has_file": {
+          "type": "boolean"
+        },
+        "file_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_link": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "is_published": {
+          "type": "boolean"
+        },
+        "status": {
+          "enum": [
+            "published"
+          ]
+        },
+        "published_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "created_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "updated_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "slug",
+        "title",
+        "researcher_name",
+        "university",
+        "specialization",
+        "participation_type",
+        "degree",
+        "college",
+        "year",
+        "abstract",
+        "views_count",
+        "participation_description",
+        "source_type",
+        "file_path",
+        "has_file",
+        "file_url",
+        "source_link",
+        "keywords",
+        "is_published",
+        "status",
+        "published_at",
+        "created_at",
+        "updated_at"
+      ]
+    },
+    "related_dissertations": {
+      "type": "array",
+      "items": {
+        "$ref": "dissertation-card.schema.json"
+      }
+    }
+  },
+  "required": [
+    "data",
+    "related_dissertations"
+  ]
+}

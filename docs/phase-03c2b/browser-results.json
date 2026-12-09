@@ -1,0 +1,2807 @@
+{
+  "result": "PASS",
+  "observations": [
+    "1440px: global list, all donation/reservation filter states, exact reference/currency and UTC boundaries, keyboard/filter pagination, exact large id/EGP/KWD/BHD/JPY, general/unavailable project/null date/long Arabic reference, independent donor links including unsafe donor id omission, scoped child lookup and cross-parent404, independent grants/no unauthorized reads, expired/missing session,404/422/403/503/malformed, empty/out-of-range/conflicting filters, private no-store/noindex/no-referrer, no private app storage, no overflow/page errors, all upstream requests GET",
+    "390px: global list, all donation/reservation filter states, exact reference/currency and UTC boundaries, keyboard/filter pagination, exact large id/EGP/KWD/BHD/JPY, general/unavailable project/null date/long Arabic reference, independent donor links including unsafe donor id omission, scoped child lookup and cross-parent404, independent grants/no unauthorized reads, expired/missing session,404/422/403/503/malformed, empty/out-of-range/conflicting filters, private no-store/noindex/no-referrer, no private app storage, no overflow/page errors, all upstream requests GET"
+  ],
+  "screenshots": [
+    "1440-admin-filters.png",
+    "1440-list-large-amount.png",
+    "1440-status-initiated.png",
+    "1440-status-confirmed.png",
+    "1440-status-cancelled.png",
+    "1440-currency-reference.png",
+    "1440-utc-guidance.png",
+    "1440-keyboard-pagination.png",
+    "1440-detail-large-id.png",
+    "1440-donor-link.png",
+    "1440-general-detail.png",
+    "1440-missing-project-date.png",
+    "1440-long-arabic-reference.png",
+    "1440-unsafe-donor-link-omitted.png",
+    "1440-donation-view-only.png",
+    "1440-scoped-detail.png",
+    "1440-cross-donor-404.png",
+    "1440-forbidden-actor.png",
+    "1440-expired-session.png",
+    "1440-missing-record.png",
+    "1440-duplicate-query.png",
+    "1440-invalid-date-pair.png",
+    "1440-out-of-range.png",
+    "1440-empty.png",
+    "1440-rejected.png",
+    "1440-unavailable.png",
+    "1440-malformed.png",
+    "390-admin-filters.png",
+    "390-list-large-amount.png",
+    "390-status-initiated.png",
+    "390-status-confirmed.png",
+    "390-status-cancelled.png",
+    "390-currency-reference.png",
+    "390-utc-guidance.png",
+    "390-keyboard-pagination.png",
+    "390-detail-large-id.png",
+    "390-donor-link.png",
+    "390-general-detail.png",
+    "390-missing-project-date.png",
+    "390-long-arabic-reference.png",
+    "390-unsafe-donor-link-omitted.png",
+    "390-donation-view-only.png",
+    "390-scoped-detail.png",
+    "390-cross-donor-404.png",
+    "390-forbidden-actor.png",
+    "390-expired-session.png",
+    "390-missing-record.png",
+    "390-duplicate-query.png",
+    "390-invalid-date-pair.png",
+    "390-out-of-range.png",
+    "390-empty.png",
+    "390-rejected.png",
+    "390-unavailable.png",
+    "390-malformed.png"
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?per_page=15&status=initiated",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?per_page=15&status=confirmed",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?per_page=15&status=cancelled",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?reservation_state=none",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?reservation_state=active",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?reservation_state=converted",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?reservation_state=released",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?per_page=15&currency=KWD&reference=DON-GENERAL",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?date_from=2026-10-24&date_to=2026-10-24",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?per_page=1&currency=EGP",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?page=2&per_page=1&currency=EGP",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations/9007199254740993",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations/2",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations/3",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations/4",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations/5",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "recordOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "recordOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "recordOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "recordOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "recordOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "recordOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "recordOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations/9007199254740993",
+      "query": "",
+      "persona": "recordOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donors/42",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donors/42/contributions",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donors/42",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donors/42/contributions/9007199254740993",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donors/99",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donors/99/contributions/9007199254740993",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "expired"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "expired"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "expired"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations/999",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?page=999&per_page=1",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?per_page=15&status=initiated",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?per_page=15&status=confirmed",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?per_page=15&status=cancelled",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?reservation_state=none",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?reservation_state=active",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?reservation_state=converted",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?reservation_state=released",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?per_page=15&currency=KWD&reference=DON-GENERAL",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?date_from=2026-10-24&date_to=2026-10-24",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?per_page=1&currency=EGP",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?page=2&per_page=1&currency=EGP",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations/9007199254740993",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations/2",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations/3",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations/4",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations/5",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "recordOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "recordOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "recordOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "recordOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "recordOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "recordOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "recordOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations/9007199254740993",
+      "query": "",
+      "persona": "recordOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donors/42",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donors/42/contributions",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donors/42",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donors/42/contributions/9007199254740993",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donors/99",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donors/99/contributions/9007199254740993",
+      "query": "",
+      "persona": "both"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "donorOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "projectOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manageOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "reconciliationOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "expired"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "expired"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "expired"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations/999",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "?page=999&per_page=1",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    }
+  ]
+}

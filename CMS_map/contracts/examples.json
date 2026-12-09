@@ -1,0 +1,5191 @@
+{
+  "message-response.schema.json": {
+    "message": "Resource unavailable."
+  },
+  "validation-response.schema.json": {
+    "message": "Validation failed.",
+    "errors": {
+      "field": [
+        "A value is required."
+      ]
+    }
+  },
+  "site-identity-response.schema.json": {
+    "data": {
+      "name": {
+        "ar": "مؤسسة تجريبية",
+        "en": "Synthetic Org"
+      },
+      "description": {
+        "ar": "وصف تجريبي",
+        "en": null
+      },
+      "logo_url": "https://cms.example.test/storage/site-identity/logo/example.webp",
+      "logo_dark_url": "https://cms.example.test/storage/site-identity/logo_dark/example.webp",
+      "favicon_url": "https://cms.example.test/storage/site-identity/favicon/example.png",
+      "colors": {
+        "primary": "#7A1F5C",
+        "secondary": "#E0A33B"
+      },
+      "source": "cms"
+    }
+  },
+  "site-contact-response.schema.json": {
+    "social": {
+      "youtube": "https://www.youtube.com/@exampleorg",
+      "twitter": null,
+      "facebook": null,
+      "snapchat": null,
+      "instagram": null,
+      "tiktok": null,
+      "linkedin": null,
+      "telegram": "https://t.me/example_news",
+      "threads": null,
+      "whatsapp_channel": null
+    },
+    "telegram_channels": [
+      {
+        "url": "https://t.me/example_news",
+        "label": "الأخبار"
+      },
+      {
+        "url": "https://t.me/example_lessons",
+        "label": null
+      }
+    ],
+    "phones": {
+      "support_phone": "+966500000001",
+      "management_phone": null,
+      "backup_phone": null,
+      "whatsapp": null
+    },
+    "business_details": {
+      "address": null,
+      "commercial_register": null,
+      "email": "info@example.test",
+      "map_url": "https://maps.app.goo.gl/example"
+    }
+  },
+  "site-contact-social-response.schema.json": {
+    "youtube": "https://www.youtube.com/@exampleorg",
+    "twitter": null,
+    "facebook": null,
+    "snapchat": null,
+    "instagram": null,
+    "tiktok": null,
+    "linkedin": null,
+    "telegram": "https://t.me/example_news",
+    "threads": null,
+    "whatsapp_channel": null
+  },
+  "site-contact-phones-response.schema.json": {
+    "support_phone": "+966500000001",
+    "management_phone": null,
+    "backup_phone": null,
+    "whatsapp": null
+  },
+  "site-contact-business-response.schema.json": {
+    "address": null,
+    "commercial_register": null,
+    "email": "info@example.test",
+    "map_url": "https://maps.app.goo.gl/example"
+  },
+  "dashboard-modules-response.schema.json": {
+    "modules": {
+      "articles": true,
+      "activities": true,
+      "pages": true,
+      "sections": true,
+      "governance": true,
+      "programs": true,
+      "applications": true,
+      "supportIndividual": true,
+      "supportInstitutional": true,
+      "feedback": true,
+      "galleryMedia": true,
+      "legacyVisuals": true,
+      "library": true,
+      "dissertations": true,
+      "listening": true,
+      "hadithCards": true,
+      "scientificFatwas": true,
+      "scientificVideos": true,
+      "libraryIndexes": true,
+      "librarySubjectIndexes": true,
+      "libraryAlphaIndexes": true,
+      "comments": true,
+      "tourGuides": true,
+      "tourism": true,
+      "donations": true,
+      "store": true,
+      "bookings": true,
+      "aiContent": false,
+      "aiImages": false,
+      "aiDocuments": false,
+      "testimonials": true,
+      "emailManagement": true,
+      "facilityStats": true
+    },
+    "unavailable": {
+      "aiContent": "ai_provider_configuration_required",
+      "aiImages": "ai_provider_configuration_required",
+      "aiDocuments": "pgvector_required"
+    },
+    "runtime_managed": true
+  },
+  "site-status-response.schema.json": {
+    "status": "open"
+  },
+  "support-availability-response.schema.json": {
+    "data": {
+      "individuals_enabled": true,
+      "institutions_enabled": true
+    }
+  },
+  "system-content-response.schema.json": {
+    "key": "about_waqf",
+    "content": "",
+    "exists": false
+  },
+  "site-statistics-response.schema.json": {
+    "data": [
+      {
+        "key": "articles",
+        "label": "المقالات",
+        "count": 0,
+        "href": "/articles"
+      },
+      {
+        "key": "scientific_fatwas",
+        "label": "الأسئلة والأجوبة",
+        "count": 0,
+        "href": "/fatwas"
+      },
+      {
+        "key": "scientific_videos",
+        "label": "المقاطع المرئية",
+        "count": 0,
+        "href": "/videos"
+      },
+      {
+        "key": "library",
+        "label": "المصنفات الرقمية",
+        "count": 0,
+        "href": "/library"
+      },
+      {
+        "key": "listening",
+        "label": "مجالس السماع",
+        "count": 0,
+        "href": "/listening"
+      },
+      {
+        "key": "dissertations",
+        "label": "الرسائل العلمية",
+        "count": 0,
+        "href": "/dissertations"
+      }
+    ],
+    "meta": {
+      "contract_version": 1,
+      "count": 6,
+      "generated_at": "2026-11-27T02:47:34.847609Z"
+    }
+  },
+  "library-navigation-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "name": "الحوكمة",
+        "slug": "governance",
+        "description": "وثائق وكتب الحوكمة واللوائح والمحاضر الرسمية.",
+        "children": [
+          {
+            "id": 2,
+            "name": "أعضاء الجمعية العمومية",
+            "slug": "governance-general-members",
+            "description": null,
+            "books_count": 0
+          },
+          {
+            "id": 3,
+            "name": "أعضاء مجلس الإدارة",
+            "slug": "governance-board-members",
+            "description": null,
+            "books_count": 0
+          },
+          {
+            "id": 4,
+            "name": "التقارير",
+            "slug": "governance-reports",
+            "description": null,
+            "books_count": 0
+          },
+          {
+            "id": 5,
+            "name": "الشهادة المصرفية البنكية",
+            "slug": "governance-bank-certificate",
+            "description": null,
+            "books_count": 0
+          },
+          {
+            "id": 6,
+            "name": "اللائحة الأساسية",
+            "slug": "governance-bylaws",
+            "description": null,
+            "books_count": 0
+          },
+          {
+            "id": 7,
+            "name": "الملف التعريفي",
+            "slug": "governance-profile",
+            "description": null,
+            "books_count": 0
+          },
+          {
+            "id": 8,
+            "name": "ترخيص الجمعية",
+            "slug": "governance-license",
+            "description": null,
+            "books_count": 0
+          },
+          {
+            "id": 9,
+            "name": "محاضر الجمعية العمومية العادية",
+            "slug": "governance-general-minutes-regular",
+            "description": null,
+            "books_count": 0
+          },
+          {
+            "id": 10,
+            "name": "محاضر الجمعية العمومية غير العادية",
+            "slug": "governance-general-minutes-extraordinary",
+            "description": null,
+            "books_count": 0
+          },
+          {
+            "id": 11,
+            "name": "محاضر مجلس الإدارة",
+            "slug": "governance-board-minutes",
+            "description": null,
+            "books_count": 0
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "name": "البرامج والأنشطة",
+        "slug": "programs",
+        "description": "كتب ومواد البرامج والأنشطة والمبادرات.",
+        "children": [
+          {
+            "id": 13,
+            "name": "البحوث والدراسات",
+            "slug": "programs-research",
+            "description": null,
+            "books_count": 0
+          },
+          {
+            "id": 14,
+            "name": "الجولات السياحية",
+            "slug": "programs-tours",
+            "description": null,
+            "books_count": 0
+          },
+          {
+            "id": 15,
+            "name": "اللقاءات والندوات",
+            "slug": "programs-meetings",
+            "description": null,
+            "books_count": 0
+          }
+        ]
+      }
+    ]
+  },
+  "library-stats-response.schema.json": {
+    "data": {
+      "materials_count": 0,
+      "scientific_fields_count": 13
+    }
+  },
+  "support-settings-response.schema.json": {
+    "site_status": "open",
+    "individual_support_enabled": true,
+    "institutional_support_enabled": true,
+    "module_articles_enabled": true,
+    "module_audios_enabled": true,
+    "module_listening_enabled": true,
+    "module_hadith_cards_enabled": true,
+    "module_visuals_enabled": true,
+    "module_galleries_enabled": true,
+    "module_library_enabled": true,
+    "module_dissertations_enabled": true,
+    "module_scientific_fatwas_enabled": true,
+    "module_scientific_videos_enabled": true,
+    "module_links_enabled": true,
+    "module_feedback_enabled": true
+  },
+  "platform-rating-response.schema.json": {
+    "average_rating": 0,
+    "rating_count": 0,
+    "max_rating": 5
+  },
+  "articles-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "title": "Synthetic title",
+        "slug": "synthetic",
+        "is_pinned": false,
+        "excerpt": null,
+        "content": "<p>Synthetic news.</p>",
+        "author_name": null,
+        "featured_image": null,
+        "section": {
+          "id": 1,
+          "name": "Synthetic section",
+          "slug": "synthetic"
+        },
+        "media": [],
+        "gregorian_date": null,
+        "hijri_date": null,
+        "duration": null,
+        "location": null,
+        "references": null,
+        "keywords": null,
+        "published_at": "2000-01-01T00:00:00.000000Z",
+        "views_count": 1,
+        "created_at": "2000-01-01T00:00:00.000000Z",
+        "updated_at": "2000-01-01T00:00:00.000000Z"
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/articles?page=1",
+      "last": "https://cms.example.test/api/articles?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": null,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "page": null,
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/articles?page=1",
+          "label": "1",
+          "page": 1,
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "page": null,
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/articles",
+      "per_page": 15,
+      "to": null,
+      "total": 0
+    }
+  },
+  "audios-response.schema.json": {
+    "current_page": 1,
+    "data": [],
+    "first_page_url": "https://cms.example.test/api/audios?page=1",
+    "from": null,
+    "last_page": 1,
+    "last_page_url": "https://cms.example.test/api/audios?page=1",
+    "links": [
+      {
+        "url": null,
+        "label": "&laquo; Previous",
+        "page": null,
+        "active": false
+      },
+      {
+        "url": "https://cms.example.test/api/audios?page=1",
+        "label": "1",
+        "page": 1,
+        "active": true
+      },
+      {
+        "url": null,
+        "label": "Next &raquo;",
+        "page": null,
+        "active": false
+      }
+    ],
+    "next_page_url": null,
+    "path": "https://cms.example.test/api/audios",
+    "per_page": 15,
+    "prev_page_url": null,
+    "to": null,
+    "total": 0
+  },
+  "dissertations-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "slug": "synthetic",
+        "title": "Synthetic title",
+        "researcher_name": "Synthetic researcher",
+        "university": "Example University",
+        "college": null,
+        "year": 2025,
+        "specialization": "Example field",
+        "participation_type": "Author",
+        "degree": "PhD",
+        "abstract": "Synthetic abstract",
+        "views_count": 0
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/dissertations?page=1",
+      "last": "https://cms.example.test/api/dissertations?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": null,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "page": null,
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/dissertations?page=1",
+          "label": "1",
+          "page": 1,
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "page": null,
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/dissertations",
+      "per_page": 20,
+      "to": null,
+      "total": 0
+    },
+    "filter_options": {
+      "years": [],
+      "universities": [],
+      "specializations": [],
+      "participation_types": [],
+      "degrees": []
+    },
+    "stats": {
+      "total_dissertations": 0,
+      "universities_count": 0,
+      "specializations_count": 0
+    }
+  },
+  "dissertations-home-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "slug": "synthetic",
+        "title": "Synthetic title",
+        "researcher_name": "Synthetic researcher",
+        "university": "Example University",
+        "college": null,
+        "year": 2025,
+        "specialization": "Example field",
+        "participation_type": "Author",
+        "degree": "PhD",
+        "abstract": "Synthetic abstract",
+        "views_count": 0
+      }
+    ],
+    "stats": {
+      "total_dissertations": 0,
+      "universities_count": 0,
+      "specializations_count": 0,
+      "supervised_count": 0
+    },
+    "specializations": []
+  },
+  "donation-projects-response.schema.json": {
+    "data": [
+      {
+        "id": 4,
+        "uuid": "10000000-0000-4000-8000-000000000001",
+        "reference": "PROJECT-EXAMPLE",
+        "title": "Synthetic project",
+        "short_description": null,
+        "description": null,
+        "country_code": null,
+        "beneficiary_count": null,
+        "category": {
+          "id": null,
+          "name": null,
+          "slug": null
+        },
+        "currency": "EGP",
+        "target_amount_minor": 10000,
+        "collected_amount_minor": 500,
+        "remaining_amount_minor": 9500,
+        "progress_percent": 5,
+        "public_state": "active",
+        "accepts_donations": true,
+        "financial_status": "collecting",
+        "cover_image": {
+          "id": 1,
+          "uuid": "10000000-0000-4000-8000-000000000001",
+          "type": "image",
+          "url": "https://cms.example.test/api/public/donation-project-media/1/file",
+          "mime_type": "image/png",
+          "caption": null,
+          "sort_order": 0
+        },
+        "gallery_images": [],
+        "videos": [],
+        "acceptance_starts_at": "2000-01-01T00:00:00.000000Z",
+        "acceptance_ends_at": null
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/donation-projects?page=1",
+      "last": "https://cms.example.test/api/donation-projects?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/donation-projects?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/donation-projects",
+      "per_page": 15,
+      "to": 1,
+      "total": 1
+    }
+  },
+  "galleries-response.schema.json": {
+    "current_page": 1,
+    "data": [],
+    "first_page_url": "https://cms.example.test/api/galleries?page=1",
+    "from": null,
+    "last_page": 1,
+    "last_page_url": "https://cms.example.test/api/galleries?page=1",
+    "links": [
+      {
+        "url": null,
+        "label": "&laquo; Previous",
+        "page": null,
+        "active": false
+      },
+      {
+        "url": "https://cms.example.test/api/galleries?page=1",
+        "label": "1",
+        "page": 1,
+        "active": true
+      },
+      {
+        "url": null,
+        "label": "Next &raquo;",
+        "page": null,
+        "active": false
+      }
+    ],
+    "next_page_url": null,
+    "path": "https://cms.example.test/api/galleries",
+    "per_page": 15,
+    "prev_page_url": null,
+    "to": null,
+    "total": 0
+  },
+  "gallery-media-response.schema.json": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": 1,
+        "type": "image",
+        "path": "gallery/example.webp",
+        "url": "https://cms.example.test/asset.webp",
+        "original_name": "example.webp",
+        "mime_type": "image/webp",
+        "created_at": "2000-01-01T00:00:00.000000Z"
+      }
+    ],
+    "first_page_url": "https://cms.example.test/api/gallery-media?page=1",
+    "from": null,
+    "last_page": 1,
+    "last_page_url": "https://cms.example.test/api/gallery-media?page=1",
+    "links": [
+      {
+        "url": null,
+        "label": "&laquo; Previous",
+        "page": null,
+        "active": false
+      },
+      {
+        "url": "https://cms.example.test/api/gallery-media?page=1",
+        "label": "1",
+        "page": 1,
+        "active": true
+      },
+      {
+        "url": null,
+        "label": "Next &raquo;",
+        "page": null,
+        "active": false
+      }
+    ],
+    "next_page_url": null,
+    "path": "https://cms.example.test/api/gallery-media",
+    "per_page": 24,
+    "prev_page_url": null,
+    "to": null,
+    "total": 0
+  },
+  "governance-pages-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "title": "Synthetic title",
+        "slug": "synthetic",
+        "description": null
+      }
+    ]
+  },
+  "hadith-cards-home-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "slug": "synthetic",
+        "title": "Synthetic title",
+        "eyebrow": null,
+        "description": null,
+        "accent": "brown",
+        "sort_order": 0,
+        "cards_count": 1,
+        "cover_card": {
+          "id": 1,
+          "slug": "synthetic",
+          "title": "Synthetic title",
+          "alt_text": "Synthetic image",
+          "image_url": "https://cms.example.test/media/synthetic.webp",
+          "sort_order": 0,
+          "views_count": 0
+        },
+        "cover_image_url": "https://cms.example.test/media/synthetic.webp",
+        "cover_alt_text": "Synthetic image",
+        "cover_is_fallback": true,
+        "gallery_preview": [
+          {
+            "id": 1,
+            "slug": "synthetic",
+            "title": "Synthetic title",
+            "alt_text": "Synthetic image",
+            "image_url": "https://cms.example.test/media/synthetic.webp",
+            "sort_order": 0,
+            "views_count": 0
+          }
+        ],
+        "gallery_count": 1,
+        "gallery_has_more": false,
+        "cards": [
+          {
+            "id": 1,
+            "slug": "synthetic",
+            "title": "Synthetic title",
+            "alt_text": "Synthetic image",
+            "image_url": "https://cms.example.test/media/synthetic.webp",
+            "sort_order": 0,
+            "views_count": 0
+          }
+        ],
+        "views_count": 0
+      }
+    ],
+    "gallery_cards": [],
+    "stats": {
+      "projects_count": 0,
+      "cards_count": 0
+    }
+  },
+  "hadith-cards-projects-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "slug": "synthetic",
+        "title": "Synthetic title",
+        "eyebrow": null,
+        "description": null,
+        "accent": "brown",
+        "sort_order": 0,
+        "cards_count": 1,
+        "cover_card": {
+          "id": 1,
+          "slug": "synthetic",
+          "title": "Synthetic title",
+          "alt_text": "Synthetic image",
+          "image_url": "https://cms.example.test/media/synthetic.webp",
+          "sort_order": 0,
+          "views_count": 0
+        },
+        "cover_image_url": "https://cms.example.test/media/synthetic.webp",
+        "cover_alt_text": "Synthetic image",
+        "cover_is_fallback": true,
+        "gallery_preview": [
+          {
+            "id": 1,
+            "slug": "synthetic",
+            "title": "Synthetic title",
+            "alt_text": "Synthetic image",
+            "image_url": "https://cms.example.test/media/synthetic.webp",
+            "sort_order": 0,
+            "views_count": 0
+          }
+        ],
+        "gallery_count": 1,
+        "gallery_has_more": false,
+        "cards": [
+          {
+            "id": 1,
+            "slug": "synthetic",
+            "title": "Synthetic title",
+            "alt_text": "Synthetic image",
+            "image_url": "https://cms.example.test/media/synthetic.webp",
+            "sort_order": 0,
+            "views_count": 0
+          }
+        ],
+        "views_count": 0
+      }
+    ],
+    "stats": {
+      "projects_count": 0,
+      "cards_count": 0
+    }
+  },
+  "issues-response.schema.json": {
+    "current_page": 1,
+    "data": [],
+    "first_page_url": "https://cms.example.test/api/issues?page=1",
+    "from": null,
+    "last_page": 1,
+    "last_page_url": "https://cms.example.test/api/issues?page=1",
+    "links": [
+      {
+        "url": null,
+        "label": "&laquo; Previous",
+        "page": null,
+        "active": false
+      },
+      {
+        "url": "https://cms.example.test/api/issues?page=1",
+        "label": "1",
+        "page": 1,
+        "active": true
+      },
+      {
+        "url": null,
+        "label": "Next &raquo;",
+        "page": null,
+        "active": false
+      }
+    ],
+    "next_page_url": null,
+    "path": "https://cms.example.test/api/issues",
+    "per_page": 10,
+    "prev_page_url": null,
+    "to": null,
+    "total": 0
+  },
+  "library-indexes-golden-visits-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "name": "Synthetic visitor",
+        "visit_date": "2000-01-01T00:00:00.000000Z",
+        "image_url": "/api/library-indexes/golden-visits/1/image",
+        "visitor_comment": null,
+        "word_image_url": null
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/library-indexes/golden-visits?page=1",
+      "last": "https://cms.example.test/api/library-indexes/golden-visits?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": null,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "page": null,
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/library-indexes/golden-visits?page=1",
+          "label": "1",
+          "page": 1,
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "page": null,
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/library-indexes/golden-visits",
+      "per_page": 15,
+      "to": null,
+      "total": 0
+    }
+  },
+  "library-indexes-guests-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "name": "Synthetic guest",
+        "title": "Synthetic title",
+        "visit_date": "2000-01-01T00:00:00.000000Z"
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/library-indexes/guests?page=1",
+      "last": "https://cms.example.test/api/library-indexes/guests?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": null,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "page": null,
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/library-indexes/guests?page=1",
+          "label": "1",
+          "page": 1,
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "page": null,
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/library-indexes/guests",
+      "per_page": 15,
+      "to": null,
+      "total": 0
+    }
+  },
+  "library-subject-indexes-response.schema.json": {
+    "data": [
+      {
+        "number": "A-1",
+        "code": "A",
+        "subject": "Synthetic subject"
+      }
+    ]
+  },
+  "library-books-response.schema.json": {
+    "current_page": 1,
+    "data": [],
+    "first_page_url": "https://cms.example.test/api/library/books?page=1",
+    "from": null,
+    "last_page": 1,
+    "last_page_url": "https://cms.example.test/api/library/books?page=1",
+    "links": [
+      {
+        "url": null,
+        "label": "&laquo; Previous",
+        "page": null,
+        "active": false
+      },
+      {
+        "url": "https://cms.example.test/api/library/books?page=1",
+        "label": "1",
+        "page": 1,
+        "active": true
+      },
+      {
+        "url": null,
+        "label": "Next &raquo;",
+        "page": null,
+        "active": false
+      }
+    ],
+    "next_page_url": null,
+    "path": "https://cms.example.test/api/library/books",
+    "per_page": 20,
+    "prev_page_url": null,
+    "to": null,
+    "total": 0
+  },
+  "listening-home-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "slug": "synthetic",
+        "title": "Synthetic title",
+        "short_title": "Example",
+        "category": "Example section",
+        "description": "Synthetic series",
+        "period_label": "2025",
+        "visual_variant": "gold",
+        "sessions_count": 1,
+        "first_session_slug": "synthetic",
+        "views_count": 0
+      }
+    ],
+    "stats": {
+      "total_series": 0,
+      "total_sessions": 0
+    }
+  },
+  "listening-series-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "slug": "synthetic",
+        "title": "Synthetic title",
+        "short_title": "Example",
+        "category": "Example section",
+        "description": "Synthetic series",
+        "period_label": "2025",
+        "visual_variant": "gold",
+        "sessions_count": 1,
+        "first_session_slug": "synthetic",
+        "views_count": 0
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/listening/series?page=1",
+      "last": "https://cms.example.test/api/listening/series?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": null,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "page": null,
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/listening/series?page=1",
+          "label": "1",
+          "page": 1,
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "page": null,
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/listening/series",
+      "per_page": 12,
+      "to": null,
+      "total": 0
+    },
+    "filter_options": {
+      "categories": []
+    },
+    "stats": {
+      "total_series": 0,
+      "total_sessions": 0
+    }
+  },
+  "locations-governorates-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "name_ar": "مدينة تجريبية",
+        "name_en": "Synthetic location",
+        "code": "fixture",
+        "is_active": true,
+        "created_at": "2000-01-01T00:00:00.000000Z",
+        "updated_at": "2000-01-01T00:00:00.000000Z"
+      }
+    ]
+  },
+  "product-categories-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "name": "Synthetic category",
+        "slug": "synthetic",
+        "parent_id": null,
+        "is_active": true,
+        "sort_order": 0,
+        "hero_key": null,
+        "is_protected": false
+      }
+    ]
+  },
+  "products-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "name": "Synthetic product",
+        "slug": "cms-map-product",
+        "description": null,
+        "short_description": null,
+        "product_type": "simple",
+        "sku": "CMS-MAP",
+        "price": "12.00",
+        "sale_price": null,
+        "display_price": "12.00",
+        "display_original_price": null,
+        "discount_percent": null,
+        "main_image": null,
+        "stock_quantity": 8,
+        "stock_status": "in_stock",
+        "is_available": true,
+        "is_featured": false,
+        "images": [],
+        "categories": [],
+        "attributes": [],
+        "variants": []
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/products?page=1",
+      "last": "https://cms.example.test/api/products?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/products?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/products",
+      "per_page": 15,
+      "to": 1,
+      "total": 1
+    }
+  },
+  "public-pages-navigation-response.schema.json": {
+    "data": [
+      {
+        "title": "Synthetic page",
+        "path": "synthetic",
+        "children": []
+      }
+    ]
+  },
+  "scientific-fatwas-items-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "slug": "synthetic",
+        "title": "Synthetic title",
+        "category": "Example category",
+        "category_id": 1,
+        "date_label": "2025",
+        "is_featured": true,
+        "published_at": "2000-01-01T00:00:00.000000Z",
+        "views_count": 0,
+        "question_excerpt": "Synthetic question",
+        "answer_excerpt": "Synthetic answer",
+        "sources_count": 0
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/scientific-fatwas/items?page=1",
+      "last": "https://cms.example.test/api/scientific-fatwas/items?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "last_page": 1,
+      "per_page": 8,
+      "total": 0,
+      "from": null,
+      "to": null
+    },
+    "filter_options": {
+      "categories": [
+        "صحة الأحاديث وضعفها",
+        "التخريج",
+        "علل الحديث",
+        "الجرح والتعديل",
+        "أحكام الرواية",
+        "مصطلح الحديث",
+        "مسائل الأسانيد",
+        "كتب السنة",
+        "مناهج المحدثين",
+        "مسائل حديثية متنوعة"
+      ]
+    },
+    "stats": {
+      "published_items": 0,
+      "categories": 10
+    }
+  },
+  "scientific-library-catalog-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "slug": "synthetic",
+        "title": "Synthetic title",
+        "short_title": null,
+        "description": "Synthetic work",
+        "content_type": "Example format",
+        "scientific_field": "Example field",
+        "pages_count": 10,
+        "cover_url": null,
+        "views_count": 0,
+        "reader_available": true
+      }
+    ]
+  },
+  "scientific-library-items-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "slug": "synthetic",
+        "title": "Synthetic title",
+        "short_title": null,
+        "description": "Synthetic work",
+        "content_type": "Example format",
+        "scientific_field": "Example field",
+        "pages_count": 10,
+        "cover_url": null,
+        "views_count": 0,
+        "reader_available": true
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/scientific-library/items?page=1",
+      "last": "https://cms.example.test/api/scientific-library/items?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "last_page": 1,
+      "per_page": 20,
+      "total": 0,
+      "from": null,
+      "to": null
+    }
+  },
+  "scientific-videos-home-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "slug": "synthetic",
+        "title": "Synthetic title",
+        "category": "Example category",
+        "description": "Synthetic video",
+        "duration_minutes": 3,
+        "duration_label": "3 دقيقة",
+        "date_label": "2025",
+        "thumbnail_url": null,
+        "views_count": 0,
+        "preview_url": null
+      }
+    ],
+    "stats": {
+      "items_count": 0,
+      "categories_count": 0
+    }
+  },
+  "scientific-videos-items-response.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "slug": "synthetic",
+        "title": "Synthetic title",
+        "category": "Example category",
+        "description": "Synthetic video",
+        "duration_minutes": 3,
+        "duration_label": "3 دقيقة",
+        "date_label": "2025",
+        "thumbnail_url": null,
+        "views_count": 0,
+        "preview_url": null
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/scientific-videos/items?page=1",
+      "last": "https://cms.example.test/api/scientific-videos/items?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "last_page": 1,
+      "per_page": 12,
+      "total": 0,
+      "from": null,
+      "to": null
+    },
+    "filter_options": {
+      "categories": [
+        "محاضرة علمية",
+        "لقاء علمي",
+        "درس مرئي",
+        "درس تطبيقي",
+        "ندوة علمية"
+      ]
+    },
+    "stats": {
+      "items_count": 0,
+      "categories_count": 0
+    }
+  },
+  "site-news-ticker-response.schema.json": {
+    "data": [
+      {
+        "key": "articles:1",
+        "source": "articles",
+        "resource_id": 1,
+        "section": {
+          "key": "news",
+          "label": "News"
+        },
+        "title": "Synthetic update",
+        "href": "/news/synthetic",
+        "content_category": null,
+        "published_at": "2000-01-01T00:00:00.000000Z",
+        "excerpt": null,
+        "image_url": null
+      }
+    ],
+    "meta": {
+      "contract_version": 1,
+      "count": 0,
+      "generated_at": "2026-11-27T02:47:34.802972Z"
+    }
+  },
+  "tour-guides-response.schema.json": {
+    "data": [
+      {
+        "id": 8,
+        "name": "Synthetic guide",
+        "title": "Guide",
+        "bio": null,
+        "experience_years": 3,
+        "languages": [
+          "Arabic"
+        ],
+        "tour_routes": [
+          "Synthetic route"
+        ],
+        "photo_url": null,
+        "slug": "synthetic-guide"
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/tour-guides?page=1",
+      "last": "https://cms.example.test/api/tour-guides?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": null,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "page": null,
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/tour-guides?page=1",
+          "label": "1",
+          "page": 1,
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "page": null,
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/tour-guides",
+      "per_page": 24,
+      "to": null,
+      "total": 0
+    }
+  },
+  "tourism-guides-response.schema.json": [
+    {
+      "id": 8,
+      "name": "Synthetic guide",
+      "title": "Guide",
+      "bio": null
+    }
+  ],
+  "tourism-past-trips-response.schema.json": {
+    "data": [
+      {
+        "id": 8,
+        "title": "Synthetic trip",
+        "description": null,
+        "cover_image": null,
+        "published_at": "2000-01-01T00:00:00.000000Z"
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/tourism/past-trips?page=1",
+      "last": "https://cms.example.test/api/tourism/past-trips?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": null,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "page": null,
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/tourism/past-trips?page=1",
+          "label": "1",
+          "page": 1,
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "page": null,
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/tourism/past-trips",
+      "per_page": 20,
+      "to": null,
+      "total": 0
+    }
+  },
+  "visuals-response.schema.json": {
+    "current_page": 1,
+    "data": [],
+    "first_page_url": "https://cms.example.test/api/visuals?page=1",
+    "from": null,
+    "last_page": 1,
+    "last_page_url": "https://cms.example.test/api/visuals?page=1",
+    "links": [
+      {
+        "url": null,
+        "label": "&laquo; Previous",
+        "page": null,
+        "active": false
+      },
+      {
+        "url": "https://cms.example.test/api/visuals?page=1",
+        "label": "1",
+        "page": 1,
+        "active": true
+      },
+      {
+        "url": null,
+        "label": "Next &raquo;",
+        "page": null,
+        "active": false
+      }
+    ],
+    "next_page_url": null,
+    "path": "https://cms.example.test/api/visuals",
+    "per_page": 15,
+    "prev_page_url": null,
+    "to": null,
+    "total": 0
+  },
+  "site-articles-home.schema.json": {
+    "data": [
+      {
+        "id": 2,
+        "is_pinned": false,
+        "content_type": "news",
+        "slug": "cms-map-related",
+        "title": "Synthetic CMS Map cms-map-related",
+        "category": "مقالات ودراسات",
+        "excerpt": "Synthetic editorial fixture.",
+        "featured_image_url": null,
+        "date_label": "2026-11-26",
+        "reading_minutes": 1,
+        "reading_time_label": "1 دقائق",
+        "views_count": 0
+      },
+      {
+        "id": 1,
+        "is_pinned": false,
+        "content_type": "news",
+        "slug": "cms-map-news",
+        "title": "Synthetic CMS Map cms-map-news",
+        "category": "مقالات ودراسات",
+        "excerpt": "Synthetic editorial fixture.",
+        "featured_image_url": null,
+        "date_label": "2026-11-26",
+        "reading_minutes": 1,
+        "reading_time_label": "1 دقائق",
+        "views_count": 0
+      }
+    ],
+    "stats": {
+      "articles_count": 2,
+      "categories_count": 0
+    }
+  },
+  "site-articles-list.schema.json": {
+    "data": [
+      {
+        "id": 2,
+        "is_pinned": false,
+        "content_type": "news",
+        "slug": "cms-map-related",
+        "title": "Synthetic CMS Map cms-map-related",
+        "category": "مقالات ودراسات",
+        "excerpt": "Synthetic editorial fixture.",
+        "featured_image_url": null,
+        "date_label": "2026-11-26",
+        "reading_minutes": 1,
+        "reading_time_label": "1 دقائق",
+        "views_count": 0
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/site-articles/items?per_page=1&page=1",
+      "last": "https://cms.example.test/api/site-articles/items?per_page=1&page=2",
+      "prev": null,
+      "next": "https://cms.example.test/api/site-articles/items?per_page=1&page=2"
+    },
+    "meta": {
+      "current_page": 1,
+      "last_page": 2,
+      "per_page": 1,
+      "total": 2,
+      "from": 1,
+      "to": 1
+    },
+    "filter_options": {
+      "categories": []
+    }
+  },
+  "site-articles-detail.schema.json": {
+    "data": {
+      "id": 1,
+      "is_pinned": false,
+      "content_type": "news",
+      "slug": "cms-map-news",
+      "title": "Synthetic CMS Map cms-map-news",
+      "category": "مقالات ودراسات",
+      "excerpt": "Synthetic editorial fixture.",
+      "featured_image_url": null,
+      "date_label": "2026-11-26",
+      "reading_minutes": 1,
+      "reading_time_label": "1 دقائق",
+      "views_count": 0,
+      "content": "<p>Synthetic editorial fixture.</p>",
+      "author_name": null,
+      "media": [],
+      "gallery_images": [],
+      "keywords": [],
+      "published_at": "2026-11-26T02:51:44.000000Z"
+    },
+    "related_articles": [
+      {
+        "id": 2,
+        "is_pinned": false,
+        "content_type": "news",
+        "slug": "cms-map-related",
+        "title": "Synthetic CMS Map cms-map-related",
+        "category": "مقالات ودراسات",
+        "excerpt": "Synthetic editorial fixture.",
+        "featured_image_url": null,
+        "date_label": "2026-11-26",
+        "reading_minutes": 1,
+        "reading_time_label": "1 دقائق",
+        "views_count": 0
+      }
+    ]
+  },
+  "site-articles-view.schema.json": {
+    "data": {
+      "counted": true,
+      "views_count": 1
+    }
+  },
+  "booking-availability-response.schema.json": {
+    "data": [],
+    "meta": {
+      "booking_enabled": false,
+      "reason": "booking_system_disabled"
+    },
+    "message": "Booking is currently disabled."
+  },
+  "support-individual-response.schema.json": {
+    "message": "تم استلام طلبك بنجاح",
+    "request_number": "0001",
+    "phone_number": "+97310000000"
+  },
+  "feedback-request.schema.json": {
+    "type": "rating",
+    "rating": 4
+  },
+  "feedback-response.schema.json": {
+    "message": "تم إرسال طلبك بنجاح",
+    "request_number": "FBK-20000101-TEST",
+    "status": "new"
+  },
+  "tourism-booking-request.schema.json": {
+    "booking_type": "package",
+    "package_slot_id": 1,
+    "name": "Synthetic Example",
+    "age": 35,
+    "gender": "female",
+    "phone": "2025550101",
+    "adults_count": 1,
+    "children_count": 0,
+    "has_health_condition": false,
+    "terms_accepted": true
+  },
+  "donation-intent-request.schema.json": {
+    "name": "Synthetic Example",
+    "email": "donor@example.test",
+    "phone": "2025550101",
+    "amount": "5.00"
+  },
+  "donation-intent-response.schema.json": {
+    "data": {
+      "reference": "DON-EXAMPLE",
+      "amount_minor": 500,
+      "currency": "EGP",
+      "status": "pending",
+      "reservation_state": null,
+      "is_public_anonymous": false,
+      "created_at": "2000-01-01T00:00:00Z",
+      "project": null,
+      "is_general": true
+    }
+  },
+  "donation-checkout-response.schema.json": {
+    "data": {
+      "checkout_url": "https://payments.example.test/checkout/example",
+      "expires_at": null,
+      "expiry_source": "local_redirect_deadline"
+    }
+  },
+  "booking-created.schema.json": {
+    "data": {
+      "booking_reference": "BK-EXAMPLE",
+      "status": "pending",
+      "date": "2000-01-03",
+      "day_of_week": 1,
+      "day_name": "Monday",
+      "start_time": "10:00:00",
+      "end_time": "11:00:00",
+      "party_size": 2,
+      "name": "Synthetic Applicant",
+      "phone": "2025550101",
+      "email": null
+    }
+  },
+  "booking-track.schema.json": {
+    "data": {
+      "booking_reference": "BK-EXAMPLE",
+      "status": "pending",
+      "date": "2000-01-03",
+      "day_of_week": 1,
+      "day_name": "Monday",
+      "start_time": "10:00:00",
+      "end_time": "11:00:00",
+      "party_size": 2,
+      "updated_at": "2000-01-01T00:00:00Z"
+    }
+  },
+  "booking-request.schema.json": {
+    "booking_slot_id": 1,
+    "name": "Synthetic Applicant",
+    "phone": "2025550101",
+    "party_size": 2
+  },
+  "support-tracking-request.schema.json": {
+    "request_number": "0001",
+    "phone_number": "+97310000000"
+  },
+  "support-tracking-response.schema.json": {
+    "status": "pending",
+    "rejection_reason": null,
+    "admin_response_message": null,
+    "created_at": "2000-01-01"
+  },
+  "comment-request.schema.json": {
+    "body": "Synthetic editorial comment."
+  },
+  "comment-receipt.schema.json": {
+    "success": true,
+    "data": {
+      "status": "pending",
+      "created_at": "2000-01-01T00:00:00Z"
+    },
+    "message": "تم استلام تعليقك، وسيظهر بعد مراجعته والموافقة عليه."
+  },
+  "fatwa-request.schema.json": {
+    "name": "Synthetic Writer",
+    "email": "writer@example.test",
+    "question": "A synthetic question for documentation only."
+  },
+  "scientific-fatwa-request.schema.json": {
+    "name": "Synthetic Writer",
+    "email": "writer@example.test",
+    "category_id": 1,
+    "title": "Example question",
+    "question": "A synthetic question for documentation only.",
+    "consent": true
+  },
+  "fatwa-receipt.schema.json": {
+    "success": true,
+    "message": "تم إرسال سؤالك بنجاح.",
+    "data": {
+      "reference_number": "FATWA-EXAMPLE",
+      "status": "new",
+      "status_label": "جديد",
+      "category_id": null,
+      "category": null
+    }
+  },
+  "library-guest-request.schema.json": {
+    "name": "Synthetic Reader",
+    "title": "Guest"
+  },
+  "library-golden-visit-request.schema.json": {
+    "name": "Synthetic Reader",
+    "visitor_comment": "Synthetic visitor note."
+  },
+  "library-index-receipt.schema.json": {
+    "message": "تم استلام بيانات الضيف وستظهر في السجل بعد مراجعتها والموافقة عليها.",
+    "data": {
+      "id": 1,
+      "type": "guest",
+      "name": "Synthetic Reader",
+      "title": "Guest",
+      "visit_date": null,
+      "status": "pending",
+      "created_at": "2000-01-01T00:00:00Z"
+    }
+  },
+  "guided-tour-request.schema.json": {
+    "guide_id": 1,
+    "idempotency_key": "b36bb625-9a33-4f00-b80d-665dd3b55ccd",
+    "full_name": "Synthetic Writer",
+    "phone": "2025550101",
+    "email": "writer@example.test",
+    "tour_route": "Example",
+    "tour_goal": "Explore the public collection",
+    "visitor_type": "individual",
+    "preferred_date": "2099-01-01",
+    "preferred_time": "10:30",
+    "participants_count": 1,
+    "accepted_privacy": true
+  },
+  "guided-tour-receipt.schema.json": {
+    "message": "تم استلام طلب رحلتك بنجاح، وسيتواصل معك فريق الجمعية قريبًا.",
+    "data": {
+      "reference": "TOUR-EXAMPLE",
+      "status": "pending",
+      "created_at": "2000-01-01T00:00:00Z"
+    }
+  },
+  "public-application-status.schema.json": {
+    "request_number": "MEM-EXAMPLE",
+    "type": "membership_application",
+    "status": "pending",
+    "submitted_at": "2000-01-01T00:00:00Z",
+    "last_updated_at": "2000-01-01T00:00:00Z",
+    "message": "Application pending."
+  },
+  "library-book-details.schema.json": {
+    "book": {
+      "id": 1,
+      "slug": "cms-map-book",
+      "title": "Synthetic book",
+      "author_name": "Synthetic Author",
+      "description": "Synthetic library fixture",
+      "pages_count": 248,
+      "edition": "Synthetic edition",
+      "source_type": "link",
+      "source_link": "https://books.example.test/fixture.pdf",
+      "type": "single",
+      "cover_path": null,
+      "is_published": true,
+      "section": null,
+      "series": null
+    },
+    "related_books": [],
+    "ai": {
+      "available": false,
+      "status": null,
+      "file_url": null
+    }
+  },
+  "tourism-package-list.schema.json": [
+    {
+      "id": 1,
+      "name": "Synthetic Package",
+      "cover_image": null,
+      "description": null,
+      "itinerary": null,
+      "starts_on": "2000-01-01",
+      "ends_on": "2000-01-06",
+      "adult_price": "100.00",
+      "child_price": "25.00"
+    }
+  ],
+  "tourism-package-detail.schema.json": {
+    "id": 1,
+    "name": "Synthetic Package",
+    "cover_image": null,
+    "description": null,
+    "itinerary": null,
+    "starts_on": "2000-01-01",
+    "ends_on": "2000-01-06",
+    "adult_price": "100.00",
+    "child_price": "25.00"
+  },
+  "tourism-package-slots.schema.json": [
+    {
+      "id": 1,
+      "guide": {
+        "id": 1,
+        "name": "Synthetic Guide"
+      },
+      "starts_at": "2000-01-02T10:00:00Z",
+      "ends_at": "2000-01-02T11:00:00Z",
+      "capacity": 2,
+      "booked_seats": 0,
+      "available_seats": 2,
+      "is_full": false
+    }
+  ],
+  "tourism-booking-response.schema.json": {
+    "data": {
+      "booking_number": "TR-EXAMPLE",
+      "booking_type": "package",
+      "status": "pending",
+      "participants_count": 2,
+      "package_slot_id": 1,
+      "guide_slot_id": null,
+      "adult_price_snapshot": "100.00",
+      "child_price_snapshot": "25.00",
+      "tour_price_snapshot": null,
+      "total_amount": "125.00",
+      "booked_at": "2000-01-01T00:00:00Z"
+    }
+  },
+  "tourism-tracking-request.schema.json": {
+    "reference": "TR-EXAMPLE",
+    "phone": "2025550101"
+  },
+  "tourism-tracking-response.schema.json": {
+    "data": {
+      "reference": "TR-EXAMPLE",
+      "booking_type": "package",
+      "status": "pending",
+      "rejection_reason": null,
+      "created_at": "2000-01-01T00:00:00Z",
+      "title": "Synthetic Package",
+      "guide_name": "Synthetic Guide",
+      "date": "2000-01-02",
+      "starts_at": "10:00:00",
+      "ends_at": "11:00:00",
+      "adults_count": 1,
+      "children_count": 1,
+      "participants_count": 2,
+      "total_amount": "125.00"
+    }
+  },
+  "comment-index-response.schema.json": {
+    "data": [],
+    "links": {},
+    "meta": {}
+  },
+  "search-preview.schema.json": {
+    "query": "Synthetic",
+    "results": [],
+    "total_results": 0
+  },
+  "search-results.schema.json": {
+    "data": [],
+    "links": {
+      "first": "https://cms.example.test/api/search/results?q=synthetic&page=1",
+      "last": "https://cms.example.test/api/search/results?q=synthetic&page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": null,
+      "last_page": 1,
+      "path": "https://cms.example.test/api/search/results",
+      "per_page": 12,
+      "to": null,
+      "total": 0,
+      "query": "synthetic",
+      "selected_modules": [],
+      "available_modules": []
+    }
+  },
+  "seo-meta.schema.json": {
+    "data": {
+      "title": "Synthetic page",
+      "description": null,
+      "canonical": "https://cms.example.test/example",
+      "robots": "index,follow",
+      "slug": "example",
+      "full_url": "https://cms.example.test/example",
+      "locale": "en",
+      "market": null,
+      "og": {
+        "title": "Synthetic page",
+        "description": null,
+        "image": null
+      },
+      "twitter": {
+        "title": "Synthetic page",
+        "description": null,
+        "image": null
+      },
+      "schema": null
+    }
+  },
+  "published-page.schema.json": {
+    "data": {
+      "path": "synthetic-page",
+      "title": "Synthetic Page",
+      "content": {
+        "schema_version": 1,
+        "sections": [
+          {
+            "id": "00000000-0000-4000-8000-000000000001",
+            "type": "hero",
+            "version": 1,
+            "is_visible": true,
+            "data": {
+              "variant": "centered",
+              "title": "Synthetic home"
+            },
+            "settings": {
+              "theme": "default",
+              "spacing": "medium"
+            }
+          },
+          {
+            "id": "00000000-0000-4000-8000-000000000002",
+            "type": "rich_content",
+            "version": 1,
+            "is_visible": true,
+            "data": {
+              "html": "<p>Synthetic body.</p>"
+            },
+            "settings": {
+              "theme": "default",
+              "spacing": "medium"
+            }
+          }
+        ]
+      },
+      "seo": {
+        "title": "Synthetic meta title"
+      },
+      "published_at": "2000-01-01T00:00:00Z",
+      "media": {}
+    }
+  },
+  "robots-body.schema.json": "User-agent: *\nDisallow:\n",
+  "sitemap-body.schema.json": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"></urlset>",
+  "donation-reservation.schema.json": {
+    "data": {
+      "reference": "DON-EXAMPLE",
+      "status": "pending",
+      "reservation": {
+        "applicable": true,
+        "state": "active",
+        "expires_at": "2000-01-01T00:00:00Z"
+      },
+      "next_step": "payment_not_initiated"
+    }
+  },
+  "donation-cancellation.schema.json": {
+    "data": {
+      "reference": "DON-EXAMPLE",
+      "status": "cancelled",
+      "reservation_state": null
+    }
+  },
+  "store-auth-session.schema.json": {
+    "customer": {
+      "id": "27",
+      "name": "Synthetic Customer",
+      "email": "customer@example.test"
+    },
+    "token": "<opaque customer token>"
+  },
+  "store-auth-me.schema.json": {
+    "customer": {
+      "id": "27",
+      "name": "Synthetic Customer",
+      "email": "customer@example.test"
+    }
+  },
+  "store-auth-profile-result.schema.json": {
+    "message": "تم تحديث بيانات الحساب بنجاح.",
+    "customer": {
+      "id": "27",
+      "name": "Synthetic Customer",
+      "email": "customer@example.test"
+    }
+  },
+  "store-auth-profile-request.schema.json": {
+    "name": "Synthetic Buyer",
+    "email": "customer@example.test"
+  },
+  "store-auth-registration-request.schema.json": {
+    "name": "Synthetic Buyer",
+    "email": "customer@example.test",
+    "password": "<synthetic password>",
+    "password_confirmation": "<synthetic password>"
+  },
+  "store-auth-login-request.schema.json": {
+    "email": "customer@example.test",
+    "password": "<synthetic password>"
+  },
+  "store-auth-recovery-request.schema.json": {
+    "email": "customer@example.test"
+  },
+  "store-auth-reset-request.schema.json": {
+    "email": "customer@example.test",
+    "otp": "000000",
+    "password": "<synthetic password>",
+    "password_confirmation": "<synthetic password>"
+  },
+  "store-auth-password-request.schema.json": {
+    "current_password": "<current synthetic password>",
+    "password": "<new synthetic password>",
+    "password_confirmation": "<new synthetic password>"
+  },
+  "store-auth-reset-error.schema.json": {
+    "message": "رمز التحقق أو رابط إعادة التعيين غير صالح أو انتهت صلاحيته."
+  },
+  "store-account-summary.schema.json": {
+    "data": {
+      "orders_count": 0,
+      "addresses_count": 1,
+      "wishlist_count": 2,
+      "latest_order": null
+    }
+  },
+  "store-notification-page.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "type": "order",
+        "title": "Synthetic notice",
+        "message": "Your order changed.",
+        "action_path": "/account/orders/1",
+        "is_read": false,
+        "read_at": null,
+        "created_at": "2000-01-01T00:00:00.000000Z"
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/customer-notifications?page=1",
+      "last": "https://cms.example.test/api/customer-notifications?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/customer-notifications?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/customer-notifications",
+      "per_page": 15,
+      "to": 1,
+      "total": 1
+    }
+  },
+  "store-notification.schema.json": {
+    "data": {
+      "id": 1,
+      "type": "order",
+      "title": "Synthetic notice",
+      "message": "Your order changed.",
+      "action_path": "/account/orders/1",
+      "is_read": true,
+      "read_at": "2000-01-01T00:00:00.000000Z",
+      "created_at": "2000-01-01T00:00:00.000000Z"
+    }
+  },
+  "store-notification-count.schema.json": {
+    "data": {
+      "count": 1
+    }
+  },
+  "store-notification-read-all.schema.json": {
+    "data": {
+      "updated": 1
+    }
+  },
+  "store-location-cities.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "name_ar": "مدينة تجريبية",
+        "name_en": "Synthetic location",
+        "code": "fixture",
+        "is_active": true,
+        "created_at": "2000-01-01T00:00:00.000000Z",
+        "updated_at": "2000-01-01T00:00:00.000000Z",
+        "governorate_id": 1
+      }
+    ]
+  },
+  "store-location-areas.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "name_ar": "مدينة تجريبية",
+        "name_en": "Synthetic location",
+        "code": "fixture",
+        "is_active": true,
+        "created_at": "2000-01-01T00:00:00.000000Z",
+        "updated_at": "2000-01-01T00:00:00.000000Z",
+        "city_id": 1
+      }
+    ]
+  },
+  "store-address.schema.json": {
+    "data": {
+      "id": 4,
+      "label": null,
+      "recipient_name": "Synthetic Buyer",
+      "phone": "2025550101",
+      "street": "Synthetic street",
+      "building": null,
+      "floor": null,
+      "apartment": null,
+      "landmark": null,
+      "notes": null,
+      "governorate_id": 1,
+      "city_id": 1,
+      "area_id": null,
+      "governorate": "محافظة تجريبية",
+      "city": "مدينة تجريبية",
+      "area": null,
+      "is_default": true,
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z"
+    }
+  },
+  "store-address-list.schema.json": {
+    "data": [
+      {
+        "id": 4,
+        "label": null,
+        "recipient_name": "Synthetic Buyer",
+        "phone": "2025550101",
+        "street": "Synthetic street",
+        "building": null,
+        "floor": null,
+        "apartment": null,
+        "landmark": null,
+        "notes": null,
+        "governorate_id": 1,
+        "city_id": 1,
+        "area_id": null,
+        "governorate": "محافظة تجريبية",
+        "city": "مدينة تجريبية",
+        "area": null,
+        "is_default": true,
+        "created_at": "2000-01-01T00:00:00.000000Z",
+        "updated_at": "2000-01-01T00:00:00.000000Z"
+      }
+    ]
+  },
+  "store-address-create.schema.json": {
+    "governorate_id": 1,
+    "city_id": 1,
+    "recipient_name": "Synthetic Buyer",
+    "street": "Synthetic street"
+  },
+  "store-address-update.schema.json": {
+    "governorate_id": 1,
+    "city_id": 1,
+    "area_id": null,
+    "label": "Synthetic"
+  },
+  "store-product.schema.json": {
+    "data": {
+      "id": 1,
+      "name": "Synthetic product",
+      "slug": "cms-map-product",
+      "description": null,
+      "short_description": null,
+      "product_type": "simple",
+      "sku": "CMS-MAP",
+      "price": "12.00",
+      "sale_price": null,
+      "display_price": "12.00",
+      "display_original_price": null,
+      "discount_percent": null,
+      "main_image": null,
+      "stock_quantity": 8,
+      "stock_status": "in_stock",
+      "is_available": true,
+      "is_featured": false,
+      "images": [],
+      "categories": [],
+      "attributes": [],
+      "variants": []
+    }
+  },
+  "store-cart.schema.json": {
+    "data": {
+      "id": 6,
+      "status": "active",
+      "items": [],
+      "items_count": 0,
+      "quantity_count": 0,
+      "subtotal": "0.00",
+      "summary": {
+        "subtotal": "0.00"
+      },
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z"
+    }
+  },
+  "store-cart-quantity.schema.json": {
+    "quantity": 1
+  },
+  "store-cart-item.schema.json": {
+    "product_id": 1,
+    "quantity": 1
+  },
+  "store-cart-merge-request.schema.json": {
+    "merge_token": "synthetic-cart-merge",
+    "items": [
+      {
+        "product_id": 1,
+        "quantity": 2
+      }
+    ]
+  },
+  "store-cart-merge.schema.json": {
+    "data": {
+      "cart": {
+        "id": 6,
+        "status": "active",
+        "items": [],
+        "items_count": 0,
+        "quantity_count": 0,
+        "subtotal": "0.00",
+        "summary": {
+          "subtotal": "0.00"
+        },
+        "created_at": "2000-01-01T00:00:00.000000Z",
+        "updated_at": "2000-01-01T00:00:00.000000Z"
+      },
+      "merge_results": [
+        {
+          "product_id": 1,
+          "variant_id": 0,
+          "requested_quantity": 2,
+          "accepted_quantity": 0,
+          "status": "rejected",
+          "code": "OUT_OF_STOCK"
+        }
+      ]
+    }
+  },
+  "store-wishlist-entry.schema.json": {
+    "data": {
+      "id": 7,
+      "product_id": 1,
+      "product": null,
+      "is_available": false,
+      "created_at": "2000-01-01T00:00:00.000000Z"
+    }
+  },
+  "store-wishlist-page.schema.json": {
+    "data": [
+      {
+        "id": 7,
+        "product_id": 1,
+        "product": null,
+        "is_available": false,
+        "created_at": "2000-01-01T00:00:00.000000Z"
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/wishlist?page=1",
+      "last": "https://cms.example.test/api/wishlist?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/wishlist?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/wishlist",
+      "per_page": 15,
+      "to": 1,
+      "total": 1
+    }
+  },
+  "store-wishlist-request.schema.json": {
+    "product_id": 1
+  },
+  "store-support-request.schema.json": {
+    "name": "Synthetic Buyer",
+    "subject": "Delivery question",
+    "message": "This is a synthetic Store enquiry."
+  },
+  "store-support-receipt.schema.json": {
+    "data": {
+      "id": 8,
+      "message": "تم استلام رسالتك بنجاح."
+    }
+  },
+  "support-individual-request-bahrain.schema.json": {
+    "full_name": "Synthetic Example Fixture Applicant",
+    "national_id": "fixture-id",
+    "gender": "female",
+    "nationality": "Synthetic",
+    "region": "Synthetic Region",
+    "detailed_address": "Synthetic street address",
+    "identity_image_path": "synthetic.png",
+    "phone_number": "+97310000000",
+    "is_whatsapp_available": "0",
+    "marital_status": "single",
+    "family_members_count": 1,
+    "income_sources": "Synthetic income",
+    "total_household_income": 0,
+    "bank_name": "Synthetic bank",
+    "bank_account_number": "fixture-account"
+  },
+  "support-individual-request-legacy.schema.json": {
+    "full_name": "Synthetic Example Fixture Applicant",
+    "gender": "female",
+    "nationality": "Synthetic",
+    "city": "Synthetic City",
+    "housing_type": "shared",
+    "identity_image_path": "synthetic.png",
+    "birth_date": "1994-01-01",
+    "identity_expiry_date": "2099-01-01",
+    "phone_number": "2025550101",
+    "email": "visitor@example.test",
+    "academic_qualification_path": "synthetic.png",
+    "scientific_activity": "Synthetic initiative",
+    "cv_path": "synthetic.pdf",
+    "workplace": "Synthetic organisation",
+    "support_scope": "partial",
+    "amount_requested": 12,
+    "support_type": "project",
+    "has_income": false,
+    "marital_status": "single",
+    "bank_account_iban": "fixture-account",
+    "bank_name": "Synthetic bank"
+  },
+  "support-individual-request-binqasim.schema.json": {
+    "full_name": "Synthetic Example Fixture Applicant",
+    "gender": "female",
+    "nationality": "Synthetic",
+    "city": "Synthetic City",
+    "housing_type": "shared",
+    "identity_image_path": "synthetic.png",
+    "birth_date": "1994-01-01",
+    "identity_expiry_date": "2099-01-01",
+    "phone_number": "2025550101",
+    "whatsapp_number": "2025550101",
+    "email": "visitor@example.test",
+    "scientific_activity": "Synthetic initiative",
+    "workplace": "Synthetic organisation",
+    "support_scope": "partial",
+    "amount_requested": 12,
+    "support_type": "project",
+    "has_income": false,
+    "marital_status": "single",
+    "bank_account_iban": "fixture-account",
+    "bank_name": "Synthetic bank"
+  },
+  "support-individual-request-touristmecca.schema.json": {
+    "full_name": "Synthetic Example Fixture Applicant",
+    "gender": "female",
+    "nationality": "Synthetic",
+    "city": "Synthetic City",
+    "housing_type": "shared",
+    "identity_image_path": "synthetic.png",
+    "birth_date": "1994-01-01",
+    "identity_expiry_date": "2099-01-01",
+    "phone_number": "966500000000",
+    "email": "visitor@example.test",
+    "academic_qualification_path": "synthetic.png",
+    "scientific_activity": "Synthetic initiative",
+    "cv_path": "synthetic.pdf",
+    "workplace": "Synthetic organisation",
+    "support_scope": "partial",
+    "amount_requested": 12,
+    "support_type": "project",
+    "has_income": false,
+    "marital_status": "single",
+    "bank_account_iban": "SA00TEST0000000000000000",
+    "bank_name": "Synthetic bank"
+  },
+  "support-institutional-request-bahrain.schema.json": {
+    "institution_name": "Synthetic institution",
+    "license_number": "FIXTURE-LICENSE",
+    "license_certificate_path": "synthetic.png",
+    "email": "visitor@example.test",
+    "support_letter_path": "synthetic.png",
+    "phone_number": "+97310000000",
+    "ceo_name": "Synthetic Project Lead",
+    "ceo_mobile": "+97310000000",
+    "city": "Synthetic City",
+    "activity_type": "education",
+    "project_name": "Synthetic project",
+    "project_type": "research",
+    "project_file_path": "synthetic.pdf",
+    "project_manager_name": "Synthetic Manager",
+    "project_manager_mobile": "+97310000000",
+    "goal_1": "Synthetic goal",
+    "beneficiaries": "Synthetic beneficiaries",
+    "project_cost": 20,
+    "project_outputs": "Synthetic output",
+    "operational_plan_path": "synthetic.pdf",
+    "support_scope": "partial",
+    "amount_requested": 12,
+    "account_name": "Synthetic account",
+    "bank_account_iban": "BH00TEST00000000000000",
+    "bank_name": "Synthetic bank",
+    "bank_certificate_path": "synthetic.png"
+  },
+  "support-institutional-request-legacy.schema.json": {
+    "institution_name": "Synthetic institution",
+    "license_number": "FIXTURE-LICENSE",
+    "license_certificate_path": "synthetic.png",
+    "email": "visitor@example.test",
+    "support_letter_path": "synthetic.png",
+    "phone_number": "2025550101",
+    "ceo_name": "Synthetic Project Lead",
+    "ceo_mobile": "2025550101",
+    "whatsapp_number": "2025550101",
+    "city": "Synthetic City",
+    "activity_type": "education",
+    "project_name": "Synthetic project",
+    "project_type": "research",
+    "project_file_path": "synthetic.pdf",
+    "project_manager_name": "Synthetic Manager",
+    "project_manager_mobile": "2025550101",
+    "goal_1": "Synthetic goal",
+    "beneficiaries": "Synthetic beneficiaries",
+    "project_cost": 20,
+    "project_outputs": "Synthetic output",
+    "operational_plan_path": "synthetic.pdf",
+    "support_scope": "partial",
+    "amount_requested": 12,
+    "account_name": "Synthetic account",
+    "bank_account_iban": "fixture-account",
+    "bank_name": "Synthetic bank",
+    "bank_certificate_path": "synthetic.png"
+  },
+  "support-institutional-request-binqasim.schema.json": {
+    "institution_name": "Synthetic institution",
+    "license_number": "FIXTURE-LICENSE",
+    "license_certificate_path": "synthetic.png",
+    "email": "visitor@example.test",
+    "support_letter_path": "synthetic.png",
+    "phone_number": "2025550101",
+    "ceo_name": "Synthetic Project Lead",
+    "ceo_mobile": "2025550101",
+    "whatsapp_number": "2025550101",
+    "city": "Synthetic City",
+    "activity_type": "education",
+    "project_name": "Synthetic project",
+    "project_type": "research",
+    "project_file_path": "synthetic.pdf",
+    "project_manager_name": "Synthetic Manager",
+    "project_manager_mobile": "2025550101",
+    "goal_1": "Synthetic goal",
+    "beneficiaries": "Synthetic beneficiaries",
+    "project_cost": 20,
+    "project_outputs": "Synthetic output",
+    "operational_plan_path": "synthetic.pdf",
+    "support_scope": "partial",
+    "amount_requested": 12,
+    "account_name": "Synthetic account",
+    "bank_account_iban": "fixture-account",
+    "bank_name": "Synthetic bank",
+    "bank_certificate_path": "synthetic.png"
+  },
+  "support-institutional-request-touristmecca.schema.json": {
+    "institution_name": "Synthetic institution",
+    "license_number": "FIXTURE-LICENSE",
+    "license_certificate_path": "synthetic.png",
+    "email": "visitor@example.test",
+    "support_letter_path": "synthetic.png",
+    "phone_number": "966500000000",
+    "ceo_name": "Synthetic Project Lead",
+    "ceo_mobile": "966500000000",
+    "city": "Synthetic City",
+    "activity_type": "education",
+    "project_name": "Synthetic project",
+    "project_type": "research",
+    "project_file_path": "synthetic.pdf",
+    "project_manager_name": "Synthetic Manager",
+    "project_manager_mobile": "966500000000",
+    "goal_1": "Synthetic goal",
+    "beneficiaries": "Synthetic beneficiaries",
+    "project_cost": 20,
+    "project_outputs": "Synthetic output",
+    "operational_plan_path": "synthetic.pdf",
+    "support_scope": "partial",
+    "amount_requested": 12,
+    "account_name": "Synthetic account",
+    "bank_account_iban": "SA00TEST0000000000000000",
+    "bank_name": "Synthetic bank",
+    "bank_certificate_path": "synthetic.png"
+  },
+  "support-institutional-response.schema.json": {
+    "message": "تم استلام طلب المؤسسة بنجاح",
+    "request_number": "0005",
+    "phone_number": "+97310000000"
+  },
+  "support-institutional-error.schema.json": {
+    "message": "حدث خطأ أثناء معالجة الطلب"
+  },
+  "support-workflow-upload.schema.json": {
+    "type": "individual",
+    "request_number": "0005",
+    "phone_number": "+97310000000",
+    "closure_receipt": "synthetic.png"
+  },
+  "support-workflow-result.schema.json": {
+    "message": "تم رفع الملفات بنجاح وتحويل الطلب للمراجعة",
+    "status": "documents_review"
+  },
+  "support-prefill-response.schema.json": {
+    "profile": {
+      "full_name": "Synthetic Fixture",
+      "nationality": "Synthetic"
+    }
+  },
+  "support-prefill-validation.schema.json": {
+    "message": "أدخل الرقمين في نموذج البحث."
+  },
+  "donation-project-response.schema.json": {
+    "data": {
+      "id": 4,
+      "uuid": "10000000-0000-4000-8000-000000000001",
+      "reference": "PROJECT-EXAMPLE",
+      "title": "Synthetic project",
+      "short_description": null,
+      "description": null,
+      "country_code": null,
+      "beneficiary_count": null,
+      "category": {
+        "id": null,
+        "name": null,
+        "slug": null
+      },
+      "currency": "EGP",
+      "target_amount_minor": 10000,
+      "collected_amount_minor": 500,
+      "remaining_amount_minor": 9500,
+      "progress_percent": 5,
+      "public_state": "active",
+      "accepts_donations": true,
+      "financial_status": "collecting",
+      "cover_image": {
+        "id": 1,
+        "uuid": "10000000-0000-4000-8000-000000000001",
+        "type": "image",
+        "url": "https://cms.example.test/api/public/donation-project-media/1/file",
+        "mime_type": "image/png",
+        "caption": null,
+        "sort_order": 0
+      },
+      "gallery_images": [],
+      "videos": [],
+      "acceptance_starts_at": "2000-01-01T00:00:00.000000Z",
+      "acceptance_ends_at": null
+    }
+  },
+  "donation-project-update-response.schema.json": {
+    "data": {
+      "id": 2,
+      "uuid": "10000000-0000-4000-8000-000000000001",
+      "title": "Synthetic milestone",
+      "body": "Milestone reached",
+      "type": "progress",
+      "occurred_at": "2000-01-01T00:00:00.000000Z",
+      "published_at": "2000-01-01T00:00:00.000000Z",
+      "media": []
+    }
+  },
+  "donation-project-update-page.schema.json": {
+    "data": [
+      {
+        "id": 2,
+        "uuid": "10000000-0000-4000-8000-000000000001",
+        "title": "Synthetic milestone",
+        "body": "Milestone reached",
+        "type": "progress",
+        "occurred_at": "2000-01-01T00:00:00.000000Z",
+        "published_at": "2000-01-01T00:00:00.000000Z",
+        "media": []
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/donation-projects/4/updates?page=1",
+      "last": "https://cms.example.test/api/donation-projects/4/updates?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/donation-projects/4/updates?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/donation-projects/4/updates",
+      "per_page": 15,
+      "to": 1,
+      "total": 1
+    }
+  },
+  "donor-session-response.schema.json": {
+    "data": {
+      "id": 8,
+      "name": "Synthetic donor",
+      "email": "donor@example.test"
+    },
+    "token": "<opaque donor token>"
+  },
+  "donor-login-request.schema.json": {
+    "email": "donor@example.test",
+    "password": "<synthetic password>"
+  },
+  "donor-registry-request.schema.json": {
+    "name": "Synthetic donor",
+    "email": "donor@example.test",
+    "password": "<synthetic password>",
+    "password_confirmation": "<synthetic password>"
+  },
+  "donor-profile-request.schema.json": {
+    "name": "Synthetic donor",
+    "locale": "en",
+    "privacy_state": "private"
+  },
+  "donor-preferences-request.schema.json": {
+    "email_consent": true
+  },
+  "donor-profile-response.schema.json": {
+    "data": {
+      "id": 8,
+      "uuid": "10000000-0000-4000-8000-000000000001",
+      "name": "Synthetic donor",
+      "email": "donor@example.test",
+      "phone": null,
+      "locale": "en",
+      "privacy_state": "private",
+      "email_verified_at": null,
+      "phone_verified_at": null,
+      "preferences": {
+        "email_consent": false,
+        "sms_consent": false,
+        "project_updates_consent": false,
+        "receipt_consent": false,
+        "consented_at": null,
+        "revoked_at": null
+      }
+    }
+  },
+  "donor-intent-request.schema.json": {
+    "amount": "10.00",
+    "is_public_anonymous": false
+  },
+  "donor-history-page.schema.json": {
+    "data": [
+      {
+        "id": 4,
+        "reference": "DON-CMSMAPEXAMPLE",
+        "amount_minor": 1000,
+        "amount_minor_exact": "1000",
+        "currency": "EGP",
+        "status": "initiated",
+        "reservation_state": "none",
+        "created_at": "2000-01-01T00:00:00.000000Z",
+        "is_public_anonymous": false,
+        "is_general": true,
+        "payment_status": null,
+        "checkout": {
+          "state": "not_ready",
+          "can_resume": false,
+          "can_start_new": false
+        },
+        "project": null,
+        "refunded_amount_minor": "0",
+        "receipts": []
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/donor/contributions?page=1",
+      "last": "https://cms.example.test/api/donor/contributions?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/donor/contributions?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/donor/contributions",
+      "per_page": 15,
+      "to": 1,
+      "total": 1
+    }
+  },
+  "donor-history-detail.schema.json": {
+    "data": {
+      "id": 4,
+      "reference": "DON-CMSMAPEXAMPLE",
+      "amount_minor": 1000,
+      "amount_minor_exact": "1000",
+      "currency": "EGP",
+      "status": "initiated",
+      "reservation_state": "none",
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "is_public_anonymous": false,
+      "is_general": true,
+      "payment_status": null,
+      "checkout": {
+        "state": "not_ready",
+        "can_resume": false,
+        "can_start_new": false
+      },
+      "project": null,
+      "refunded_amount_minor": "0",
+      "receipts": []
+    },
+    "checkout_review": null
+  },
+  "donor-intent-response.schema.json": {
+    "data": {
+      "id": 4,
+      "reference": "DON-EXAMPLE",
+      "amount_minor": 500,
+      "currency": "EGP",
+      "status": "pending",
+      "reservation_state": null,
+      "is_public_anonymous": false,
+      "created_at": "2000-01-01T00:00:00Z",
+      "project": null,
+      "is_general": true
+    }
+  },
+  "donation-payment-request.schema.json": {
+    "gateway_code": "paymob",
+    "billing": {
+      "first_name": "Synthetic",
+      "last_name": "Donor",
+      "phone_number": "2025550101",
+      "email": "donor@example.test",
+      "street": "Synthetic Road",
+      "building": "1",
+      "floor": "1",
+      "apartment": "1",
+      "city": "Synthetic City",
+      "state": "Synthetic Region",
+      "country": "EG"
+    }
+  },
+  "donation-payment-result.schema.json": {
+    "data": {
+      "donation_reference": "DON-CMSMAPEXAMPLE"
+    },
+    "idempotent_replay": false
+  },
+  "donation-payment-input-error.schema.json": {
+    "message": "Donation billing information is invalid."
+  },
+  "donor-checkout-conflict.schema.json": {
+    "message": "Donation checkout cannot safely resume.",
+    "checkout": {
+      "state": "requires_review",
+      "can_resume": false,
+      "can_start_new": false
+    }
+  },
+  "donation-receipt-recovery-request.schema.json": {
+    "receipt_number": "DR-EXAMPLE",
+    "email": "donor@example.test"
+  },
+  "donation-receipt-recovery-exchange.schema.json": {
+    "token_id": "10000000-0000-4000-8000-000000000001",
+    "secret": "0000000000000000000000000000000000000000000"
+  },
+  "donation-receipt-recovery-result.schema.json": {
+    "message": "Receipt recovery completed.",
+    "data": {
+      "receipt_uuid": "10000000-0000-4000-8000-000000000001"
+    }
+  },
+  "guide-portal-profile.schema.json": {
+    "data": {
+      "id": 8,
+      "name": "Synthetic guide",
+      "title": "Guide",
+      "bio": null,
+      "experience_years": 3,
+      "languages": [
+        "Arabic"
+      ],
+      "tour_routes": [
+        "Synthetic route"
+      ],
+      "photo_url": null,
+      "user_id": 9,
+      "phone": null,
+      "email": null,
+      "license_number": null,
+      "application": null,
+      "tourism_status": "approved",
+      "is_active": true
+    }
+  },
+  "guide-notifications.schema.json": [
+    {
+      "id": 1,
+      "type": "tourism_package_assigned",
+      "title": "Synthetic invite",
+      "message": "A package assignment is ready.",
+      "priority": "medium",
+      "action_url": "/guide/packages/1",
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "is_read": false,
+      "read_at": null
+    }
+  ],
+  "guide-notification-unread.schema.json": {
+    "unread_count": 1
+  },
+  "guide-notification-read.schema.json": {
+    "id": 1,
+    "is_read": true,
+    "read_at": "2000-01-01T00:00:00.000000Z"
+  },
+  "guide-notification-read-all.schema.json": {
+    "updated": 1,
+    "unread_count": 0
+  },
+  "guide-tour-create.schema.json": {
+    "title": "Synthetic city tour",
+    "description": null,
+    "location": "Synthetic district",
+    "capacity": 6
+  },
+  "guide-tour-edit.schema.json": {
+    "capacity": 7
+  },
+  "guide-tour.schema.json": {
+    "data": {
+      "id": 1,
+      "title": "Synthetic city tour",
+      "description": null,
+      "location": "Synthetic district",
+      "capacity": 6,
+      "association_price": null,
+      "commission_status": null,
+      "proposed_percentage": null,
+      "is_ready_for_booking": false,
+      "status": "draft",
+      "rejection_reason": null,
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z"
+    }
+  },
+  "guide-tour-list.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "title": "Synthetic city tour",
+        "description": null,
+        "location": "Synthetic district",
+        "capacity": 6,
+        "association_price": null,
+        "commission_status": null,
+        "proposed_percentage": null,
+        "is_ready_for_booking": false,
+        "status": "draft",
+        "rejection_reason": null,
+        "created_at": "2000-01-01T00:00:00.000000Z",
+        "updated_at": "2000-01-01T00:00:00.000000Z"
+      }
+    ]
+  },
+  "guide-availability.schema.json": {
+    "data": {
+      "id": 1,
+      "weekday": 2,
+      "start_time": "09:00",
+      "end_time": "12:00",
+      "is_active": true
+    }
+  },
+  "guide-availability-list.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "weekday": 2,
+        "start_time": "09:00",
+        "end_time": "12:00",
+        "is_active": true
+      }
+    ]
+  },
+  "guide-availability-create.schema.json": {
+    "weekday": 2,
+    "start_time": "09:00",
+    "end_time": "12:00",
+    "is_active": true
+  },
+  "guide-availability-edit.schema.json": {
+    "weekday": 2
+  },
+  "guide-slot.schema.json": {
+    "data": {
+      "id": 1,
+      "date": "2099-01-02",
+      "starts_at": "09:00",
+      "ends_at": "11:00",
+      "capacity": 4,
+      "status": "available",
+      "guide_tour_id": 1,
+      "booked_seats": 0
+    }
+  },
+  "guide-slot-list.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "date": "2099-01-02",
+        "starts_at": "09:00",
+        "ends_at": "11:00",
+        "capacity": 4,
+        "status": "available",
+        "guide_tour_id": 1,
+        "booked_seats": 0
+      }
+    ]
+  },
+  "guide-slot-create.schema.json": {
+    "date": "2099-01-02",
+    "starts_at": "09:00",
+    "ends_at": "11:00",
+    "capacity": 4,
+    "status": "available"
+  },
+  "guide-slot-edit.schema.json": {
+    "date": "2099-01-02"
+  },
+  "guide-commission.schema.json": {
+    "data": {
+      "id": 1,
+      "guide_tour_id": 1,
+      "proposed_percentage": "20.00",
+      "status": "pending",
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z"
+    }
+  },
+  "guide-commission-list.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "guide_tour_id": 1,
+        "proposed_percentage": "20.00",
+        "status": "pending",
+        "created_at": "2000-01-01T00:00:00.000000Z",
+        "updated_at": "2000-01-01T00:00:00.000000Z"
+      }
+    ]
+  },
+  "guide-commission-request.schema.json": {
+    "proposed_percentage": 20
+  },
+  "guide-assignment.schema.json": {
+    "data": {
+      "id": 1,
+      "status": "pending",
+      "invited_at": "2000-01-01T00:00:00.000000Z",
+      "responded_at": null,
+      "guide_note": null,
+      "slots": [],
+      "package": {
+        "id": 1,
+        "name": "Synthetic package",
+        "description": null,
+        "itinerary": null,
+        "starts_on": "2099-01-02",
+        "ends_on": "2099-01-05",
+        "adult_price": "100.00",
+        "child_price": "25.00"
+      }
+    }
+  },
+  "guide-assignment-list.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "status": "pending",
+        "invited_at": "2000-01-01T00:00:00.000000Z",
+        "responded_at": null,
+        "guide_note": null,
+        "slots": [],
+        "package": {
+          "id": 1,
+          "name": "Synthetic package",
+          "description": null,
+          "itinerary": null,
+          "starts_on": "2099-01-02",
+          "ends_on": "2099-01-05",
+          "adult_price": "100.00",
+          "child_price": "25.00"
+        }
+      }
+    ]
+  },
+  "guide-assignment-reject.schema.json": {
+    "guide_note": "Synthetic reason"
+  },
+  "guide-assignment-withdraw.schema.json": {
+    "reason": "Synthetic reason"
+  },
+  "guide-package-slot-create.schema.json": {
+    "starts_at": "2099-01-02T09:00:00Z",
+    "ends_at": "2099-01-02T10:00:00Z",
+    "capacity": 6
+  },
+  "guide-package-slot.schema.json": {
+    "data": {
+      "id": 2,
+      "package_id": 1,
+      "guide_assignment_id": 1,
+      "guide_id": 1,
+      "replacement_assignment_id": null,
+      "starts_at": "2099-01-02T09:00:00Z",
+      "ends_at": "2099-01-02T10:00:00Z",
+      "capacity": 6,
+      "booked_seats": 0,
+      "status": "proposed",
+      "replacement_required": false
+    }
+  },
+  "guide-booking-page.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "booking_number": "SYNTHETIC-BOOKING",
+        "booking_type": "package",
+        "status": "confirmed",
+        "total_amount": "100.00",
+        "participants": {
+          "adults_count": 1,
+          "children_count": 0,
+          "participants_count": 1
+        },
+        "package": {
+          "id": 1,
+          "name": "Synthetic package"
+        },
+        "tour": null,
+        "created_at": "2000-01-01T00:00:00.000000Z",
+        "booked_at": "2000-01-01T00:00:00.000000Z",
+        "visitor": {
+          "name": "Synthetic visitor",
+          "phone": "2025550101"
+        },
+        "slot": {
+          "id": 1,
+          "starts_at": "2000-01-01T00:00:00.000000Z",
+          "ends_at": "2000-01-01T00:00:00.000000Z"
+        }
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/guide/bookings?page=1",
+      "last": "https://cms.example.test/api/guide/bookings?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/guide/bookings?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/guide/bookings",
+      "per_page": 15,
+      "to": 1,
+      "total": 1
+    }
+  },
+  "guide-booking-detail.schema.json": {
+    "data": {
+      "id": 1,
+      "booking_number": "SYNTHETIC-BOOKING",
+      "booking_type": "package",
+      "status": "confirmed",
+      "total_amount": "100.00",
+      "participants": {
+        "adults_count": 1,
+        "children_count": 0,
+        "participants_count": 1
+      },
+      "package": {
+        "id": 1,
+        "name": "Synthetic package"
+      },
+      "tour": null,
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "booked_at": "2000-01-01T00:00:00.000000Z",
+      "visitor": {
+        "name": "Synthetic visitor",
+        "phone": "2025550101",
+        "age": 30,
+        "gender": "female",
+        "alternative_phone": null,
+        "email": null,
+        "has_health_condition": false,
+        "health_condition_details": null
+      },
+      "package_slot": {
+        "id": 1,
+        "starts_at": "2000-01-01T00:00:00.000000Z",
+        "ends_at": "2000-01-01T00:00:00.000000Z"
+      },
+      "guide_slot": null
+    }
+  },
+  "tour-guide-catalogue-detail.schema.json": {
+    "data": {
+      "id": 8,
+      "name": "Synthetic guide",
+      "title": "Guide",
+      "bio": null,
+      "experience_years": 3,
+      "languages": [
+        "Arabic"
+      ],
+      "tour_routes": [
+        "Synthetic route"
+      ],
+      "photo_url": null,
+      "slug": "synthetic-guide"
+    }
+  },
+  "tourism-public-guide.schema.json": {
+    "id": 8,
+    "name": "Synthetic guide",
+    "title": "Guide",
+    "bio": null
+  },
+  "tourism-guide-public-tours.schema.json": [
+    {
+      "id": 1,
+      "title": "Synthetic city tour",
+      "description": null,
+      "location": "Synthetic district",
+      "capacity": 6,
+      "association_price": "100.00"
+    }
+  ],
+  "tourism-guide-public-slots.schema.json": [
+    {
+      "id": 1,
+      "date": "2099-01-02",
+      "starts_at": "09:00:00",
+      "ends_at": "10:00:00",
+      "capacity": 6,
+      "booked_seats": 1,
+      "available_seats": 5,
+      "is_full": false
+    }
+  ],
+  "tourism-past-trip-detail.schema.json": {
+    "data": {
+      "id": 8,
+      "title": "Synthetic trip",
+      "description": null,
+      "cover_image": null,
+      "published_at": "2000-01-01T00:00:00.000000Z",
+      "media": []
+    }
+  },
+  "store-checkout-error.schema.json": {
+    "message": "Online payments are currently unavailable."
+  },
+  "store-order-result.schema.json": {
+    "data": {
+      "id": 6,
+      "status": "pending",
+      "payment_method": "cash_on_delivery",
+      "payment_status": "unpaid",
+      "can_cancel": true,
+      "cancelled_at": null,
+      "cancelled_by": null,
+      "cancellation_reason": null,
+      "completed_at": null,
+      "completed_by": null,
+      "customer": {
+        "name": "Synthetic customer",
+        "phone": "2025550101"
+      },
+      "shipping": {
+        "address": "Synthetic street",
+        "city": "Synthetic city",
+        "governorate": null,
+        "area": null,
+        "street": "Synthetic street",
+        "building": null,
+        "floor": null,
+        "apartment": null,
+        "landmark": null,
+        "notes": null,
+        "fee": "5.00"
+      },
+      "subtotal": "12.00",
+      "discount_amount": "0.00",
+      "shipping_amount": "5.00",
+      "tax_rate": "0.00",
+      "tax_amount": "0.00",
+      "total": "17.00",
+      "total_amount": "17.00",
+      "coupon_code": null,
+      "coupon_type": null,
+      "coupon_value": null,
+      "delivery": {
+        "zone_id": 1,
+        "zone_name": "Synthetic shipping",
+        "governorate": "Synthetic state",
+        "city": "Synthetic city",
+        "area": null,
+        "free_shipping_applied": false
+      },
+      "order_type": "normal",
+      "replacement": null,
+      "latest_invoice": null,
+      "items": [
+        {
+          "id": 1,
+          "product_id": 1,
+          "product_variant_id": null,
+          "product_name": "Synthetic product",
+          "variant_options": null,
+          "quantity": 1,
+          "unit_price": "12.00",
+          "line_total": "12.00"
+        }
+      ],
+      "items_count": 1,
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z"
+    }
+  },
+  "store-order-page.schema.json": {
+    "data": [
+      {
+        "id": 6,
+        "status": "pending",
+        "payment_method": "cash_on_delivery",
+        "payment_status": "unpaid",
+        "can_cancel": true,
+        "cancelled_at": null,
+        "cancelled_by": null,
+        "cancellation_reason": null,
+        "completed_at": null,
+        "completed_by": null,
+        "customer": {
+          "name": "Synthetic customer",
+          "phone": "2025550101"
+        },
+        "shipping": {
+          "address": "Synthetic street",
+          "city": "Synthetic city",
+          "governorate": null,
+          "area": null,
+          "street": "Synthetic street",
+          "building": null,
+          "floor": null,
+          "apartment": null,
+          "landmark": null,
+          "notes": null,
+          "fee": "5.00"
+        },
+        "subtotal": "12.00",
+        "discount_amount": "0.00",
+        "shipping_amount": "5.00",
+        "tax_rate": "0.00",
+        "tax_amount": "0.00",
+        "total": "17.00",
+        "total_amount": "17.00",
+        "coupon_code": null,
+        "coupon_type": null,
+        "coupon_value": null,
+        "delivery": {
+          "zone_id": 1,
+          "zone_name": "Synthetic shipping",
+          "governorate": "Synthetic state",
+          "city": "Synthetic city",
+          "area": null,
+          "free_shipping_applied": false
+        },
+        "order_type": "normal",
+        "replacement": null,
+        "latest_invoice": null,
+        "items": [
+          {
+            "id": 1,
+            "product_id": 1,
+            "product_variant_id": null,
+            "product_name": "Synthetic product",
+            "variant_options": null,
+            "quantity": 1,
+            "unit_price": "12.00",
+            "line_total": "12.00"
+          }
+        ],
+        "items_count": 1,
+        "created_at": "2000-01-01T00:00:00.000000Z",
+        "updated_at": "2000-01-01T00:00:00.000000Z"
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/orders?page=1",
+      "last": "https://cms.example.test/api/orders?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/orders?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/orders",
+      "per_page": 15,
+      "to": 1,
+      "total": 1
+    }
+  },
+  "store-order-cancel-request.schema.json": {
+    "reason": "Synthetic reason"
+  },
+  "store-order-tracking.schema.json": {
+    "data": {
+      "order_id": 6,
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "current_status": "pending",
+      "payment_method": "cash_on_delivery",
+      "payment_status": "unpaid",
+      "total_amount": "17.00",
+      "is_cancelled": false,
+      "is_completed": false,
+      "can_cancel": true,
+      "can_confirm_receipt": false,
+      "next_status": "confirmed",
+      "cancellation_reason": null,
+      "cancelled_at": null,
+      "cancelled_by": null,
+      "timeline": [
+        {
+          "status": "pending",
+          "state": "current",
+          "occurred_at": "2000-01-01T00:00:00.000000Z",
+          "actor_type": "system"
+        }
+      ]
+    }
+  },
+  "store-delivery-query.schema.json": {
+    "address_id": 4
+  },
+  "store-delivery-quote.schema.json": {
+    "data": {
+      "available": true,
+      "zone_id": 1,
+      "zone_name": "Synthetic shipping",
+      "shipping_amount": "5.00",
+      "free_shipping_threshold": null,
+      "qualifies_for_free_shipping": false
+    }
+  },
+  "store-checkout-quote-request.schema.json": {
+    "address_id": 4
+  },
+  "store-checkout-quote.schema.json": {
+    "data": {
+      "subtotal": "12.00",
+      "discount": "0.00",
+      "delivery": "5.00",
+      "tax_rate": "0.00",
+      "tax": "0.00",
+      "total": "17.00",
+      "currency": "EGP",
+      "coupon": null,
+      "delivery_context": {
+        "zone_name": "Synthetic shipping",
+        "free_shipping_applied": false
+      }
+    }
+  },
+  "store-cash-checkout-request.schema.json": {
+    "payment_method": "cash_on_delivery",
+    "address_id": 4,
+    "idempotency_key": "example-request-0001"
+  },
+  "store-online-order-request.schema.json": {
+    "address_id": 4,
+    "idempotency_key": "example-request-0002",
+    "billing": {
+      "first_name": "Synthetic",
+      "last_name": "Customer",
+      "country": "EG"
+    }
+  },
+  "store-online-order.schema.json": {
+    "data": {
+      "order": {
+        "id": 4,
+        "status": "pending",
+        "payment_status": "unpaid",
+        "total": "17.00",
+        "currency": "EGP"
+      },
+      "payment": {
+        "id": 5,
+        "status": "pending",
+        "amount_minor": 1700,
+        "currency": "EGP",
+        "checkout_ready": false
+      }
+    }
+  },
+  "store-online-checkout.schema.json": {
+    "data": {
+      "payment_id": 5,
+      "attempt_id": 3,
+      "status": "processing",
+      "checkout_url": "https://payments.example.test/checkout/example",
+      "expires_at": "2000-01-01T00:00:00.000000Z"
+    }
+  },
+  "store-invoice.schema.json": {
+    "data": {
+      "id": 10,
+      "order_id": 6,
+      "invoice_number": "INV-2000-000001",
+      "version_number": 1,
+      "event_type": "order_created",
+      "order_status": "pending",
+      "order_status_label": "قيد المراجعة",
+      "payment_status": "unpaid",
+      "payment_status_label": "غير مدفوع",
+      "financials": {
+        "subtotal": "12.00",
+        "discount": "0.00",
+        "coupon_discount": "0.00",
+        "shipping_fee": "5.00",
+        "shipping": "5.00",
+        "tax_rate": "0.00",
+        "tax": "0.00",
+        "tax_amount": "0.00",
+        "other_adjustments": "0.00",
+        "total": "17.00",
+        "coupon_code": null
+      },
+      "customer": {
+        "name": "Synthetic customer",
+        "phone": "2025550101"
+      },
+      "shipping": {
+        "address": "Synthetic street",
+        "city": "Synthetic city",
+        "governorate": null,
+        "area": null,
+        "street": "Synthetic street",
+        "building": null,
+        "floor": null,
+        "apartment": null,
+        "landmark": null,
+        "notes": null
+      },
+      "issued_at": "2000-01-01T00:00:00.000000Z",
+      "snapshot": {
+        "invoice": {
+          "number": "INV-2000-000001",
+          "issued_at": "2000-01-01T00:00:00.000000Z"
+        },
+        "company": [],
+        "order": {
+          "reference": "#6",
+          "ordered_at": "2000-01-01T00:00:00.000000Z",
+          "status": "pending",
+          "payment_method": "cash_on_delivery",
+          "payment_status": "unpaid"
+        },
+        "customer": {
+          "name": "Synthetic customer",
+          "phone": "2025550101"
+        },
+        "shipping": {
+          "address": "Synthetic street",
+          "city": "Synthetic city",
+          "governorate": null,
+          "area": null,
+          "street": "Synthetic street",
+          "building": null,
+          "floor": null,
+          "apartment": null,
+          "landmark": null,
+          "notes": null
+        },
+        "items": [
+          {
+            "product_name": "Synthetic product",
+            "variant_options": null,
+            "quantity": 1,
+            "unit_price": "12.00",
+            "line_total": "12.00"
+          }
+        ],
+        "financials": {
+          "subtotal": "12.00",
+          "discount": "0.00",
+          "coupon_discount": "0.00",
+          "shipping_fee": "5.00",
+          "shipping": "5.00",
+          "tax_rate": "0.00",
+          "tax": "0.00",
+          "tax_amount": "0.00",
+          "other_adjustments": "0.00",
+          "total": "17.00",
+          "coupon_code": null
+        }
+      }
+    }
+  },
+  "store-invoice-page.schema.json": {
+    "data": [
+      {
+        "id": 10,
+        "order_id": 6,
+        "invoice_number": "INV-2000-000001",
+        "version_number": 1,
+        "event_type": "order_created",
+        "order_status": "pending",
+        "order_status_label": "قيد المراجعة",
+        "payment_status": "unpaid",
+        "payment_status_label": "غير مدفوع",
+        "financials": {
+          "subtotal": "12.00",
+          "discount": "0.00",
+          "coupon_discount": "0.00",
+          "shipping_fee": "5.00",
+          "shipping": "5.00",
+          "tax_rate": "0.00",
+          "tax": "0.00",
+          "tax_amount": "0.00",
+          "other_adjustments": "0.00",
+          "total": "17.00",
+          "coupon_code": null
+        },
+        "customer": {
+          "name": "Synthetic customer",
+          "phone": "2025550101"
+        },
+        "shipping": {
+          "address": "Synthetic street",
+          "city": "Synthetic city",
+          "governorate": null,
+          "area": null,
+          "street": "Synthetic street",
+          "building": null,
+          "floor": null,
+          "apartment": null,
+          "landmark": null,
+          "notes": null
+        },
+        "issued_at": "2000-01-01T00:00:00.000000Z",
+        "snapshot": {
+          "invoice": {
+            "number": "INV-2000-000001",
+            "issued_at": "2000-01-01T00:00:00.000000Z"
+          },
+          "company": [],
+          "order": {
+            "reference": "#6",
+            "ordered_at": "2000-01-01T00:00:00.000000Z",
+            "status": "pending",
+            "payment_method": "cash_on_delivery",
+            "payment_status": "unpaid"
+          },
+          "customer": {
+            "name": "Synthetic customer",
+            "phone": "2025550101"
+          },
+          "shipping": {
+            "address": "Synthetic street",
+            "city": "Synthetic city",
+            "governorate": null,
+            "area": null,
+            "street": "Synthetic street",
+            "building": null,
+            "floor": null,
+            "apartment": null,
+            "landmark": null,
+            "notes": null
+          },
+          "items": [
+            {
+              "product_name": "Synthetic product",
+              "variant_options": null,
+              "quantity": 1,
+              "unit_price": "12.00",
+              "line_total": "12.00"
+            }
+          ],
+          "financials": {
+            "subtotal": "12.00",
+            "discount": "0.00",
+            "coupon_discount": "0.00",
+            "shipping_fee": "5.00",
+            "shipping": "5.00",
+            "tax_rate": "0.00",
+            "tax": "0.00",
+            "tax_amount": "0.00",
+            "other_adjustments": "0.00",
+            "total": "17.00",
+            "coupon_code": null
+          }
+        }
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/invoices?page=1",
+      "last": "https://cms.example.test/api/invoices?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/invoices?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/invoices",
+      "per_page": 15,
+      "to": 1,
+      "total": 1
+    }
+  },
+  "store-refund-destination-request.schema.json": {
+    "preferred_method": "cash"
+  },
+  "store-return-request.schema.json": {
+    "requested_resolution": "refund",
+    "items": [
+      {
+        "order_item_id": 1,
+        "quantity": 1,
+        "reason_code": "wrong_item"
+      }
+    ]
+  },
+  "store-return.schema.json": {
+    "data": {
+      "id": 8,
+      "return_number": "RTN-2000-000001",
+      "order_id": 6,
+      "status": "requested",
+      "status_label": "requested",
+      "requested_resolution": "refund",
+      "requested_resolution_label": "refund",
+      "customer_note": null,
+      "received_at": null,
+      "settled_at": null,
+      "requested_at": "2000-01-01T00:00:00.000000Z",
+      "reviewed_at": null,
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z",
+      "items": []
+    }
+  },
+  "store-return-page.schema.json": {
+    "data": [
+      {
+        "id": 8,
+        "return_number": "RTN-2000-000001",
+        "order_id": 6,
+        "status": "requested",
+        "status_label": "requested",
+        "requested_resolution": "refund",
+        "requested_resolution_label": "refund",
+        "customer_note": null,
+        "received_at": null,
+        "settled_at": null,
+        "requested_at": "2000-01-01T00:00:00.000000Z",
+        "reviewed_at": null,
+        "created_at": "2000-01-01T00:00:00.000000Z",
+        "updated_at": "2000-01-01T00:00:00.000000Z",
+        "items": []
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/returns?page=1",
+      "last": "https://cms.example.test/api/returns?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/returns?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/returns",
+      "per_page": 15,
+      "to": 1,
+      "total": 1
+    }
+  },
+  "store-credit-note.schema.json": {
+    "data": {
+      "id": 1,
+      "credit_note_number": "CR-EXAMPLE",
+      "return_id": 8,
+      "refund_id": 1,
+      "order_id": 6,
+      "original_invoice_number": "INV-EXAMPLE",
+      "refund_number": "RF-EXAMPLE",
+      "total_refund": "12.00",
+      "refund_method": "cash",
+      "issued_at": "2000-01-01T00:00:00.000000Z"
+    }
+  },
+  "store-credit-note-page.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "credit_note_number": "CR-EXAMPLE",
+        "return_id": 8,
+        "refund_id": 1,
+        "order_id": 6,
+        "original_invoice_number": "INV-EXAMPLE",
+        "refund_number": "RF-EXAMPLE",
+        "total_refund": "12.00",
+        "refund_method": "cash",
+        "issued_at": "2000-01-01T00:00:00.000000Z"
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/credit-notes?page=1",
+      "last": "https://cms.example.test/api/credit-notes?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/credit-notes?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/credit-notes",
+      "per_page": 15,
+      "to": 1,
+      "total": 1
+    }
+  },
+  "public-view-counter.schema.json": {
+    "data": {
+      "counted": true,
+      "views_count": 2
+    }
+  },
+  "dissertation-card.schema.json": {
+    "id": 1,
+    "slug": "synthetic",
+    "title": "Synthetic title",
+    "researcher_name": "Synthetic researcher",
+    "university": "Example University",
+    "college": null,
+    "year": 2025,
+    "specialization": "Example field",
+    "participation_type": "Author",
+    "degree": "PhD",
+    "abstract": "Synthetic abstract",
+    "views_count": 0
+  },
+  "dissertation-filters.schema.json": {
+    "data": {
+      "years": [
+        2025
+      ],
+      "universities": [
+        "Example University"
+      ],
+      "specializations": [
+        "Example field"
+      ],
+      "participation_types": [
+        "Author"
+      ],
+      "degrees": [
+        "PhD"
+      ]
+    }
+  },
+  "dissertation-stats.schema.json": {
+    "data": {
+      "total_dissertations": 1,
+      "universities_count": 1,
+      "specializations_count": 1
+    }
+  },
+  "dissertation-detail.schema.json": {
+    "data": {
+      "id": 1,
+      "slug": "synthetic",
+      "title": "Synthetic title",
+      "researcher_name": "Synthetic researcher",
+      "university": "Example University",
+      "college": null,
+      "year": 2025,
+      "specialization": "Example field",
+      "participation_type": "Author",
+      "degree": "PhD",
+      "abstract": "Synthetic abstract",
+      "views_count": 0,
+      "participation_description": null,
+      "source_type": "file",
+      "file_path": null,
+      "has_file": true,
+      "file_url": "https://cms.example.test/api/dissertations/synthetic/read",
+      "source_link": null,
+      "keywords": [],
+      "is_published": true,
+      "status": "published",
+      "published_at": "2000-01-01T00:00:00.000000Z",
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z"
+    },
+    "related_dissertations": []
+  },
+  "listening-session-item.schema.json": {
+    "id": 1,
+    "slug": "synthetic",
+    "title": "Synthetic title",
+    "sequence_number": 1,
+    "date_label": "2025",
+    "duration_minutes": 3,
+    "description": "Synthetic audio session",
+    "audio_source_type": "link",
+    "audio_url": "https://media.example.test/example.mp3",
+    "audio_download_allowed": false,
+    "published_at": "2000-01-01T00:00:00.000000Z",
+    "views_count": 0
+  },
+  "listening-series-detail.schema.json": {
+    "data": {
+      "id": 1,
+      "slug": "synthetic",
+      "title": "Synthetic title",
+      "short_title": "Example",
+      "category": "Example section",
+      "description": "Synthetic series",
+      "period_label": "2025",
+      "visual_variant": "gold",
+      "sessions_count": 1,
+      "first_session_slug": "synthetic",
+      "views_count": 0,
+      "book_source_type": null,
+      "book_url": null,
+      "book_download_allowed": false,
+      "published_at": "2000-01-01T00:00:00.000000Z",
+      "sessions": [
+        {
+          "id": 1,
+          "slug": "synthetic",
+          "title": "Synthetic title",
+          "sequence_number": 1,
+          "date_label": "2025",
+          "duration_minutes": 3,
+          "description": "Synthetic audio session",
+          "audio_source_type": "link",
+          "audio_url": "https://media.example.test/example.mp3",
+          "audio_download_allowed": false,
+          "published_at": "2000-01-01T00:00:00.000000Z",
+          "views_count": 0
+        }
+      ]
+    }
+  },
+  "listening-session-detail.schema.json": {
+    "data": {
+      "series": {
+        "id": 1,
+        "slug": "synthetic",
+        "title": "Synthetic title",
+        "short_title": "Example",
+        "category": "Example section",
+        "description": "Synthetic series",
+        "period_label": "2025",
+        "visual_variant": "gold",
+        "sessions_count": 1,
+        "first_session_slug": "synthetic",
+        "views_count": 0,
+        "book_source_type": null,
+        "book_url": null,
+        "book_download_allowed": false,
+        "published_at": "2000-01-01T00:00:00.000000Z"
+      },
+      "session": {
+        "id": 1,
+        "slug": "synthetic",
+        "title": "Synthetic title",
+        "sequence_number": 1,
+        "date_label": "2025",
+        "duration_minutes": 3,
+        "description": "Synthetic audio session",
+        "audio_source_type": "link",
+        "audio_url": "https://media.example.test/example.mp3",
+        "audio_download_allowed": false,
+        "published_at": "2000-01-01T00:00:00.000000Z",
+        "views_count": 0
+      },
+      "previous_session": null,
+      "next_session": null
+    }
+  },
+  "scientific-fatwa-card.schema.json": {
+    "id": 1,
+    "slug": "synthetic",
+    "title": "Synthetic title",
+    "category": "Example category",
+    "category_id": 1,
+    "date_label": "2025",
+    "is_featured": true,
+    "published_at": "2000-01-01T00:00:00.000000Z",
+    "views_count": 0,
+    "question_excerpt": "Synthetic question",
+    "answer_excerpt": "Synthetic answer",
+    "sources_count": 0
+  },
+  "scientific-fatwa-home.schema.json": {
+    "data": {
+      "featured": null,
+      "categories": [],
+      "stats": {
+        "published_items": 0,
+        "categories": 0
+      }
+    }
+  },
+  "scientific-fatwa-options.schema.json": {
+    "data": {
+      "categories": [
+        "Example category"
+      ],
+      "category_options": [
+        {
+          "id": 1,
+          "name": "Example category",
+          "slug": "example",
+          "is_active": true,
+          "sort_order": 0
+        }
+      ]
+    }
+  },
+  "scientific-fatwa-detail.schema.json": {
+    "data": {
+      "id": 1,
+      "slug": "synthetic",
+      "title": "Synthetic title",
+      "category": "Example category",
+      "category_id": 1,
+      "date_label": "2025",
+      "is_featured": true,
+      "published_at": "2000-01-01T00:00:00.000000Z",
+      "views_count": 0,
+      "question": "Synthetic question",
+      "answer": "Synthetic answer",
+      "sources": [],
+      "keywords": [],
+      "is_listed": false,
+      "public_url": "https://frontend.example.test/scientific-fatwas/synthetic"
+    },
+    "related": []
+  },
+  "scientific-library-card.schema.json": {
+    "id": 1,
+    "slug": "synthetic",
+    "title": "Synthetic title",
+    "short_title": null,
+    "description": "Synthetic work",
+    "content_type": "Example format",
+    "scientific_field": "Example field",
+    "pages_count": 10,
+    "cover_url": null,
+    "views_count": 0,
+    "reader_available": true
+  },
+  "scientific-library-filters.schema.json": {
+    "data": {
+      "content_types": [
+        "Example format"
+      ],
+      "scientific_fields": [
+        "Example field"
+      ]
+    }
+  },
+  "scientific-library-home.schema.json": {
+    "data": {
+      "featured": null,
+      "items": [],
+      "stats": {
+        "materials_count": 0,
+        "scientific_fields_count": 0
+      }
+    }
+  },
+  "scientific-library-detail.schema.json": {
+    "data": {
+      "item": {
+        "id": 1,
+        "slug": "synthetic",
+        "title": "Synthetic title",
+        "short_title": null,
+        "description": "Synthetic work",
+        "content_type": "Example format",
+        "scientific_field": "Example field",
+        "pages_count": 10,
+        "cover_url": null,
+        "views_count": 0,
+        "author_name": null,
+        "edition": "Example edition",
+        "publication_info": null,
+        "source_type": "file",
+        "source_url": "https://cms.example.test/api/scientific-library/items/synthetic/read",
+        "reader_url": "https://cms.example.test/api/scientific-library/items/synthetic/read",
+        "download_allowed": false,
+        "download_url": null,
+        "keywords": [],
+        "is_featured": false,
+        "is_published": true,
+        "published_at": "2000-01-01T00:00:00.000000Z",
+        "created_at": "2000-01-01T00:00:00.000000Z",
+        "updated_at": "2000-01-01T00:00:00.000000Z"
+      },
+      "related_items": []
+    }
+  },
+  "scientific-video-card.schema.json": {
+    "id": 1,
+    "slug": "synthetic",
+    "title": "Synthetic title",
+    "category": "Example category",
+    "description": "Synthetic video",
+    "duration_minutes": 3,
+    "duration_label": "3 دقيقة",
+    "date_label": "2025",
+    "thumbnail_url": null,
+    "views_count": 0,
+    "preview_url": null
+  },
+  "scientific-video-filters.schema.json": {
+    "data": {
+      "categories": [
+        "Example category"
+      ]
+    }
+  },
+  "scientific-video-detail.schema.json": {
+    "data": {
+      "item": {
+        "id": 1,
+        "slug": "synthetic",
+        "title": "Synthetic title",
+        "category": "Example category",
+        "description": "Synthetic video",
+        "duration_minutes": 3,
+        "duration_label": "3 دقيقة",
+        "date_label": "2025",
+        "thumbnail_url": null,
+        "views_count": 0,
+        "source_type": "link",
+        "source_url": "https://media.example.test/example.mp4",
+        "watch_url": "https://media.example.test/example.mp4",
+        "embed_url": null,
+        "download_allowed": false,
+        "download_url": null
+      },
+      "related_items": []
+    }
+  },
+  "hadith-card-gallery-item.schema.json": {
+    "id": 1,
+    "slug": "synthetic",
+    "title": "Synthetic title",
+    "alt_text": "Synthetic image",
+    "image_url": "https://cms.example.test/media/synthetic.webp",
+    "sort_order": 0,
+    "views_count": 0
+  },
+  "hadith-project-detail.schema.json": {
+    "data": {
+      "id": 1,
+      "slug": "synthetic",
+      "title": "Synthetic title",
+      "eyebrow": null,
+      "description": null,
+      "accent": "brown",
+      "sort_order": 0,
+      "cards_count": 1,
+      "cover_card": {
+        "id": 1,
+        "slug": "synthetic",
+        "title": "Synthetic title",
+        "alt_text": "Synthetic image",
+        "image_url": "https://cms.example.test/media/synthetic.webp",
+        "sort_order": 0,
+        "views_count": 0
+      },
+      "cover_image_url": "https://cms.example.test/media/synthetic.webp",
+      "cover_alt_text": "Synthetic image",
+      "cover_is_fallback": true,
+      "gallery_preview": [
+        {
+          "id": 1,
+          "slug": "synthetic",
+          "title": "Synthetic title",
+          "alt_text": "Synthetic image",
+          "image_url": "https://cms.example.test/media/synthetic.webp",
+          "sort_order": 0,
+          "views_count": 0
+        }
+      ],
+      "gallery_count": 1,
+      "gallery_has_more": false,
+      "cards": [
+        {
+          "id": 1,
+          "slug": "synthetic",
+          "title": "Synthetic title",
+          "alt_text": "Synthetic image",
+          "image_url": "https://cms.example.test/media/synthetic.webp",
+          "sort_order": 0,
+          "views_count": 0
+        }
+      ],
+      "views_count": 0
+    }
+  },
+  "hadith-project-gallery.schema.json": {
+    "project": {
+      "id": 1,
+      "slug": "synthetic",
+      "title": "Synthetic title"
+    },
+    "data": [
+      {
+        "id": 1,
+        "slug": "synthetic",
+        "title": "Synthetic title",
+        "alt_text": "Synthetic image",
+        "image_url": "https://cms.example.test/media/synthetic.webp",
+        "sort_order": 0,
+        "views_count": 0
+      }
+    ],
+    "links": {
+      "first": "https://cms.example.test/api/hadith-cards/projects/synthetic/gallery?page=1",
+      "last": "https://cms.example.test/api/hadith-cards/projects/synthetic/gallery?page=1",
+      "prev": null,
+      "next": null
+    },
+    "meta": {
+      "current_page": 1,
+      "from": 1,
+      "last_page": 1,
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/hadith-cards/projects/synthetic/gallery?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "path": "https://cms.example.test/api/hadith-cards/projects/synthetic/gallery",
+      "per_page": 15,
+      "to": 1,
+      "total": 1
+    }
+  },
+  "library-visit-detail.schema.json": {
+    "data": {
+      "id": 1,
+      "name": "Synthetic visitor",
+      "visit_date": "2000-01-01T00:00:00.000000Z",
+      "image_url": "/api/library-indexes/golden-visits/1/image",
+      "visitor_comment": null,
+      "word_image_url": null
+    }
+  },
+  "library-index-summary.schema.json": {
+    "data": {
+      "golden_visits": 1,
+      "guests": 0,
+      "total": 1
+    }
+  },
+  "library-subject-index-detail.schema.json": {
+    "data": {
+      "number": "A-1",
+      "code": "S",
+      "subject": "Synthetic index",
+      "titleCount": 1,
+      "volumeCount": 1,
+      "coverCount": 0,
+      "pdfUrl": null,
+      "books": [
+        {
+          "id": "1",
+          "title": "Synthetic book",
+          "attachments": null,
+          "publisher": null,
+          "edition": null,
+          "publicationYear": null,
+          "classification": null,
+          "notes": null
+        }
+      ]
+    }
+  },
+  "library-book-rating.schema.json": {
+    "message": "تم التقييم بنجاح",
+    "average_rating": 4.5
+  },
+  "library-book-rating-errors.schema.json": {
+    "errors": {
+      "rating": [
+        "Synthetic required field error."
+      ]
+    }
+  },
+  "library-book-rating-request.schema.json": {
+    "rating": 4.5
+  },
+  "library-category-books.schema.json": {
+    "area": {
+      "id": 1,
+      "name": "Synthetic area",
+      "slug": "synthetic-area",
+      "description": null
+    },
+    "category": {
+      "id": 2,
+      "name": "Synthetic category",
+      "slug": "synthetic-category",
+      "description": null,
+      "books_count": 0
+    },
+    "books": {
+      "current_page": 1,
+      "data": [],
+      "first_page_url": "https://cms.example.test/api/library/books?page=1",
+      "from": null,
+      "last_page": 1,
+      "last_page_url": "https://cms.example.test/api/library/books?page=1",
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "page": null,
+          "active": false
+        },
+        {
+          "url": "https://cms.example.test/api/library/books?page=1",
+          "label": "1",
+          "page": 1,
+          "active": true
+        },
+        {
+          "url": null,
+          "label": "Next &raquo;",
+          "page": null,
+          "active": false
+        }
+      ],
+      "next_page_url": null,
+      "path": "https://cms.example.test/api/library/books",
+      "per_page": 20,
+      "prev_page_url": null,
+      "to": null,
+      "total": 0
+    }
+  },
+  "legacy-field-errors.schema.json": {
+    "errors": {
+      "name": [
+        "A synthetic required field message."
+      ]
+    }
+  },
+  "legacy-section-item.schema.json": {
+    "id": 1,
+    "name": "Synthetic section",
+    "slug": "synthetic",
+    "description": null,
+    "is_active": true,
+    "module": "articles",
+    "parent_id": null,
+    "sort_order": 0,
+    "user_id": null,
+    "created_at": "2000-01-01T00:00:00.000000Z",
+    "updated_at": "2000-01-01T00:00:00.000000Z"
+  },
+  "legacy-sections.schema.json": [
+    {
+      "id": 1,
+      "name": "Synthetic section",
+      "slug": "synthetic",
+      "description": null,
+      "is_active": true,
+      "module": "articles",
+      "parent_id": null,
+      "sort_order": 0,
+      "user_id": null,
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z"
+    }
+  ],
+  "article-detail.schema.json": {
+    "article": {
+      "id": 1,
+      "title": "Synthetic title",
+      "slug": "synthetic",
+      "is_pinned": false,
+      "excerpt": null,
+      "content": "<p>Synthetic news.</p>",
+      "author_name": null,
+      "featured_image": null,
+      "section": {
+        "id": 1,
+        "name": "Synthetic section",
+        "slug": "synthetic"
+      },
+      "media": [],
+      "gregorian_date": null,
+      "hijri_date": null,
+      "duration": null,
+      "location": null,
+      "references": null,
+      "keywords": null,
+      "published_at": "2000-01-01T00:00:00.000000Z",
+      "views_count": 1,
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z"
+    }
+  },
+  "legacy-user-profile.schema.json": {
+    "id": 1,
+    "name": "Synthetic customer",
+    "email": "customer@example.test",
+    "email_verified_at": null,
+    "role": "customer",
+    "is_active": true,
+    "deleted_at": null,
+    "seo_permissions": null,
+    "reports_permissions": null,
+    "dashboard_permissions": null,
+    "created_at": "2000-01-01T00:00:00.000000Z",
+    "updated_at": "2000-01-01T00:00:00.000000Z"
+  },
+  "legacy-user-update.schema.json": {
+    "name": "Synthetic updated account"
+  },
+  "legacy-user-updated.schema.json": {
+    "message": "Account updated.",
+    "user": {
+      "id": 1,
+      "name": "Synthetic customer",
+      "email": "customer@example.test",
+      "email_verified_at": null,
+      "role": "customer",
+      "is_active": true,
+      "deleted_at": null,
+      "seo_permissions": null,
+      "reports_permissions": null,
+      "dashboard_permissions": null,
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z"
+    }
+  },
+  "legacy-audio-detail.schema.json": {
+    "id": 1,
+    "section_id": 1,
+    "user_id": 1,
+    "description": null,
+    "keywords": null,
+    "views_count": 1,
+    "rating": 0,
+    "section": {
+      "id": 1,
+      "name": "Synthetic section",
+      "slug": "synthetic",
+      "description": null,
+      "is_active": true,
+      "module": "articles",
+      "parent_id": null,
+      "sort_order": 0,
+      "user_id": null,
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z"
+    },
+    "user": {
+      "id": 1,
+      "name": "Synthetic customer",
+      "email": "customer@example.test",
+      "email_verified_at": null,
+      "role": "customer",
+      "is_active": true,
+      "deleted_at": null,
+      "seo_permissions": null,
+      "reports_permissions": null,
+      "dashboard_permissions": null,
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z"
+    },
+    "created_at": "2000-01-01T00:00:00.000000Z",
+    "updated_at": "2000-01-01T00:00:00.000000Z",
+    "title": "Synthetic example",
+    "type": "link",
+    "file_path": null,
+    "url": "https://media.example.test/fixture",
+    "thumbnail": null,
+    "embed_url": "https://media.example.test/fixture"
+  },
+  "legacy-gallery-detail.schema.json": {
+    "id": 1,
+    "section_id": 1,
+    "user_id": 1,
+    "description": null,
+    "keywords": null,
+    "views_count": 1,
+    "rating": 0,
+    "section": {
+      "id": 1,
+      "name": "Synthetic section",
+      "slug": "synthetic",
+      "description": null,
+      "is_active": true,
+      "module": "articles",
+      "parent_id": null,
+      "sort_order": 0,
+      "user_id": null,
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z"
+    },
+    "user": {
+      "id": 1,
+      "name": "Synthetic customer",
+      "email": "customer@example.test",
+      "email_verified_at": null,
+      "role": "customer",
+      "is_active": true,
+      "deleted_at": null,
+      "seo_permissions": null,
+      "reports_permissions": null,
+      "dashboard_permissions": null,
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z"
+    },
+    "created_at": "2000-01-01T00:00:00.000000Z",
+    "updated_at": "2000-01-01T00:00:00.000000Z",
+    "name": "Synthetic gallery",
+    "cover_image": null,
+    "images": [
+      {
+        "id": 1,
+        "gallery_id": 1,
+        "image_path": "https://media.example.test/fixture.jpg",
+        "sort_order": 0,
+        "created_at": "2000-01-01T00:00:00.000000Z",
+        "updated_at": "2000-01-01T00:00:00.000000Z"
+      }
+    ]
+  },
+  "legacy-visual-detail.schema.json": {
+    "id": 1,
+    "section_id": 1,
+    "user_id": 1,
+    "description": null,
+    "keywords": null,
+    "views_count": 1,
+    "rating": 0,
+    "section": {
+      "id": 1,
+      "name": "Synthetic section",
+      "slug": "synthetic",
+      "description": null,
+      "is_active": true,
+      "module": "articles",
+      "parent_id": null,
+      "sort_order": 0,
+      "user_id": null,
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z"
+    },
+    "user": {
+      "id": 1,
+      "name": "Synthetic customer",
+      "email": "customer@example.test",
+      "email_verified_at": null,
+      "role": "customer",
+      "is_active": true,
+      "deleted_at": null,
+      "seo_permissions": null,
+      "reports_permissions": null,
+      "dashboard_permissions": null,
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z"
+    },
+    "created_at": "2000-01-01T00:00:00.000000Z",
+    "updated_at": "2000-01-01T00:00:00.000000Z",
+    "title": "Synthetic example",
+    "type": "link",
+    "file_path": null,
+    "url": "https://media.example.test/fixture",
+    "thumbnail": null,
+    "media_type": null,
+    "media_type_source": "unknown",
+    "media_url": null
+  },
+  "issue-detail.schema.json": {
+    "id": 1,
+    "title": "Synthetic title",
+    "slug": "synthetic",
+    "issue_number": 1,
+    "cover_image": null,
+    "cover_image_alt": null,
+    "pdf_file": null,
+    "hijri_date": null,
+    "gregorian_date": null,
+    "views_count": 1,
+    "status": "published",
+    "published_at": "2000-01-01T00:00:00.000000Z",
+    "is_featured": false,
+    "sort_order": 0,
+    "user_id": null,
+    "created_at": "2000-01-01T00:00:00.000000Z",
+    "updated_at": "2000-01-01T00:00:00.000000Z"
+  },
+  "section-content-block.schema.json": {
+    "type": "article",
+    "body": "<p>Synthetic content.</p>"
+  },
+  "section-page-navigation.schema.json": {
+    "data": [
+      {
+        "id": 1,
+        "title": "Synthetic title",
+        "slug": "synthetic",
+        "description": null
+      }
+    ]
+  },
+  "section-page-detail.schema.json": {
+    "data": {
+      "id": 1,
+      "title": "Synthetic title",
+      "slug": "synthetic",
+      "description": null,
+      "is_published": true,
+      "sort_order": 0,
+      "blocks": [
+        {
+          "type": "article",
+          "body": "<p>Synthetic text.</p>"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z",
+      "section": "programs"
+    }
+  },
+  "governance-page-detail.schema.json": {
+    "data": {
+      "id": 1,
+      "title": "Synthetic title",
+      "slug": "synthetic",
+      "description": null,
+      "is_published": true,
+      "sort_order": 0,
+      "blocks": [
+        {
+          "type": "article",
+          "body": "<p>Synthetic text.</p>"
+        }
+      ],
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z",
+      "parent_id": null,
+      "is_section": false
+    }
+  },
+  "legacy-feedback-request.schema.json": {
+    "name": "Synthetic visitor",
+    "email": "visitor@example.test",
+    "message": "Synthetic suggestion",
+    "type": "suggestion"
+  },
+  "platform-rating-request.schema.json": {
+    "rating": 5
+  },
+  "feedback-track-response.schema.json": {
+    "request_number": "FB-SYNTHETIC",
+    "type": "complaint",
+    "type_label": "Complaint",
+    "status": "new",
+    "status_label": "New",
+    "submitted_at": "2000-01-01T00:00:00.000000Z",
+    "updated_at": "2000-01-01T00:00:00.000000Z",
+    "reply": null,
+    "replied_at": null
+  },
+  "feedback-track-request.schema.json": {
+    "request_number": "FB-SYNTHETIC",
+    "contact": "visitor@example.test"
+  },
+  "job-application-status.schema.json": {
+    "status": "new",
+    "created_at": "2000-01-01"
+  },
+  "job-application-status-request.schema.json": {
+    "request_number": "JOB-SYNTHETIC",
+    "phone_number": "0501234567"
+  },
+  "page-preview.schema.json": {
+    "data": {
+      "path": "synthetic-page",
+      "title": "Synthetic preview",
+      "content": {
+        "schema_version": 1,
+        "sections": [
+          {
+            "id": "00000000-0000-4000-8000-000000000001",
+            "type": "hero",
+            "version": 1,
+            "is_visible": true,
+            "data": {
+              "variant": "centered",
+              "title": "Synthetic home"
+            },
+            "settings": {
+              "theme": "default",
+              "spacing": "medium"
+            }
+          },
+          {
+            "id": "00000000-0000-4000-8000-000000000002",
+            "type": "rich_content",
+            "version": 1,
+            "is_visible": true,
+            "data": {
+              "html": "<p>Synthetic body.</p>"
+            },
+            "settings": {
+              "theme": "default",
+              "spacing": "medium"
+            }
+          }
+        ]
+      },
+      "seo": {
+        "title": "Synthetic meta title"
+      },
+      "media": {},
+      "is_preview": true
+    }
+  },
+  "facility-statistics.schema.json": {
+    "data": {
+      "partnerships": 1,
+      "publications": 2,
+      "institutions": 3,
+      "individuals": 4
+    }
+  },
+  "generic-document.schema.json": {
+    "id": 1,
+    "title": "Synthetic document",
+    "description": null,
+    "source_type": "link",
+    "file_path": null,
+    "source_link": "https://media.example.test/example.pdf",
+    "cover_type": "auto",
+    "cover_path": null,
+    "keywords": null,
+    "file_type": null,
+    "file_size": null,
+    "views_count": 0,
+    "downloads_count": 0,
+    "user_id": null,
+    "section_id": null,
+    "user": null,
+    "section": null,
+    "created_at": "2000-01-01T00:00:00.000000Z",
+    "updated_at": "2000-01-01T00:00:00.000000Z"
+  },
+  "governance-document.schema.json": {
+    "id": 2,
+    "title": "Synthetic regulation",
+    "description": null,
+    "governance_type": "regulations",
+    "is_published": true,
+    "published_at": "2000-01-01",
+    "report_year": null,
+    "sort_order": 0,
+    "file_type": "pdf",
+    "file_size": 40,
+    "file_url": "https://cms.example.test/api/documents/2/file?governance_type=regulations",
+    "download_url": "https://cms.example.test/api/documents/2/file?governance_type=regulations&download=1"
+  },
+  "documents-index.schema.json": {
+    "current_page": 1,
+    "data": [
+      {
+        "id": 1,
+        "title": "Synthetic document",
+        "description": null,
+        "source_type": "link",
+        "file_path": null,
+        "source_link": "https://media.example.test/example.pdf",
+        "cover_type": "auto",
+        "cover_path": null,
+        "keywords": null,
+        "file_type": null,
+        "file_size": null,
+        "views_count": 0,
+        "downloads_count": 0,
+        "user_id": null,
+        "section_id": null,
+        "user": null,
+        "section": null,
+        "created_at": "2000-01-01T00:00:00.000000Z",
+        "updated_at": "2000-01-01T00:00:00.000000Z"
+      }
+    ],
+    "first_page_url": "https://cms.example.test/api/library/books?page=1",
+    "from": 1,
+    "last_page": 1,
+    "last_page_url": "https://cms.example.test/api/library/books?page=1",
+    "links": [
+      {
+        "url": null,
+        "label": "&laquo; Previous",
+        "page": null,
+        "active": false
+      },
+      {
+        "url": "https://cms.example.test/api/library/books?page=1",
+        "label": "1",
+        "page": 1,
+        "active": true
+      },
+      {
+        "url": null,
+        "label": "Next &raquo;",
+        "page": null,
+        "active": false
+      }
+    ],
+    "next_page_url": null,
+    "path": "https://cms.example.test/api/library/books",
+    "per_page": 20,
+    "prev_page_url": null,
+    "to": 1,
+    "total": 1
+  },
+  "document-detail.schema.json": {
+    "id": 2,
+    "title": "Synthetic regulation",
+    "description": null,
+    "governance_type": "regulations",
+    "is_published": true,
+    "published_at": "2000-01-01",
+    "report_year": null,
+    "sort_order": 0,
+    "file_type": "pdf",
+    "file_size": 40,
+    "file_url": "https://cms.example.test/api/documents/2/file?governance_type=regulations",
+    "download_url": "https://cms.example.test/api/documents/2/file?governance_type=regulations&download=1"
+  },
+  "document-download-result.schema.json": {
+    "message": "Download recorded.",
+    "download_url": "https://media.example.test/sample.pdf"
+  },
+  "tourist-website.schema.json": {
+    "data": {
+      "fields": [
+        {
+          "id": "synthetic",
+          "source": "hero",
+          "value": "Synthetic title",
+          "group": "Example",
+          "kind": "text",
+          "asset_url": null
+        }
+      ],
+      "enabled": {
+        "articles": true,
+        "visuals": true,
+        "galleries": true,
+        "library": true,
+        "feedback": true
+      },
+      "feeds": {
+        "news": [],
+        "news_slider": [],
+        "gallery": [],
+        "programs": [],
+        "videos": [],
+        "books": [],
+        "volunteer_resources": []
+      },
+      "rating": {
+        "count": 0,
+        "average": 0
+      }
+    }
+  },
+  "tourist-website-news.schema.json": {
+    "data": {
+      "title": "Synthetic news",
+      "image": null,
+      "body": "<p>Synthetic article.</p>"
+    }
+  },
+  "seo-headless-page.schema.json": {
+    "contract_version": "1.0",
+    "data": {
+      "page": {
+        "type": "page",
+        "slug": "synthetic",
+        "locale": "en",
+        "market": null,
+        "url": null
+      },
+      "seo": {
+        "title": "Synthetic SEO title",
+        "description": null,
+        "canonical": null,
+        "robots": "index,follow",
+        "twitter": {
+          "title": null,
+          "description": null,
+          "image": null
+        },
+        "open_graph": {
+          "title": null,
+          "description": null,
+          "image": null
+        },
+        "schema": null
+      },
+      "content": {
+        "faqs": [],
+        "media": [],
+        "ctas": []
+      },
+      "capabilities": {
+        "schema": false,
+        "faqs": true,
+        "media": true,
+        "ctas": true,
+        "hreflang": false,
+        "breadcrumbs": false,
+        "extensions": false,
+        "tracking_configuration": false,
+        "consent_configuration": false
+      },
+      "cache": {
+        "last_changed_at": "2000-01-01T00:00:00.000000Z",
+        "revalidation_tags": [
+          "seo:contract:v1",
+          "seo:public-page:en:default:synthetic",
+          "seo:content-type:page",
+          "seo:slug:synthetic"
+        ]
+      }
+    }
+  },
+  "seo-headless-not-found.schema.json": {
+    "contract_version": "1.0",
+    "error": {
+      "code": "seo_content_not_found",
+      "message": "SEO content was not found."
+    }
+  },
+  "seo-headless-invalid.schema.json": {
+    "contract_version": "1.0",
+    "error": {
+      "code": "seo_request_invalid",
+      "message": "The SEO request is invalid."
+    }
+  },
+  "seo-legacy-page.schema.json": {
+    "data": {
+      "page": {
+        "id": 1,
+        "type": "page",
+        "slug": "synthetic",
+        "locale": "en",
+        "market": null,
+        "full_url": null
+      },
+      "seo": {
+        "title": "Synthetic SEO title",
+        "description": null,
+        "canonical": null,
+        "robots": "index,follow",
+        "twitter": {
+          "title": null,
+          "description": null,
+          "image": null
+        },
+        "og": {
+          "title": null,
+          "description": null,
+          "image": null
+        },
+        "schema": null
+      },
+      "faqs": [],
+      "media": [],
+      "ctas": [],
+      "tracking": {
+        "track_endpoint": "/api/seo/track",
+        "seo_record_id": 1
+      }
+    }
+  },
+  "seo-track-request.schema.json": {
+    "event_type": "click",
+    "consent": {
+      "analytics": false,
+      "marketing": false
+    }
+  },
+  "guide-cms-sign-in-request.schema.json": {
+    "email": "guide@example.test",
+    "password": "Synthetic example password"
+  },
+  "guide-cms-session-response.schema.json": {
+    "user": {
+      "id": 1,
+      "name": "Synthetic Guide",
+      "email": "guide@example.test",
+      "role": "user",
+      "created_at": "2000-01-01T00:00:00.000000Z",
+      "updated_at": "2000-01-01T00:00:00.000000Z"
+    },
+    "token": "synthetic-opaque-example"
+  },
+  "guide-cms-token-response.schema.json": {
+    "valid": true,
+    "user": {
+      "id": 1,
+      "name": "Synthetic Guide",
+      "email": "guide@example.test"
+    }
+  },
+  "page-navigation-node.schema.json": {
+    "title": "Synthetic page",
+    "path": "synthetic",
+    "children": []
+  },
+  "published-content-components.schema.json": {
+    "schema_version": 1,
+    "sections": [
+      {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "type": "hero",
+        "version": 1,
+        "is_visible": true,
+        "data": {
+          "variant": "centered",
+          "title": "Synthetic home"
+        },
+        "settings": {
+          "theme": "default",
+          "spacing": "medium"
+        }
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000002",
+        "type": "rich_content",
+        "version": 1,
+        "is_visible": true,
+        "data": {
+          "html": "<p>Synthetic body.</p>"
+        },
+        "settings": {
+          "theme": "default",
+          "spacing": "medium"
+        }
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000000003",
+        "type": "image",
+        "version": 1,
+        "is_visible": true,
+        "data": {
+          "variant": "contained",
+          "image": {
+            "media_id": 1,
+            "alt": "Synthetic image"
+          }
+        },
+        "settings": {
+          "theme": "default",
+          "spacing": "medium"
+        }
+      }
+    ]
+  }
+}

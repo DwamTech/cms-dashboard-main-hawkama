@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["backendCommit", "modules"],
+  "additionalProperties": false,
+  "properties": {
+    "backendCommit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+    "modules": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["cmsReady", "frontendImplemented", "verified"],
+        "additionalProperties": false,
+        "properties": {
+          "cmsReady": { "type": "boolean" },
+          "frontendImplemented": { "type": "boolean" },
+          "verified": { "type": "boolean" },
+          "notes": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "featured": {
+          "anyOf": [
+            {
+              "$ref": "scientific-library-card.schema.json"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "scientific-library-card.schema.json"
+          },
+          "maxItems": 3
+        },
+        "stats": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "materials_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "scientific_fields_count": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "materials_count",
+            "scientific_fields_count"
+          ]
+        }
+      },
+      "required": [
+        "featured",
+        "items",
+        "stats"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ]
+}

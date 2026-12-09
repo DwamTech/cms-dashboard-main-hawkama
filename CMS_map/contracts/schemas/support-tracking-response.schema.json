@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string"
+    },
+    "rejection_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "admin_response_message": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "created_at": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "operation_receipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "const": "إيصال العملية"
+        },
+        "download_token": {
+          "type": "string",
+          "minLength": 20,
+          "maxLength": 2048,
+          "pattern": "^[A-Za-z0-9_-]+$"
+        }
+      },
+      "required": [
+        "label",
+        "download_token"
+      ]
+    }
+  },
+  "required": [
+    "status",
+    "rejection_reason",
+    "admin_response_message",
+    "created_at"
+  ],
+  "additionalProperties": false
+}

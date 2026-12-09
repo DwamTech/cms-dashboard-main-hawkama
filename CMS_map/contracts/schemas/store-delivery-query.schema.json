@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "address_id": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "governorate_id": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "city_id": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "area_id": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [],
+  "oneOf": [
+    {
+      "required": [
+        "address_id"
+      ],
+      "properties": {
+        "address_id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "governorate_id": {
+          "type": "null"
+        }
+      }
+    },
+    {
+      "required": [
+        "governorate_id",
+        "city_id"
+      ],
+      "properties": {
+        "address_id": {
+          "type": "null"
+        },
+        "governorate_id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "city_id": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    }
+  ]
+}

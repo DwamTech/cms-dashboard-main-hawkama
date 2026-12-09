@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hadith cards home response",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "array",
+      "items": {
+        "$ref": "hadith-project-detail.schema.json#/properties/data"
+      }
+    },
+    "gallery_cards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "slug": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "alt_text": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "image_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "sort_order": {
+            "type": "integer"
+          },
+          "views_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "project": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "slug": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "slug",
+              "title"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "slug",
+          "title",
+          "alt_text",
+          "image_url",
+          "sort_order",
+          "views_count",
+          "project"
+        ]
+      }
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "projects_count": {
+          "type": "integer"
+        },
+        "cards_count": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "projects_count",
+        "cards_count"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "data",
+    "gallery_cards",
+    "stats"
+  ],
+  "additionalProperties": true
+}

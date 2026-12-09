@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "anyOf": [
+    {
+      "$ref": "support-institutional-request-bahrain.schema.json"
+    },
+    {
+      "$ref": "support-institutional-request-legacy.schema.json"
+    },
+    {
+      "$ref": "support-institutional-request-binqasim.schema.json"
+    },
+    {
+      "$ref": "support-institutional-request-touristmecca.schema.json"
+    }
+  ]
+}

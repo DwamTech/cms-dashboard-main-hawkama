@@ -1,0 +1,112 @@
+{
+    "database": "C:\\Users\\Copy\\AppData\\Local\\Temp\\donations-03c2c-8saiWn\\exclusive.sqlite",
+    "environment": "testing",
+    "currency": "KWD",
+    "payments_enabled": false,
+    "paymob_enabled": false,
+    "mail": "array",
+    "log": null,
+    "financial_row_counts": {
+        "payment_gateways": 0,
+        "payments": 0,
+        "payment_attempts": 0,
+        "payment_transactions": 0,
+        "payment_webhook_events": 0,
+        "payment_outbox_events": 0,
+        "payment_audit_logs": 0,
+        "payment_refunds": 0,
+        "payment_reconciliation_evidence": 0,
+        "payment_reconciliation_cancellation_approvals": 0,
+        "payment_reconciliation_cancellation_approval_evidence": 0,
+        "payment_reconciliation_cancellation_decisions": 0,
+        "payment_outbox_deliveries": 0,
+        "payment_guest_capabilities": 0,
+        "donation_reservations": 0,
+        "donation_ledger_entries": 0,
+        "donation_receipts": 0,
+        "donation_external_submissions": 0,
+        "donation_guest_capabilities": 0
+    },
+    "project_counters": [
+        {
+            "id": 1,
+            "collected_amount_minor": 0,
+            "reserved_amount_minor": 0
+        },
+        {
+            "id": 2,
+            "collected_amount_minor": 0,
+            "reserved_amount_minor": 0
+        },
+        {
+            "id": 3,
+            "collected_amount_minor": 0,
+            "reserved_amount_minor": 0
+        },
+        {
+            "id": 4,
+            "collected_amount_minor": 0,
+            "reserved_amount_minor": 0
+        },
+        {
+            "id": 5,
+            "collected_amount_minor": 0,
+            "reserved_amount_minor": 0
+        },
+        {
+            "id": 6,
+            "collected_amount_minor": 0,
+            "reserved_amount_minor": 0
+        },
+        {
+            "id": 7,
+            "collected_amount_minor": 0,
+            "reserved_amount_minor": 0
+        },
+        {
+            "id": 8,
+            "collected_amount_minor": 0,
+            "reserved_amount_minor": 0
+        },
+        {
+            "id": 9,
+            "collected_amount_minor": 0,
+            "reserved_amount_minor": 0
+        },
+        {
+            "id": 10,
+            "collected_amount_minor": 0,
+            "reserved_amount_minor": 0
+        },
+        {
+            "id": 11,
+            "collected_amount_minor": 0,
+            "reserved_amount_minor": 0
+        },
+        {
+            "id": 12,
+            "collected_amount_minor": 0,
+            "reserved_amount_minor": 0
+        },
+        {
+            "id": 13,
+            "collected_amount_minor": 0,
+            "reserved_amount_minor": 0
+        },
+        {
+            "id": 14,
+            "collected_amount_minor": 0,
+            "reserved_amount_minor": 0
+        },
+        {
+            "id": 15,
+            "collected_amount_minor": 0,
+            "reserved_amount_minor": 0
+        },
+        {
+            "id": 16,
+            "collected_amount_minor": 0,
+            "reserved_amount_minor": 0
+        }
+    ]
+}

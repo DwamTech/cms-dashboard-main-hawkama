@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "slug": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "researcher_name": {
+      "type": "string"
+    },
+    "university": {
+      "type": "string"
+    },
+    "specialization": {
+      "type": "string"
+    },
+    "participation_type": {
+      "type": "string"
+    },
+    "degree": {
+      "type": "string"
+    },
+    "college": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "abstract": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "views_count": {
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "id",
+    "slug",
+    "title",
+    "researcher_name",
+    "university",
+    "specialization",
+    "participation_type",
+    "degree",
+    "college",
+    "year",
+    "abstract",
+    "views_count"
+  ]
+}

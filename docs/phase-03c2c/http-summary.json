@@ -1,0 +1,15 @@
+{
+  "topology": "Real Laravel + isolated SQLite",
+  "requests": 1175,
+  "status_counts": {
+    "200": 946,
+    "201": 46,
+    "204": 1,
+    "401": 21,
+    "403": 138,
+    "404": 19,
+    "405": 1,
+    "422": 3
+  },
+  "unexpected_write_routes": []
+}

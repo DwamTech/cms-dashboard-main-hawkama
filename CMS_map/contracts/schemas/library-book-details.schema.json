@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "book": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "slug": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "author_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "description": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pages_count": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "edition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_type": {
+          "enum": [
+            "file",
+            "link",
+            "embed"
+          ]
+        },
+        "source_link": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "type": {
+          "enum": [
+            "single",
+            "part"
+          ]
+        },
+        "cover_path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "is_published": {
+          "type": "boolean"
+        },
+        "section": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "series": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "slug",
+        "title",
+        "author_name",
+        "description",
+        "pages_count",
+        "edition",
+        "source_type",
+        "source_link",
+        "type",
+        "cover_path",
+        "is_published",
+        "section",
+        "series"
+      ],
+      "additionalProperties": true
+    },
+    "related_books": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "related_parts": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "ai": {
+      "type": "object",
+      "properties": {
+        "available": {
+          "type": "boolean"
+        },
+        "status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "file_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "available",
+        "status",
+        "file_url"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "book",
+    "related_books",
+    "ai"
+  ],
+  "additionalProperties": false
+}

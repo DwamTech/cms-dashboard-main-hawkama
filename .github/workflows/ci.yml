@@ -1,0 +1,55 @@
+name: Dashboard CI
+
+# Dashboard-native checks. V1 release acceptance also requires the maintainer\n# to run scripts/verify-backend-contracts.sh against the exact release pair.
+on:
+  pull_request:
+    # Any base branch, so stacked PRs are verified too.
+    paths-ignore: ['**.md', 'docs/**', 'nada tasks/**']
+  push:
+    branches: [main]
+    paths-ignore: ['**.md', 'docs/**', 'nada tasks/**']
+  workflow_dispatch:
+
+concurrency:
+  group: dashboard-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: cms-dashboard
+    # Each check reports independently (a pre-existing test failure must not hide a build result).
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: cms-dashboard
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: cms-dashboard/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - name: TypeScript
+        run: npm run typecheck
+      - name: Lint
+        if: ${{ !cancelled() }}
+        run: npm run lint
+      - name: Dashboard-native Vitest
+        if: ${{ !cancelled() }}
+        run: npm run test:ci
+      - name: Production build
+        if: ${{ !cancelled() }}
+        env:
+          BACKEND_API_URL: http://127.0.0.1:8000
+        run: npm run build
+      - name: V1 release verification policy
+        if: ${{ !cancelled() }}
+        run: |
+          echo 'Dashboard CI covers native checks. The private Backend contract gate is required separately on a trusted maintainer machine via scripts/verify-backend-contracts.sh.' >> "$GITHUB_STEP_SUMMARY"

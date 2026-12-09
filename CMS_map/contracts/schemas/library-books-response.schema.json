@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Library books response",
+  "type": "object",
+  "properties": {
+    "current_page": {
+      "type": "integer"
+    },
+    "data": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "slug": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "author_name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "description": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "pages_count": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "edition": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_type": {
+            "enum": [
+              "file",
+              "link",
+              "embed"
+            ]
+          },
+          "source_link": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "type": {
+            "enum": [
+              "single",
+              "part"
+            ]
+          },
+          "cover_path": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "is_published": {
+            "type": "boolean"
+          },
+          "section": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "series": {
+            "type": [
+              "object",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "slug",
+          "title",
+          "author_name",
+          "description",
+          "pages_count",
+          "edition",
+          "source_type",
+          "source_link",
+          "type",
+          "cover_path",
+          "is_published",
+          "section",
+          "series"
+        ],
+        "additionalProperties": true
+      }
+    },
+    "first_page_url": {
+      "type": "string"
+    },
+    "from": {},
+    "last_page": {
+      "type": "integer"
+    },
+    "last_page_url": {
+      "type": "string"
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "url": {},
+          "label": {
+            "type": "string"
+          },
+          "page": {},
+          "active": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "url",
+          "label",
+          "page",
+          "active"
+        ],
+        "additionalProperties": true
+      }
+    },
+    "next_page_url": {},
+    "path": {
+      "type": "string"
+    },
+    "per_page": {
+      "type": "integer"
+    },
+    "prev_page_url": {},
+    "to": {},
+    "total": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "current_page",
+    "data",
+    "first_page_url",
+    "from",
+    "last_page",
+    "last_page_url",
+    "links",
+    "next_page_url",
+    "path",
+    "per_page",
+    "prev_page_url",
+    "to",
+    "total"
+  ],
+  "additionalProperties": true
+}

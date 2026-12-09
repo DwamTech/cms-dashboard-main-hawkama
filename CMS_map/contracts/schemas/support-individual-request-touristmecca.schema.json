@@ -1,0 +1,346 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "gender": {
+      "enum": [
+        "male",
+        "female"
+      ]
+    },
+    "nationality": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "city": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "housing_type": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "housing_type_other": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 255
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "identity_image_path": {
+      "type": "string",
+      "format": "binary",
+      "description": "Image verified by the server; maximum 5120 KiB."
+    },
+    "birth_date": {
+      "type": "string",
+      "format": "date",
+      "description": "A date strictly before today."
+    },
+    "identity_expiry_date": {
+      "type": "string",
+      "format": "date",
+      "description": "A date strictly after today."
+    },
+    "phone_number": {
+      "type": "string",
+      "pattern": "^9665\\d{8}$"
+    },
+    "whatsapp_number": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^9665\\d{8}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "email": {
+      "type": "string",
+      "maxLength": 255,
+      "format": "email"
+    },
+    "academic_qualification_path": {
+      "type": "string",
+      "format": "binary",
+      "description": "Extensions: pdf,jpg,jpeg,png; maximum 5120 KiB."
+    },
+    "scientific_activity": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "scientific_activity_other": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 255
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "cv_path": {
+      "type": "string",
+      "format": "binary",
+      "description": "Extensions: pdf,doc,docx; maximum 5120 KiB."
+    },
+    "workplace": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "support_scope": {
+      "enum": [
+        "full",
+        "partial"
+      ]
+    },
+    "amount_requested": {
+      "type": "number",
+      "minimum": 0.01
+    },
+    "support_type": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "support_type_other": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 255
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "has_income": {
+      "enum": [
+        true,
+        false,
+        0,
+        1,
+        "0",
+        "1"
+      ]
+    },
+    "income_source": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 255
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "marital_status": {
+      "enum": [
+        "single",
+        "married"
+      ]
+    },
+    "family_members_count": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 1.0
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "recommendation_path": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "binary",
+          "description": "Extensions: pdf,jpg,jpeg,png; maximum 5120 KiB."
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "bank_account_iban": {
+      "type": "string",
+      "pattern": "^SA[0-9]{2}[A-Z0-9]{20}$"
+    },
+    "bank_name": {
+      "type": "string",
+      "maxLength": 255
+    }
+  },
+  "required": [
+    "full_name",
+    "gender",
+    "nationality",
+    "city",
+    "housing_type",
+    "identity_image_path",
+    "birth_date",
+    "identity_expiry_date",
+    "phone_number",
+    "email",
+    "academic_qualification_path",
+    "scientific_activity",
+    "cv_path",
+    "workplace",
+    "support_scope",
+    "amount_requested",
+    "support_type",
+    "has_income",
+    "marital_status",
+    "bank_account_iban",
+    "bank_name"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "required": [
+          "housing_type"
+        ],
+        "properties": {
+          "housing_type": {
+            "enum": [
+              "أخرى",
+              "other"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "housing_type_other"
+        ],
+        "properties": {
+          "housing_type_other": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "scientific_activity"
+        ],
+        "properties": {
+          "scientific_activity": {
+            "enum": [
+              "أخرى",
+              "other"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "scientific_activity_other"
+        ],
+        "properties": {
+          "scientific_activity_other": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "support_type"
+        ],
+        "properties": {
+          "support_type": {
+            "enum": [
+              "أخرى",
+              "other"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "support_type_other"
+        ],
+        "properties": {
+          "support_type_other": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "has_income"
+        ],
+        "properties": {
+          "has_income": {
+            "enum": [
+              true,
+              1,
+              "1"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "income_source"
+        ],
+        "properties": {
+          "income_source": {
+            "type": "string",
+            "maxLength": 255,
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "marital_status"
+        ],
+        "properties": {
+          "marital_status": {
+            "enum": [
+              "married"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "family_members_count"
+        ],
+        "properties": {
+          "family_members_count": {
+            "type": "integer",
+            "minimum": 1.0
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { describe, expect, it } from "vitest";
+const source=(path:string)=>readFileSync(resolve(process.cwd(),path),"utf8");
+const ui=source("src/features/tourism/presentation/packages-view.tsx");
+const client=source("src/features/tourism/application/tourism-packages.client.ts");
+const page=(path:string)=>source(`src/app/(protected)/dashboard/tourism/packages/${path}`);
+describe("admin package UI contract",()=>{
+ it("covers packages list, empty state, create, edit and delete confirmation",()=>{expect(ui).toContain("listPackages");expect(ui).toContain("EmptyState");expect(ui).toContain("savePackage");expect(ui).toContain("deletePackage");expect(ui).toContain("<Dialog");});
+ it("uses JSON without cover and multipart only with a cover",()=>{expect(client).toContain("if(hasCover)return");expect(client).toContain("JSON.stringify(json)");});
+ it("refreshes package state after guide assignment and mutations",()=>{expect(ui).toContain("assignGuide");expect(ui).toContain("await action()");expect(ui).toContain("load()");});
+ it("exposes only proposed slot editing and review actions",()=>{expect(ui).toContain('slot.status === "proposed"');expect(ui).toContain("editSlot");expect(ui).toContain('slotAction(slot.id, "approve")');expect(ui).toContain('slotAction(slot.id, "reject")');});
+ it("protects capacity from values below booked seats",()=>{expect(ui).toContain("min={slot.booked_seats}");});
+ it("models replacement separately from approval",()=>{expect(ui).toContain("replacement_required");expect(ui).toContain("replaceGuide");expect(ui).toContain("replacement_assignment_id");expect(ui).toContain('slotAction(slot.id, "confirm-replacement")');expect(ui).toContain('slotAction(slot.id, "approve")');});
+ it("explains that replacement changes only new bookings and identifies current and historical guides",()=>{expect(ui).toContain("استبدال المرشد سيطبق على الحجوزات الجديدة فقط");expect(ui).toContain("الحجوزات الحالية ستظل مرتبطة بالمرشد السابق");expect(ui).toContain("المرشد الحالي");expect(ui).toContain("الحجوزات التاريخية مرتبطة");});
+ it("uses publish and archive actions through confirmation",()=>{expect(ui).toContain('packageAction(id, "publish")');expect(ui).toContain('packageAction(id, "archive")');expect(ui).toContain("setPendingAction");});
+ it("formats package dates and replaces missing or broken covers with the Tourism fallback",()=>{expect(ui).toContain("formatTourismDate(tourPackage.starts_on)");expect(ui).toContain("formatTourismDate(tourPackage.ends_on)");expect(ui).toContain("function PackageCoverPreview");expect(ui).toContain("failedUrl === url");expect(ui).toContain("onError={() => setFailedUrl(url)}");expect(ui).toContain("صورة الغلاف غير متاحة");});
+ it("does not render mutations for view-only package actors",()=>{expect(ui).toContain("canCreate &&");expect(ui).toContain("canUpdate &&");expect(ui).toContain("canDelete &&");expect(ui).toContain("canUpdate ? listPackageGuides()");expect(page("page.tsx")).toContain('hasDashboardPermission(actor, "tourism.packages.create")');expect(page("[package]/page.tsx")).toContain('hasDashboardPermission(actor, "tourism.packages.update")');expect(page("[package]/page.tsx")).toContain('hasDashboardPermission(actor, "tourism.packages.delete")');});
+ it("guards list, create, update and detail routes on the server",()=>{expect(page("page.tsx")).toContain('requireDashboardPermission("tourism.packages.view")');expect(page("new/page.tsx")).toContain('requireDashboardPermission("tourism.packages.create")');expect(page("[package]/edit/page.tsx")).toContain('requireDashboardPermission("tourism.packages.update")');expect(page("[package]/page.tsx")).toContain('requireDashboardPermission("tourism.packages.view")');});
+});

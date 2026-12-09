@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "status": {
+      "enum": [
+        "new",
+        "under_review",
+        "accepted",
+        "rejected",
+        "needs_more_info",
+        "archived"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "status",
+    "created_at"
+  ]
+}

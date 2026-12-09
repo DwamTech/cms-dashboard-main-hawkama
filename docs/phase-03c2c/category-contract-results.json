@@ -1,0 +1,12 @@
+{
+  "topology": "Real Laravel + isolated SQLite",
+  "passed": true,
+  "upstream_status": 200,
+  "upstream_path": "/api/donation-projects",
+  "uncategorized_project_id": 15,
+  "actual_category": null,
+  "original_parser_rejected_actual_response": true,
+  "corrected_parser_accepted": true,
+  "financial_fields_unchanged": true,
+  "corrected_public_html_includes_uncategorized_project": true
+}

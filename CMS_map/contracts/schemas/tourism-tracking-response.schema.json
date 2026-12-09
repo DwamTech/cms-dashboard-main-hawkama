@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "properties": {
+        "reference": {
+          "type": "string"
+        },
+        "booking_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rejection_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "created_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "guide_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "starts_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ends_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "adults_count": {
+          "type": "integer"
+        },
+        "children_count": {
+          "type": "integer"
+        },
+        "participants_count": {
+          "type": "integer"
+        },
+        "total_amount": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d{2}$"
+        }
+      },
+      "required": [
+        "reference",
+        "booking_type",
+        "status",
+        "rejection_reason",
+        "created_at",
+        "title",
+        "guide_name",
+        "date",
+        "starts_at",
+        "ends_at",
+        "adults_count",
+        "children_count",
+        "participants_count",
+        "total_amount"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "additionalProperties": false
+}

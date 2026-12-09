@@ -1,0 +1,15 @@
+{
+  "baseline": {
+    "tests": 1494,
+    "passed": 1494,
+    "files": 205
+  },
+  "final": {
+    "tests": 1600,
+    "passed": 1600,
+    "failed": 0,
+    "files": 207
+  },
+  "newRecordTests": 106,
+  "removedOrFailingOriginalNames": []
+}

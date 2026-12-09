@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Platform rating response",
+  "type": "object",
+  "properties": {
+    "average_rating": {
+      "type": "integer"
+    },
+    "rating_count": {
+      "type": "integer"
+    },
+    "max_rating": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "average_rating",
+    "rating_count",
+    "max_rating"
+  ],
+  "additionalProperties": true
+}

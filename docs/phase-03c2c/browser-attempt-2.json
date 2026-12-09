@@ -1,0 +1,35 @@
+{
+  "topology": "Real Laravel + isolated SQLite; actual production Next builds",
+  "passed": false,
+  "checks": [
+    {
+      "width": 1440,
+      "case": "real login admin; HttpOnly/SameSite/Secure cookie accepted on loopback"
+    }
+  ],
+  "screenshots": [
+    {
+      "filename": "1440-category-created.png",
+      "topology": "Real Laravel + isolated SQLite; actual production Next builds"
+    }
+  ],
+  "requests": [
+    {
+      "width": 1440,
+      "method": "POST",
+      "path": "/api/auth/login",
+      "status": 200
+    },
+    {
+      "width": 1440,
+      "method": "POST",
+      "path": "/api/donations/categories",
+      "status": 201
+    }
+  ],
+  "page_errors": [],
+  "failure": {
+    "stage": "1440 project create",
+    "message": "locator.fill: Error: Malformed value\nCall log:\n\u001b[2m  - waiting for locator('#project-start')\u001b[22m\n\u001b[2m    - locator resolved to <input step=\"1\" value=\"\" id=\"project-start\" aria-invalid=\"false\" type=\"datetime-local\" class=\"ui-input ui-focus\" name=\"acceptance_starts_at\"/>\u001b[22m\n\u001b[2m    - fill(\"2026-10-01T12:00:00\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n"
+  }
+}

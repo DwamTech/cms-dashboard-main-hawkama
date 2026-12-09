@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1048576
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "maxLength": 1048576
+    },
+    "phone_number": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 20
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "message": {
+      "type": "string",
+      "minLength": 1
+    },
+    "attachment_path": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "binary"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "type": {
+      "enum": [
+        "suggestion",
+        "complaint"
+      ]
+    }
+  },
+  "required": [
+    "name",
+    "email",
+    "message",
+    "type"
+  ]
+}

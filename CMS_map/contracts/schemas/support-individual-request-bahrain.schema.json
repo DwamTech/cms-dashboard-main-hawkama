@@ -1,0 +1,353 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "maxLength": 255,
+      "pattern": "^\\s*\\S+(?:\\s+\\S+){3}"
+    },
+    "national_id": {
+      "type": "string",
+      "maxLength": 64
+    },
+    "gender": {
+      "enum": [
+        "male",
+        "female"
+      ]
+    },
+    "nationality": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "region": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "detailed_address": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "identity_image_path": {
+      "type": "string",
+      "format": "binary",
+      "description": "Extensions: pdf,jpg,jpeg,png; maximum 5120 KiB."
+    },
+    "phone_number": {
+      "type": "string",
+      "pattern": "^\\+973[13679][0-9]{7}$"
+    },
+    "is_whatsapp_available": {
+      "enum": [
+        true,
+        false,
+        0,
+        1,
+        "0",
+        "1"
+      ]
+    },
+    "marital_status": {
+      "enum": [
+        "single",
+        "married",
+        "divorced",
+        "widowed"
+      ]
+    },
+    "family_members_count": {
+      "type": "integer",
+      "minimum": 1.0
+    },
+    "income_sources": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "total_household_income": {
+      "type": "number",
+      "minimum": 0.0
+    },
+    "bank_name": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "bank_account_number": {
+      "type": "string",
+      "maxLength": 64
+    },
+    "additional_files_path": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "binary",
+          "description": "Extensions: pdf,jpg,jpeg,png,doc,docx; maximum 5120 KiB."
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "additional_notes": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 5000
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "city": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 255
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "housing_type": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 255
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "housing_type_other": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 255
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "birth_date": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "identity_expiry_date": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "whatsapp_number": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^\\+973[13679][0-9]{7}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "email": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 255,
+          "format": "email"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "academic_qualification_path": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "binary",
+          "description": "Extensions: pdf,jpg,jpeg,png; maximum 5120 KiB."
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "scientific_activity": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 5000
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "scientific_activity_other": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 255
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "cv_path": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "binary",
+          "description": "Extensions: pdf,doc,docx; maximum 5120 KiB."
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "workplace": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 255
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "support_scope": {
+      "anyOf": [
+        {
+          "enum": [
+            "full",
+            "partial"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "amount_requested": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0.0
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "support_type": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 255
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "support_type_other": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 255
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "has_income": {
+      "anyOf": [
+        {
+          "enum": [
+            true,
+            false,
+            0,
+            1,
+            "0",
+            "1"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "income_source": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 255
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "recommendation_path": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "binary",
+          "description": "Extensions: pdf,jpg,jpeg,png; maximum 5120 KiB."
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "bank_account_iban": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 64
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "full_name",
+    "national_id",
+    "gender",
+    "nationality",
+    "region",
+    "detailed_address",
+    "identity_image_path",
+    "phone_number",
+    "is_whatsapp_available",
+    "marital_status",
+    "family_members_count",
+    "income_sources",
+    "total_household_income",
+    "bank_name",
+    "bank_account_number"
+  ]
+}

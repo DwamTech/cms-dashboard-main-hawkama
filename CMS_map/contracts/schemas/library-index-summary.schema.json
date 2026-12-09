@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "golden_visits": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "guests": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "golden_visits",
+        "guests",
+        "total"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ]
+}

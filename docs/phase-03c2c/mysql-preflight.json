@@ -1,0 +1,12 @@
+﻿{
+    "environment": "testing",
+    "driver": "mysql",
+    "host": "127.0.0.1",
+    "database": "donations_concurrency_test",
+    "ack": "true",
+    "connected_database": "donations_concurrency_test",
+    "table_count": 222,
+    "restricted_to_test_database": true,
+    "exclusive_disposable_ownership": "NOT ESTABLISHED",
+    "mysql_acceptance": "NOT VERIFIED"
+}

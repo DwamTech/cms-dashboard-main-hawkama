@@ -1,0 +1,16 @@
+{
+  "owned_ports_closed": [
+    3380,
+    3381,
+    3382,
+    3383,
+    3384
+  ],
+  "disposable_database_storage_accounts_tokens_keys_and_snapshots_removed": true,
+  "dependency_junctions_removed_without_traversal": 5,
+  "operational_dependencies_preserved": true,
+  "targets": [
+    "C:\\Users\\Copy\\AppData\\Local\\Temp\\donations-03c2c-8saiWn",
+    "D:\\Code\\Donations\\.phase03c2c-runtime-FILnzA"
+  ]
+}

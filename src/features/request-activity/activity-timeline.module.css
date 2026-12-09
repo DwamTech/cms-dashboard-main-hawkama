@@ -1,0 +1,306 @@
+.timeline {
+  position: relative;
+  display: flex;
+  flex: 0 0 18.5rem;
+  inline-size: 18.5rem;
+  min-block-size: 0;
+  border-inline-start: 1px solid var(--color-border);
+  background: color-mix(in srgb, var(--color-surface) 82%, transparent);
+  backdrop-filter: blur(6px);
+}
+.panel {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-block-size: 0;
+  min-inline-size: 0;
+}
+.rail,
+.close {
+  display: none;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 1.1rem 1rem 0.9rem;
+  border-block-end: 1px solid var(--color-border);
+}
+.header > div {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+.header h2 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+.live {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--color-green);
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+.live span {
+  inline-size: 0.45rem;
+  block-size: 0.45rem;
+  border-radius: 50%;
+  background: var(--color-green);
+  animation: livePulse 2s ease-in-out infinite;
+}
+.newCount {
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: var(--color-gold);
+  color: var(--color-dark-green);
+  font-size: 0.7rem;
+  font-weight: 800;
+}
+.list {
+  flex: 1;
+  min-block-size: 0;
+  overflow-y: auto;
+  margin: 0;
+  padding: 1rem 1rem 1.25rem;
+  list-style: none;
+}
+.event {
+  --tone: var(--color-green);
+  position: relative;
+  padding-inline-start: 1.35rem;
+  padding-block-end: 0.75rem;
+  animation: eventIn 320ms ease-out both;
+}
+/* The vertical rail joining the events. */
+.event::before {
+  position: absolute;
+  inset-block: 0.9rem -0.1rem;
+  inset-inline-start: 0.33rem;
+  inline-size: 2px;
+  background: var(--color-border);
+  content: "";
+}
+.event:last-child::before {
+  display: none;
+}
+.dot {
+  position: absolute;
+  inset-block-start: 0.85rem;
+  inset-inline-start: 0;
+  inline-size: 0.75rem;
+  block-size: 0.75rem;
+  border: 2px solid var(--color-surface);
+  border-radius: 50%;
+  background: var(--tone);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--tone) 30%, transparent);
+}
+.card {
+  display: grid;
+  gap: 0.3rem;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.8rem;
+  background: var(--color-surface);
+  color: var(--color-text);
+  text-decoration: none;
+  transition:
+    border-color 140ms ease,
+    box-shadow 140ms ease,
+    transform 140ms ease;
+}
+.card:hover {
+  border-color: var(--tone);
+  box-shadow: var(--shadow-sm);
+  transform: translateX(-2px);
+}
+.card:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+.category {
+  color: var(--tone);
+  font-size: 0.7rem;
+  font-weight: 800;
+}
+.cardTop time {
+  color: var(--color-text-muted);
+  font-size: 0.66rem;
+  white-space: nowrap;
+}
+.card strong {
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+.status {
+  justify-self: start;
+  padding: 0.12rem 0.5rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--tone) 10%, var(--color-surface));
+  color: var(--tone);
+  font-size: 0.66rem;
+  font-weight: 700;
+}
+.toneIndividual {
+  --tone: var(--color-green);
+}
+.toneInstitutional {
+  --tone: var(--color-brown);
+}
+.toneComplaint {
+  --tone: var(--color-danger);
+}
+.toneSuggestion {
+  --tone: #2f6f9f;
+}
+.skeleton {
+  block-size: 4.6rem;
+  margin-block-end: 0.75rem;
+  border-radius: 0.8rem;
+  background: linear-gradient(
+    90deg,
+    var(--color-surface-muted),
+    var(--color-surface),
+    var(--color-surface-muted)
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+.empty {
+  display: grid;
+  justify-items: center;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 2rem 1rem;
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+  text-align: center;
+}
+.empty button {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--color-primary);
+  border-radius: 0.6rem;
+  background: var(--color-surface);
+  color: var(--color-primary);
+}
+@keyframes eventIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+@keyframes livePulse {
+  50% {
+    opacity: 0.35;
+  }
+}
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .event,
+  .live span,
+  .skeleton {
+    animation: none;
+  }
+}
+/* Medium screens: a slim fixed rail; the feed opens over the content so
+ * tables keep their full desktop width. */
+@media (max-width: 100rem) {
+  .timeline {
+    flex-basis: 3.25rem;
+    inline-size: 3.25rem;
+  }
+  .rail {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.7rem;
+    inline-size: 100%;
+    padding: 1rem 0;
+    border: 0;
+    background: transparent;
+    color: var(--color-text);
+    cursor: pointer;
+  }
+  .rail:hover {
+    background: var(--color-primary-soft);
+  }
+  .rail:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: -3px;
+  }
+  .railDot {
+    inline-size: 0.55rem;
+    block-size: 0.55rem;
+    border-radius: 50%;
+    background: var(--color-green);
+    animation: livePulse 2s ease-in-out infinite;
+  }
+  .railLabel {
+    font-size: 0.8rem;
+    font-weight: 800;
+    writing-mode: vertical-rl;
+  }
+  .railCount {
+    min-inline-size: 1.6rem;
+    padding: 0.15rem 0.35rem;
+    border-radius: 999px;
+    background: var(--color-gold);
+    color: var(--color-dark-green);
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-align: center;
+  }
+  .panel {
+    position: absolute;
+    z-index: 30;
+    inset-block: 0;
+    inset-inline-end: 100%;
+    display: none;
+    inline-size: 19rem;
+    border-inline: 1px solid var(--color-border);
+    background: var(--color-surface);
+    box-shadow: 12px 0 32px
+      color-mix(in srgb, var(--color-dark-green) 16%, transparent);
+  }
+  .open .panel {
+    display: flex;
+    animation: panelIn 200ms ease-out both;
+  }
+  .close {
+    display: grid;
+    place-items: center;
+    inline-size: 1.9rem;
+    block-size: 1.9rem;
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+    background: var(--color-surface);
+    color: var(--color-text);
+    font-size: 1.1rem;
+  }
+}
+@keyframes panelIn {
+  from {
+    opacity: 0;
+    transform: translateX(-0.75rem);
+  }
+}
+/* Phones/tablets: the page gets the full width. */
+@media (max-width: 64rem) {
+  .timeline {
+    display: none;
+  }
+}

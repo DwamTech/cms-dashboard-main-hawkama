@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "slug": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "short_title": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "period_label": {
+          "type": "string"
+        },
+        "visual_variant": {
+          "enum": [
+            "gold",
+            "sage",
+            "clay",
+            "bronze",
+            "slate"
+          ]
+        },
+        "sessions_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "first_session_slug": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "views_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "book_source_type": {
+          "enum": [
+            "file",
+            "link",
+            null
+          ]
+        },
+        "book_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "book_download_allowed": {
+          "type": "boolean"
+        },
+        "published_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sessions": {
+          "type": "array",
+          "items": {
+            "$ref": "listening-session-item.schema.json"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "slug",
+        "title",
+        "short_title",
+        "category",
+        "description",
+        "period_label",
+        "visual_variant",
+        "sessions_count",
+        "first_session_slug",
+        "views_count",
+        "book_source_type",
+        "book_url",
+        "book_download_allowed",
+        "published_at",
+        "sessions"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ]
+}

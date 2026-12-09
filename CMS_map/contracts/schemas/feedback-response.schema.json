@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Feedback response",
+  "type": "object",
+  "properties": {
+    "message": {
+      "type": "string"
+    },
+    "request_number": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "message",
+    "request_number",
+    "status"
+  ],
+  "additionalProperties": false
+}

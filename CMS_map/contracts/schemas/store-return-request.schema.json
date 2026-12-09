@@ -1,0 +1,223 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "requested_resolution": {
+      "enum": [
+        "refund",
+        "replacement"
+      ]
+    },
+    "customer_note": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 2000
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "refund_destination": {
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "preferred_method": {
+              "enum": [
+                "bank_transfer",
+                "cash"
+              ]
+            },
+            "account_holder_name": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 255
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "bank_name": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 255
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "iban": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 100
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "account_number": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 100
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "customer_note": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 1000
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "preferred_method"
+          ],
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "preferred_method": {
+                    "const": "bank_transfer"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "account_holder_name",
+                  "bank_name"
+                ],
+                "properties": {
+                  "account_holder_name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "bank_name": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "anyOf": [
+                  {
+                    "required": [
+                      "iban"
+                    ],
+                    "properties": {
+                      "iban": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  },
+                  {
+                    "required": [
+                      "account_number"
+                    ],
+                    "properties": {
+                      "account_number": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "order_item_id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "quantity": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "reason_code": {
+            "enum": [
+              "damaged",
+              "wrong_item",
+              "not_as_described",
+              "missing_parts",
+              "changed_mind",
+              "ordered_by_mistake",
+              "other"
+            ]
+          },
+          "reason_text": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 2000
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "order_item_id",
+          "quantity",
+          "reason_code"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "reason_code": {
+                  "const": "other"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "reason_text"
+              ],
+              "properties": {
+                "reason_text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        ]
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "requested_resolution",
+    "items"
+  ]
+}

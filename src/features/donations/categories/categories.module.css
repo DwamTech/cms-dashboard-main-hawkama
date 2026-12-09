@@ -1,0 +1,134 @@
+.stack,
+.form,
+.fields {
+  display: grid;
+  gap: var(--space-4);
+  min-inline-size: 0;
+}
+.fields {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.form {
+  max-inline-size: 48rem;
+  margin-inline: auto;
+}
+.fields > div {
+  display: grid;
+  gap: var(--space-2);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-items: center;
+}
+.active {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.table {
+  inline-size: 100%;
+  border-collapse: collapse;
+}
+.table th,
+.table td {
+  padding: var(--space-3);
+  text-align: start;
+  overflow-wrap: anywhere;
+  border-block-end: 1px solid var(--color-border);
+}
+.fieldError {
+  color: var(--color-danger);
+  display: block;
+  padding: 0.5rem 0.75rem;
+  border-inline-start: 3px solid var(--color-danger);
+  background: #fff3f2;
+  border-radius: 0.3rem;
+  font-weight: 600;
+  line-height: 1.8;
+}
+.validationSummary {
+  scroll-margin-block: 6rem;
+  outline: none;
+}
+.validationSummary strong {
+  display: block;
+  font-size: 1.05rem;
+}
+.validationSummary p {
+  margin-block: 0.5rem;
+  line-height: 1.9;
+}
+.validationSummary ul {
+  margin-block: 0.75rem 0;
+  padding-inline-start: 1.25rem;
+  display: grid;
+  gap: 0.75rem;
+}
+.validationSummary a {
+  margin-block-start: 0.5rem;
+  white-space: normal;
+}
+.fieldJump {
+  text-align: start;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+  font: inherit;
+  line-height: 1.9;
+  padding: 0.25rem;
+}
+.fieldAttention {
+  padding: 1rem;
+  border: 1px solid #cfb268;
+  background: #fff9e8;
+  border-radius: 0.75rem;
+  line-height: 1.9;
+}
+.form input:target,
+.form textarea:target,
+.form select:target {
+  outline: 3px solid #b18b2c;
+  outline-offset: 4px;
+  scroll-margin-block: 8rem;
+}
+.form [aria-invalid="true"] {
+  border-color: var(--color-danger);
+  background: #fffafa;
+}
+.status,
+.table th:nth-child(4) {
+  white-space: nowrap;
+}
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: var(--space-4);
+}
+.facts div {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+.facts dd {
+  margin: 0;
+  font-weight: 600;
+}
+.description {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.media {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+.media img {
+  max-inline-size: 100%;
+  object-fit: contain;
+}

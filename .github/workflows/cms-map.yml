@@ -1,0 +1,32 @@
+name: CMS Map
+
+on:
+  pull_request:
+    paths: ['CMS_map/**', 'AGENTS.md', '.github/workflows/cms-map.yml']
+  push:
+    branches: [main]
+    paths: ['CMS_map/**', 'AGENTS.md', '.github/workflows/cms-map.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  documentation:
+    name: CMS Map documentation
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: CMS_map/tests
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: CMS_map/tests/package-lock.json
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm test

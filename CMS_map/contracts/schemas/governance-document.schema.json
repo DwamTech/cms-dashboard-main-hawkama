@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "governance_type": {
+      "enum": [
+        "regulations",
+        "financial-reports",
+        "annual-reports"
+      ]
+    },
+    "is_published": {
+      "enum": [
+        true
+      ]
+    },
+    "published_at": {
+      "type": "string"
+    },
+    "report_year": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "sort_order": {
+      "type": "integer"
+    },
+    "file_type": {
+      "enum": [
+        "pdf"
+      ]
+    },
+    "file_size": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "file_url": {
+      "type": "string"
+    },
+    "download_url": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "description",
+    "governance_type",
+    "is_published",
+    "published_at",
+    "report_year",
+    "sort_order",
+    "file_type",
+    "file_size",
+    "file_url",
+    "download_url"
+  ]
+}

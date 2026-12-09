@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "properties": {
+        "booking_number": {
+          "type": "string"
+        },
+        "booking_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "participants_count": {
+          "type": "integer"
+        },
+        "package_slot_id": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "guide_slot_id": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "adult_price_snapshot": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "child_price_snapshot": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tour_price_snapshot": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "total_amount": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d{2}$"
+        },
+        "booked_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "booking_number",
+        "booking_type",
+        "status",
+        "participants_count",
+        "package_slot_id",
+        "guide_slot_id",
+        "adult_price_snapshot",
+        "child_price_snapshot",
+        "tour_price_snapshot",
+        "total_amount",
+        "booked_at"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "additionalProperties": false
+}

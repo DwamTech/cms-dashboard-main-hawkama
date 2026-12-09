@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "query": {
+      "type": "string"
+    },
+    "results": {
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                }
+              },
+              "total": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "more_url": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "label",
+              "items",
+              "total",
+              "more_url"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "array",
+          "maxItems": 0
+        }
+      ]
+    },
+    "total_results": {
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "query",
+    "results",
+    "total_results"
+  ],
+  "additionalProperties": false
+}

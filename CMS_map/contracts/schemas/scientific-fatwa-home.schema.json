@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "featured": {
+          "anyOf": [
+            {
+              "$ref": "scientific-fatwa-card.schema.json"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "categories": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 6
+        },
+        "stats": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "published_items": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "categories": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "published_items",
+            "categories"
+          ]
+        }
+      },
+      "required": [
+        "featured",
+        "categories",
+        "stats"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ]
+}

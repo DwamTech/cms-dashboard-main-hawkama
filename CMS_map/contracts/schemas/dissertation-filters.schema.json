@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "years": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "universities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "specializations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "participation_types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "degrees": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "years",
+        "universities",
+        "specializations",
+        "participation_types",
+        "degrees"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ]
+}

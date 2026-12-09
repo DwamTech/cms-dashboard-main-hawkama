@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "name": {
+      "type": "string"
+    },
+    "cover_image": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "description": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "itinerary": {},
+    "starts_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "ends_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "adult_price": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d{2}$"
+    },
+    "child_price": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d{2}$"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "cover_image",
+    "description",
+    "itinerary",
+    "starts_on",
+    "ends_on",
+    "adult_price",
+    "child_price"
+  ],
+  "additionalProperties": false
+}

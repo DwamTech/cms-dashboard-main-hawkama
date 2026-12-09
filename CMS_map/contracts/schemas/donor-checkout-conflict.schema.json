@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "message": {
+      "type": "string"
+    },
+    "checkout": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "enum": [
+            "unavailable",
+            "requires_review",
+            "completed",
+            "awaiting_confirmation",
+            "processing",
+            "expired",
+            "not_ready",
+            "project_unavailable",
+            "insufficient_time",
+            "resumable"
+          ]
+        },
+        "can_resume": {
+          "type": "boolean"
+        },
+        "can_start_new": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "state",
+        "can_resume",
+        "can_start_new"
+      ]
+    }
+  },
+  "required": [
+    "message"
+  ]
+}

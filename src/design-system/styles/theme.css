@@ -1,0 +1,208 @@
+:root {
+  color-scheme: light;
+  --color-gold: #d9bb5d;
+  --color-brown: #937133;
+  --color-dark-teal: #2b393a;
+  --color-teal: #1b3a36;
+  --color-green: #156d54;
+  --color-dark-green: #01231c;
+  --font-main: var(--font-cairo), "Cairo", sans-serif;
+  --color-background: #f5f7f4;
+  --color-surface: #ffffff;
+  --color-surface-muted: #fafbf8;
+  --color-surface-elevated: var(--color-surface);
+  --color-text: #10231f;
+  --color-text-muted: #66746c;
+  --color-border: #dce2d7;
+  --color-primary: var(--color-green);
+  --color-primary-hover: var(--color-teal);
+  --color-primary-active: var(--color-dark-green);
+  --color-primary-foreground: #ffffff;
+  --color-on-primary: var(--color-primary-foreground);
+  --color-primary-soft: color-mix(in srgb, var(--color-green) 9%, white);
+  --color-accent: var(--color-gold);
+  --color-accent-soft: color-mix(in srgb, var(--color-gold) 18%, white);
+  --color-sidebar: var(--color-dark-green);
+  --sidebar-background: var(--color-sidebar);
+  --color-sidebar-raised: var(--color-teal);
+  --color-sidebar-text: #ffffff;
+  --sidebar-text: var(--color-sidebar-text);
+  --sidebar-active: var(--color-brown);
+  --color-sidebar-muted: #d6e6e0;
+  --color-sidebar-border: rgb(255 255 255 / 10%);
+  --color-danger: #dc2626;
+  --color-danger-surface: #fef2f2;
+  --color-danger-foreground: #991b1b;
+  --color-success: #456048;
+  --color-success-surface: color-mix(
+    in srgb,
+    var(--color-success) 11%,
+    #fffdf8
+  );
+  --color-warning: var(--color-brown);
+  --color-warning-surface: color-mix(in srgb, var(--color-gold) 18%, white);
+  --color-info: var(--color-gold);
+  --color-info-surface: color-mix(in srgb, var(--color-gold) 14%, #fffdf8);
+  --color-focus: var(--color-gold);
+  --color-overlay: color-mix(in srgb, var(--color-dark-green) 55%, transparent);
+  --color-glass-surface: rgb(255 255 255 / 82%);
+  --color-glass-card: rgb(255 255 255 / 86%);
+  --color-glass-border: rgb(255 255 255 / 72%);
+  --color-on-dark-strong: rgb(255 255 255 / 74%);
+  --color-on-dark-muted: rgb(255 255 255 / 68%);
+  --color-on-dark-subtle: rgb(255 255 255 / 14%);
+  --color-on-dark-soft: rgb(255 255 255 / 10%);
+  --color-on-dark-hover: rgb(255 255 255 / 8%);
+  --color-brand-gradient-end: var(--color-teal);
+  --color-brand-shadow: color-mix(in srgb, var(--color-brown) 24%, transparent);
+  --color-sidebar-glow: color-mix(in srgb, var(--color-gold) 22%, transparent);
+  --color-sidebar-shadow: rgb(0 0 0 / 24%);
+  --color-sidebar-active-shadow: rgb(0 0 0 / 20%);
+  --color-sidebar-elevation: color-mix(
+    in srgb,
+    var(--color-dark-teal) 12%,
+    transparent
+  );
+  --color-sidebar-control-shadow: rgb(0 0 0 / 16%);
+  --color-sidebar-footer: rgb(0 0 0 / 10%);
+  --color-sidebar-danger-border: rgb(248 113 113 / 20%);
+  --color-sidebar-danger-border-hover: rgb(248 113 113 / 38%);
+  --color-sidebar-danger-surface: rgb(248 113 113 / 8%);
+  --color-sidebar-danger-surface-hover: rgb(248 113 113 / 15%);
+  --color-sidebar-danger-text: #fecaca;
+  --color-sidebar-inset-highlight: rgb(255 255 255 / 16%);
+  --color-header-control-border-hover: color-mix(
+    in srgb,
+    var(--color-brown) 32%,
+    transparent
+  );
+  --color-header-focus-ring: color-mix(
+    in srgb,
+    var(--color-brown) 10%,
+    transparent
+  );
+  --color-header-menu-border: color-mix(
+    in srgb,
+    var(--color-brown) 14%,
+    transparent
+  );
+  --color-header-menu-shadow: color-mix(
+    in srgb,
+    var(--color-dark-teal) 16%,
+    transparent
+  );
+  --color-header-menu-shadow-soft: color-mix(
+    in srgb,
+    var(--color-dark-teal) 7%,
+    transparent
+  );
+  --color-hero-eyebrow: var(--color-gold);
+  --shadow-sm: 0 2px 5px
+    color-mix(in srgb, var(--color-dark-teal) 6%, transparent);
+  --shadow-md: 0 18px 45px
+    color-mix(in srgb, var(--color-dark-teal) 13%, transparent);
+  --radius-sm: 0.625rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+  --layout-sidebar-width: 17.5rem;
+  --layout-sidebar-collapsed-width: 5.5rem;
+  --layout-header-height: 4.75rem;
+  --layout-content-max-width: 84rem;
+  --layout-content-padding: clamp(1.5rem, 3vw, 3rem);
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --font-sans: var(--font-main);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-background: var(--color-dark-teal);
+  --color-surface: var(--color-teal);
+  --color-surface-muted: var(--color-brown);
+  --color-surface-elevated: var(--color-surface);
+  --color-text: #fdfbf6;
+  --color-text-muted: #dfd0b7;
+  --color-border: color-mix(in srgb, var(--color-gold) 24%, transparent);
+  --color-primary: var(--color-gold);
+  --color-primary-hover: #fdfbf6;
+  --color-primary-active: var(--color-gold);
+  --color-primary-foreground: var(--color-dark-teal);
+  --color-on-primary: var(--color-primary-foreground);
+  --color-primary-soft: color-mix(in srgb, var(--color-gold) 16%, transparent);
+  --color-accent: var(--color-gold);
+  --color-accent-soft: color-mix(in srgb, var(--color-gold) 14%, transparent);
+  --color-sidebar: var(--color-dark-teal);
+  --sidebar-background: var(--color-sidebar);
+  --color-sidebar-raised: var(--color-teal);
+  --color-sidebar-text: #fdfbf6;
+  --sidebar-text: var(--color-sidebar-text);
+  --sidebar-active: var(--color-primary);
+  --color-sidebar-muted: #dfd0b7;
+  --color-sidebar-border: rgb(255 255 255 / 10%);
+  --color-danger: #f87171;
+  --color-danger-surface: #450a0a;
+  --color-danger-foreground: #fecaca;
+  --color-success: #8ca18e;
+  --color-success-surface: color-mix(
+    in srgb,
+    var(--color-success) 20%,
+    var(--color-dark-teal)
+  );
+  --color-warning: var(--color-gold);
+  --color-warning-surface: #3b3014;
+  --color-info: var(--color-gold);
+  --color-info-surface: color-mix(
+    in srgb,
+    var(--color-gold) 14%,
+    var(--color-dark-teal)
+  );
+  --color-focus: var(--color-gold);
+  --color-overlay: color-mix(in srgb, var(--color-dark-teal) 72%, transparent);
+  --color-glass-surface: color-mix(in srgb, var(--color-teal) 84%, transparent);
+  --color-glass-card: color-mix(in srgb, var(--color-teal) 88%, transparent);
+  --color-glass-border: rgb(255 255 255 / 20%);
+  --color-on-dark-strong: rgb(255 255 255 / 82%);
+  --color-on-dark-muted: rgb(255 255 255 / 70%);
+  --color-on-dark-subtle: rgb(255 255 255 / 18%);
+  --color-on-dark-soft: rgb(255 255 255 / 12%);
+  --color-on-dark-hover: rgb(255 255 255 / 10%);
+  --color-brand-gradient-end: var(--color-brown);
+  --color-brand-shadow: color-mix(in srgb, var(--color-gold) 24%, transparent);
+  --color-sidebar-glow: color-mix(in srgb, var(--color-gold) 24%, transparent);
+  --color-sidebar-shadow: rgb(0 0 0 / 32%);
+  --color-sidebar-active-shadow: rgb(0 0 0 / 28%);
+  --color-sidebar-elevation: rgb(0 0 0 / 32%);
+  --color-sidebar-control-shadow: rgb(0 0 0 / 24%);
+  --color-sidebar-footer: rgb(0 0 0 / 16%);
+  --color-sidebar-danger-border: rgb(248 113 113 / 24%);
+  --color-sidebar-danger-border-hover: rgb(248 113 113 / 42%);
+  --color-sidebar-danger-surface: rgb(248 113 113 / 10%);
+  --color-sidebar-danger-surface-hover: rgb(248 113 113 / 18%);
+  --color-sidebar-danger-text: #fecaca;
+  --color-sidebar-inset-highlight: rgb(255 255 255 / 18%);
+  --color-header-control-border-hover: color-mix(
+    in srgb,
+    var(--color-gold) 36%,
+    transparent
+  );
+  --color-header-focus-ring: color-mix(
+    in srgb,
+    var(--color-gold) 14%,
+    transparent
+  );
+  --color-header-menu-border: color-mix(
+    in srgb,
+    var(--color-gold) 18%,
+    transparent
+  );
+  --color-header-menu-shadow: rgb(0 0 0 / 32%);
+  --color-header-menu-shadow-soft: rgb(0 0 0 / 20%);
+  --color-hero-eyebrow: var(--color-gold);
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 24%);
+  --shadow-md: 0 8px 20px rgb(0 0 0 / 32%);
+}

@@ -1,0 +1,29 @@
+﻿{
+    "baselineCommit":  "1413bf9f540ad52976ebfe1d7824fdd24a3b6fcf",
+    "baseline":  {
+                     "tests":  1018,
+                     "failed":  10,
+                     "passed":  1008
+                 },
+    "phase03a":  {
+                     "newDonationsTests":  39,
+                     "tests":  1057,
+                     "failed":  10,
+                     "passed":  1047
+                 },
+    "newFailingTests":  [
+
+                        ],
+    "existingFailures":  [
+                             "responsive table contract requires the shared responsive classes and a label for every cell",
+                             "supervisors contracts and presets matches the canonical roles and permission catalog",
+                             "Pages BFF route inventory keeps all eleven route files and all fourteen handlers behind the Pages module guard",
+                             "Pages editor information architecture puts the content builder before secondary Page and SEO settings",
+                             "reports page view renders Arabic business data without technical or backend text",
+                             "reports page view renders aggregate views for enabled modules with deployment labels",
+                             "Batch 8 admin tourism contracts unwraps the Laravel detail resource before rendering visitor data",
+                             "Admin Past Trips experience renders media only from public URLs and handles missing or broken images",
+                             "dashboard content views shows the aggregate and per-module views without trusting backend labels",
+                             "dashboard insights uses available report values and preserves unavailable indicators"
+                         ]
+}

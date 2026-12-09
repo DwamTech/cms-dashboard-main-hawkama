@@ -1,0 +1,844 @@
+/* Support management UX v5 — analytics trend, status tabs, row actions,
+   dialogs, toast and PDF export buttons. Shared by the individual and
+   institutional pages; design tokens only. */
+
+.srOnly {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ── Analytics: trend card ─────────────────────────────── */
+.trendCard {
+  display: grid;
+  gap: 1rem;
+  padding: 1.1rem 1.25rem 1.15rem;
+  border: 1px solid
+    color-mix(in srgb, var(--color-primary) 14%, var(--color-border));
+  border-radius: 1.1rem;
+  background:
+    radial-gradient(
+      120% 140% at 100% 0%,
+      color-mix(in srgb, var(--color-primary) 5%, transparent),
+      transparent 55%
+    ),
+    var(--color-surface);
+  box-shadow: 0 10px 28px rgba(20, 65, 39, 0.05);
+  min-inline-size: 0;
+}
+.trendHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+}
+.trendHeader h2 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  font-size: 1.05rem;
+}
+.trendHeader p {
+  margin: 0.25rem 0 0;
+  color: var(--color-text-muted);
+  font-size: 0.78rem;
+  line-height: 1.7;
+}
+.trendIcon {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  border-radius: 0.8rem;
+  background: color-mix(in srgb, var(--color-primary) 12%, #fff);
+  color: var(--color-primary);
+}
+.trendIcon svg,
+.menuIcon,
+.pdfIcon,
+.toast svg {
+  inline-size: 1.15rem;
+  block-size: 1.15rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.trendChip {
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-primary) 10%, #fff);
+  color: var(--color-primary);
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.trendStats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.7rem;
+  margin: 0;
+}
+.trendStats > div {
+  display: grid;
+  align-content: start;
+  gap: 0.2rem;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.85rem;
+  background: color-mix(in srgb, var(--color-surface-muted) 45%, #fff);
+  min-inline-size: 0;
+}
+.trendStats dt {
+  color: var(--color-text-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+.trendStats dd {
+  display: grid;
+  gap: 0.1rem;
+  margin: 0;
+  color: var(--color-text);
+  font-size: 1.25rem;
+  font-weight: 850;
+  font-variant-numeric: tabular-nums;
+}
+.trendStats dd small {
+  color: var(--color-text-muted);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+.trendStats dd small.trendUp {
+  color: #14652f;
+}
+.trendStats dd small.trendDown {
+  color: #912525;
+}
+
+.chartScroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-block: 0.25rem 0.1rem;
+  border-radius: 0.75rem;
+  outline-offset: 3px;
+  scrollbar-width: thin;
+}
+.chartScroll:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--color-primary) 55%, transparent);
+}
+.chart {
+  --trend-bar-h: 9.5rem;
+  display: grid;
+  grid-template-columns: repeat(
+    var(--trend-columns, 1),
+    minmax(2.4rem, 5.5rem)
+  );
+  justify-content: center;
+  align-items: end;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0.35rem 0.25rem 0;
+  list-style: none;
+  inline-size: 100%;
+  min-inline-size: calc(
+    var(--trend-columns, 1) * 2.4rem + (var(--trend-columns, 1) - 1) * 0.45rem
+  );
+  background-image: repeating-linear-gradient(
+    to top,
+    transparent 0,
+    transparent calc(var(--trend-bar-h) / 4 - 1px),
+    color-mix(in srgb, var(--color-border) 70%, transparent)
+      calc(var(--trend-bar-h) / 4 - 1px),
+    color-mix(in srgb, var(--color-border) 70%, transparent)
+      calc(var(--trend-bar-h) / 4)
+  );
+  background-size: 100% var(--trend-bar-h);
+  background-repeat: no-repeat;
+  background-position: 0 1.45rem;
+}
+.chart li {
+  display: grid;
+  grid-template-rows: auto var(--trend-bar-h) auto;
+  justify-items: center;
+  gap: 0.3rem;
+  min-inline-size: 0;
+}
+.chartValue {
+  color: var(--color-text);
+  font-size: 0.74rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.chartTrack {
+  display: flex;
+  align-items: flex-end;
+  inline-size: min(100%, 2.4rem);
+  block-size: 100%;
+}
+.chartTrack i {
+  display: block;
+  inline-size: 100%;
+  border-radius: 0.55rem 0.55rem 0.2rem 0.2rem;
+  background: linear-gradient(
+    to top,
+    color-mix(in srgb, var(--color-primary) 62%, #fff),
+    color-mix(in srgb, var(--color-primary) 88%, #fff)
+  );
+  transition: block-size 300ms ease;
+}
+.chartPeak .chartTrack i {
+  background: linear-gradient(
+    to top,
+    var(--color-primary),
+    color-mix(in srgb, var(--color-gold, #b88a2c) 70%, var(--color-primary))
+  );
+}
+.chartPeak .chartValue {
+  color: var(--color-primary);
+}
+.chartLabel {
+  display: grid;
+  justify-items: center;
+  color: var(--color-text-muted);
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  white-space: nowrap;
+}
+.chartLabel small {
+  font-size: 0.62rem;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.trendData {
+  border-block-start: 1px dashed var(--color-border);
+  padding-block-start: 0.7rem;
+}
+.trendData summary {
+  inline-size: fit-content;
+  padding: 0.35rem 0.75rem;
+  border-radius: 0.65rem;
+  color: var(--color-primary);
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+.trendData summary:hover {
+  background: color-mix(in srgb, var(--color-primary) 7%, #fff);
+}
+.trendData summary:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--color-primary) 55%, transparent);
+  outline-offset: 2px;
+}
+/* The global responsive-table wrapper forces overflow:visible; the scroll
+   container is a separate element so long series never spill over the page. */
+.trendTableScroll {
+  max-block-size: 16rem;
+  margin-block-start: 0.6rem;
+  overflow-y: auto;
+  border: 1px solid var(--color-border);
+  border-radius: 0.8rem;
+}
+.trendTableScroll table {
+  inline-size: 100%;
+}
+.trendTableScroll th,
+.trendTableScroll td {
+  padding: 0.5rem 0.85rem;
+  text-align: start;
+  font-size: 0.8rem;
+}
+.trendTableScroll thead th {
+  position: sticky;
+  inset-block-start: 0;
+  background: color-mix(in srgb, var(--color-primary) 5%, #fff);
+}
+.trendEmpty,
+.trendNote {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.78rem;
+}
+.trendEmpty {
+  padding: 1.5rem 1rem;
+  border: 1px dashed var(--color-border);
+  border-radius: 0.85rem;
+  text-align: center;
+}
+
+/* ── Status tabs above the table ───────────────────────── */
+.tabsBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  padding: 0.75rem 1.15rem;
+  border-block-end: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  padding: 0.3rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.95rem;
+  background: color-mix(in srgb, var(--color-surface-muted) 55%, #fff);
+}
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-block-size: 2.4rem;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid transparent;
+  border-radius: 0.7rem;
+  background: transparent;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 800;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease,
+    box-shadow 150ms ease;
+}
+.tab b {
+  min-inline-size: 1.6rem;
+  padding: 0.05rem 0.45rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-text-muted) 12%, #fff);
+  color: inherit;
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+.tab:hover {
+  background: #fff;
+  color: var(--color-text);
+}
+.tab:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--color-primary) 55%, transparent);
+  outline-offset: 2px;
+}
+.tab[aria-selected="true"] {
+  border-color: color-mix(in srgb, var(--color-primary) 22%, transparent);
+  background: #fff;
+  color: var(--color-primary);
+  box-shadow: 0 4px 12px rgba(20, 65, 39, 0.1);
+}
+.tab[aria-selected="true"] b {
+  background: var(--color-primary);
+  color: #fff;
+}
+.tabDeleted[aria-selected="true"] {
+  color: #912525;
+  border-color: color-mix(in srgb, #912525 22%, transparent);
+}
+.tabDeleted[aria-selected="true"] b {
+  background: #912525;
+}
+.tabsOther {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.78rem;
+}
+.tabsOther strong {
+  color: var(--color-text);
+}
+.tabsOther button {
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.55rem;
+  background: #fff;
+  color: var(--color-primary);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+}
+
+/* ── Row actions ───────────────────────────────────────── */
+.rowActions {
+  display: inline-flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+.rowActions > a {
+  min-block-size: 2.2rem;
+  padding: 0.4rem 0.6rem;
+}
+.rowMenu :global(.ui-menu > .ui-button) {
+  min-block-size: 2.2rem;
+  padding: 0.4rem 0.6rem;
+  border-color: color-mix(
+    in srgb,
+    var(--color-primary) 18%,
+    var(--color-border)
+  );
+  border-radius: 0.7rem;
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+.rowMenu :global(.ui-menu > .ui-button[aria-expanded="true"]) {
+  background: color-mix(in srgb, var(--color-primary) 8%, #fff);
+  color: var(--color-primary);
+}
+.rowMenuTrigger {
+  display: inline-flex;
+  white-space: nowrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+.rowMenuTrigger svg {
+  inline-size: 1rem;
+  block-size: 1rem;
+  fill: currentColor;
+}
+.rowMenu :global(.ui-menu-content) {
+  min-inline-size: 12rem;
+  text-align: start;
+}
+.menuItem:global(.ui-menu-item) {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-weight: 750;
+}
+.tone_positive:global(.ui-menu-item) {
+  color: #14652f;
+}
+.tone_negative:global(.ui-menu-item) {
+  color: #8a4a12;
+}
+.tone_danger:global(.ui-menu-item) {
+  margin-block-start: 0.25rem;
+  border-block-start-color: var(--color-border);
+  color: #912525;
+}
+.tone_danger:global(.ui-menu-item):hover,
+.tone_danger:global(.ui-menu-item):focus-visible {
+  border-color: color-mix(in srgb, #912525 18%, transparent);
+  background: #fdeeee;
+  color: #912525;
+}
+
+/* ── Status dialog ─────────────────────────────────────── */
+.dialogBody {
+  display: grid;
+  gap: 0.75rem;
+  line-height: 1.75;
+}
+.dialogBody > p {
+  margin: 0;
+}
+.dialogSubject {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+}
+.dialogSubject span {
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+.dialogTransition {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+.dialogTransition b {
+  color: var(--color-text-muted);
+}
+.softDeleteNote {
+  padding: 0.75rem 0.9rem;
+  border: 1px solid color-mix(in srgb, #912525 22%, transparent);
+  border-radius: 0.8rem;
+  background: #fdf3f3;
+  color: #5d1d1d;
+  font-size: 0.85rem;
+}
+.dialogHint {
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+}
+.reasonField {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 750;
+}
+.reasonField em {
+  color: #912525;
+  font-style: normal;
+  font-size: 0.78rem;
+}
+.reasonField textarea {
+  inline-size: 100%;
+  min-block-size: 6rem;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  background: #fff;
+  color: var(--color-text);
+  font: inherit;
+  font-weight: 500;
+  resize: vertical;
+}
+.reasonField textarea:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--color-primary) 45%, transparent);
+  outline-offset: 1px;
+}
+.reasonField textarea[aria-invalid="true"] {
+  border-color: #c24141;
+}
+.reasonField small {
+  justify-self: end;
+  color: var(--color-text-muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+.dialogError {
+  padding: 0.6rem 0.8rem;
+  border-radius: 0.7rem;
+  background: #fde5e5;
+  color: #912525;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.dialogFooter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+/* ── Toast ─────────────────────────────────────────────── */
+.toastRegion {
+  position: fixed;
+  inset-block-end: 1.25rem;
+  inset-inline-start: 50%;
+  z-index: 60;
+  transform: translateX(50%);
+  pointer-events: none;
+}
+.toast {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  max-inline-size: min(34rem, calc(100vw - 2rem));
+  padding: 0.75rem 0.9rem;
+  border-radius: 0.9rem;
+  background: #123d27;
+  color: #fff;
+  box-shadow: 0 14px 34px rgba(10, 40, 24, 0.28);
+  font-size: 0.86rem;
+  font-weight: 700;
+  pointer-events: auto;
+}
+.toast button {
+  margin-inline-start: auto;
+  padding: 0 0.35rem;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-size: 1.15rem;
+}
+
+/* ── PDF export buttons ────────────────────────────────── */
+.pdfAction {
+  display: inline-grid;
+  gap: 0.3rem;
+}
+.pdfButton:global(.ui-button) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding-inline: 0.95rem;
+  border: 1px solid
+    color-mix(in srgb, var(--color-primary) 38%, var(--color-border));
+  background: color-mix(in srgb, var(--color-primary) 6%, #fff);
+  color: var(--color-primary);
+  font-weight: 800;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    box-shadow 150ms ease;
+}
+.pdfButton:global(.ui-button):hover:not(:disabled) {
+  border-color: var(--color-primary);
+  background: color-mix(in srgb, var(--color-primary) 12%, #fff);
+  box-shadow: 0 6px 16px rgba(20, 65, 39, 0.12);
+}
+.pdfButton:global(.ui-button):focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--color-primary) 55%, transparent);
+  outline-offset: 2px;
+}
+.pdfButton:global(.ui-button):disabled {
+  opacity: 0.75;
+  cursor: progress;
+}
+.pdfDetailed:global(.ui-button) {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+.pdfDetailed:global(.ui-button):hover:not(:disabled) {
+  background: var(--color-primary-hover, var(--color-primary));
+}
+.pdfError {
+  max-inline-size: 18rem;
+  color: #912525;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .trendStats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .trendCard {
+    padding: 0.9rem;
+  }
+  .trendStats dd {
+    font-size: 1.05rem;
+  }
+  .chart {
+    --trend-bar-h: 8rem;
+  }
+  .tabsBar {
+    padding: 0.6rem 0.75rem;
+  }
+  .tabs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr));
+    inline-size: 100%;
+  }
+  .tab {
+    justify-content: center;
+  }
+  .rowActions {
+    justify-content: flex-start;
+  }
+  .toastRegion {
+    inset-inline: 1rem;
+    transform: none;
+  }
+}
+
+/* ── Inline decisions in the requests table ─────────────── */
+.rowActions {
+  gap: 0.35rem;
+}
+.decisionButton {
+  --tone: #14652f;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-block-size: 2.2rem;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid color-mix(in srgb, var(--tone) 35%, transparent);
+  border-radius: 0.7rem;
+  background: color-mix(in srgb, var(--tone) 8%, #fff);
+  color: var(--tone);
+  font: inherit;
+  font-size: 0.74rem;
+  font-weight: 800;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 140ms ease,
+    color 140ms ease,
+    border-color 140ms ease;
+}
+.decisionButton:hover {
+  border-color: var(--tone);
+  background: var(--tone);
+  color: #fff;
+}
+.decisionButton:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+.decisionButton svg {
+  inline-size: 0.95rem;
+  block-size: 0.95rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.decision_reject {
+  --tone: #b42318;
+}
+.rowMenu :global(.ui-menu > .ui-button) {
+  inline-size: 2.2rem;
+  padding-inline: 0;
+  justify-content: center;
+}
+
+/* Request-page PDF: the most visible export, two lines, brand gold accent. */
+.pdfProminent:global(.ui-button) {
+  min-block-size: 2.75rem;
+  padding: 0.45rem 1rem;
+  border: 1.5px solid var(--color-gold);
+  border-radius: 0.85rem;
+  background: linear-gradient(
+    135deg,
+    var(--color-dark-green),
+    var(--color-green)
+  );
+  color: #fff;
+  box-shadow: 0 8px 18px
+    color-mix(in srgb, var(--color-dark-green) 22%, transparent);
+}
+.pdfProminent:global(.ui-button):hover:not(:disabled) {
+  background: var(--color-dark-green);
+  color: #fff;
+  filter: none;
+}
+.pdfProminent .pdfIcon {
+  inline-size: 1.4rem;
+  block-size: 1.4rem;
+  color: var(--color-gold);
+}
+.pdfLabel {
+  display: grid;
+  text-align: start;
+  line-height: 1.3;
+}
+.pdfLabel strong {
+  font-size: 0.86rem;
+  font-weight: 850;
+}
+.pdfLabel small {
+  color: rgb(255 255 255 / 75%);
+  font-size: 0.66rem;
+  font-weight: 600;
+}
+
+/* ── Bulk selection ────────────────────────────────────── */
+.bulkCheckbox {
+  inline-size: 1.15rem;
+  block-size: 1.15rem;
+  cursor: pointer;
+}
+.bulkBar {
+  position: sticky;
+  inset-block-start: 0.5rem;
+  z-index: 4;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  margin: 0 0 0.75rem;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid color-mix(in srgb, var(--color-primary) 30%, transparent);
+  border-radius: 0.9rem;
+  background: color-mix(in srgb, var(--color-primary) 8%, #fff);
+  box-shadow: 0 6px 18px rgb(0 0 0 / 8%);
+}
+.bulkCount {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  margin: 0;
+  font-size: 0.9rem;
+}
+.bulkCount strong {
+  color: var(--color-primary);
+  font-size: 1.1rem;
+  font-variant-numeric: tabular-nums;
+}
+.bulkControls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+.bulkTrigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 800;
+}
+.bulkTrigger::after {
+  content: "▾";
+  font-size: 0.8em;
+}
+.bulkEligible {
+  margin-inline-start: auto;
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.bulkNone {
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+}
+.bulkClear {
+  padding: 0.35rem 0.6rem;
+  border: 0;
+  background: transparent;
+  color: var(--color-text-muted);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.bulkClear:hover {
+  color: var(--color-text);
+}
+.bulkClear:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+.bulkSkipped {
+  padding: 0.75rem 0.9rem;
+  border: 1px solid color-mix(in srgb, #8a4a12 28%, transparent);
+  border-radius: 0.8rem;
+  background: #fff7ec;
+  color: #5a3208;
+  font-size: 0.85rem;
+}
+.bulkList {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.82rem;
+}
+.bulkList li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.bulkList li span:first-child {
+  font-variant-numeric: tabular-nums;
+}

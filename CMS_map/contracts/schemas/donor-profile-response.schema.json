@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "uuid": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "email": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "phone": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "locale": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "privacy_state": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "email_verified_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "phone_verified_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "preferences": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "email_consent": {
+              "type": "boolean"
+            },
+            "sms_consent": {
+              "type": "boolean"
+            },
+            "project_updates_consent": {
+              "type": "boolean"
+            },
+            "receipt_consent": {
+              "type": "boolean"
+            },
+            "consented_at": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "revoked_at": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "email_consent",
+            "sms_consent",
+            "project_updates_consent",
+            "receipt_consent",
+            "consented_at",
+            "revoked_at"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "uuid",
+        "name",
+        "email",
+        "phone",
+        "locale",
+        "privacy_state",
+        "email_verified_at",
+        "phone_verified_at",
+        "preferences"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ]
+}

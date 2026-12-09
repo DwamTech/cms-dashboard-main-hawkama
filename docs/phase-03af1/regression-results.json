@@ -1,0 +1,83 @@
+﻿{
+    "date":  "2026-10-24",
+    "baselineCommit":  "1413bf9f540ad52976ebfe1d7824fdd24a3b6fcf",
+    "untouchedHead":  {
+                          "testFiles":  194,
+                          "failed":  10,
+                          "total":  1018,
+                          "passed":  1008
+                      },
+    "initial":  {
+                    "testFiles":  196,
+                    "failed":  10,
+                    "total":  1057,
+                    "passed":  1047
+                },
+    "final":  {
+                  "testFiles":  197,
+                  "failed":  0,
+                  "total":  1096,
+                  "passed":  1096
+              },
+    "baselineFailureDifferences":  [
+
+                                   ],
+    "removedOriginalTestNames":  [
+
+                                 ],
+    "originalFailures":  [
+                             {
+                                 "file":  "src/design-system/responsive-tables.test.ts",
+                                 "name":  "responsive table contract requires the shared responsive classes and a label for every cell",
+                                 "message":  "AssertionError: expected [ …(2) ] to deeply equal []"
+                             },
+                             {
+                                 "file":  "src/features/supervisors/supervisors.contracts.test.ts",
+                                 "name":  "supervisors contracts and presets matches the canonical roles and permission catalog",
+                                 "message":  "AssertionError: expected [ \u0027donations.projects.view\u0027, …(28) ] to deeply equal [ \u0027donations.projects.view\u0027, …(27) ]"
+                             },
+                             {
+                                 "file":  "src/features/reports/presentation/reports-page-view.test.tsx",
+                                 "name":  "reports page view renders Arabic business data without technical or backend text",
+                                 "message":  "AssertionError: expected \u0027       مركز ذكاء الأعمال  التقارير وا…\u0027 to contain \u0027إجمالي المقالات\u0027"
+                             },
+                             {
+                                 "file":  "src/features/reports/presentation/reports-page-view.test.tsx",
+                                 "name":  "reports page view renders aggregate views for enabled modules with deployment labels",
+                                 "message":  "AssertionError: expected \u0027       المحتوى  تحليلات المحتوى والنش…\u0027 to contain \u0027المقالات\u0027"
+                             },
+                             {
+                                 "file":  "src/features/pages/application/pages-bff-route-inventory.test.ts",
+                                 "name":  "Pages BFF route inventory keeps all eleven route files and all fourteen handlers behind the Pages module guard",
+                                 "message":  "AssertionError: expected [ …(11) ] to deeply equal [ …(11) ]"
+                             },
+                             {
+                                 "file":  "src/features/pages/presentation/page-editor-ux.test.ts",
+                                 "name":  "Pages editor information architecture puts the content builder before secondary Page and SEO settings",
+                                 "message":  "AssertionError: expected \u0027\"use client\";\\r\\n\\r\\nimport Link from…\u0027 to match /\u003cdetails ref=\\{pageSettingsRef\\} clas…/"
+                             },
+                             {
+                                 "file":  "src/features/tourism/presentation/batch8.integration.test.ts",
+                                 "name":  "Batch 8 admin tourism contracts unwraps the Laravel detail resource before rendering visitor data",
+                                 "message":  "Error: ENOENT: no such file or directory, open \u0027D:\\Code\\Donations\\CMS_backend\\app\\Modules\\Tourism\\Http\\Resources\\AdminTourBookingDetailResource.php\u0027"
+                             },
+                             {
+                                 "file":  "src/features/tourism/presentation/past-trips.integration.test.ts",
+                                 "name":  "Admin Past Trips experience renders media only from public URLs and handles missing or broken images",
+                                 "message":  "Error: ENOENT: no such file or directory, open \u0027D:\\Code\\Donations\\CMS_backend\\app\\Modules\\Tourism\\Http\\Resources\\TourismPastTripMediaResource.php\u0027"
+                             },
+                             {
+                                 "file":  "src/app/(protected)/dashboard/_components/dashboard-content-views.test.tsx",
+                                 "name":  "dashboard content views shows the aggregate and per-module views without trusting backend labels",
+                                 "message":  "AssertionError: expected \u0027    تفاعل الجمهور  مشاهدات المحتوى  ق…\u0027 to contain \u0027المقالات\u0027"
+                             },
+                             {
+                                 "file":  "src/app/(protected)/dashboard/_components/dashboard-insights.test.ts",
+                                 "name":  "dashboard insights uses available report values and preserves unavailable indicators",
+                                 "message":  "AssertionError: expected [ Array(4) ] to deeply equal [ …(4) ]"
+                             }
+                         ],
+    "finalFailures":  [
+
+                      ]
+}

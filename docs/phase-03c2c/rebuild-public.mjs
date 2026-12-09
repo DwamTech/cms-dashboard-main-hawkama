@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {spawn} from 'node:child_process';
+const out=path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Z]:)/,'$1'));
+const {root}=JSON.parse(fs.readFileSync(path.join(out,'runtime-pointer.json'))),rt=JSON.parse(fs.readFileSync(path.join(root,'private-runtime.json')));
+const owned=JSON.parse(fs.readFileSync(path.join(root,'owned-pids.json')));process.kill(owned[2]);
+fs.copyFileSync('D:/Code/Donations/donations-frontend/src/features/projects/data/contract.ts',rt.next['donations-frontend']+'/src/features/projects/data/contract.ts');
+const env={...process.env,...rt.publicEnv,NODE_ENV:'production',DONATIONS_MUTATIONS_ENABLED:'false',DONATIONS_INTEGRATION_VERIFIED:'false',DONATIONS_PAYMENT_RETURN_VERIFIED:'false'};
+const buildLog=fs.openSync(path.join(root,'public-corrected-build.log'),'a');const build=spawn(process.execPath,['node_modules/next/dist/bin/next','build'],{cwd:rt.next['donations-frontend'],env,windowsHide:true,stdio:['ignore',buildLog,buildLog]});
+if(await new Promise(resolve=>build.on('exit',resolve))!==0)throw Error('Corrected public build failed');
+fs.copyFileSync(path.join(root,'public-corrected-build.log'),path.join(out,'public-corrected-build.txt'));
+const log=fs.openSync(path.join(root,'public-corrected.log'),'a');const server=spawn(process.execPath,['node_modules/next/dist/bin/next','start','-H','127.0.0.1','-p','3382'],{cwd:rt.next['donations-frontend'],env,windowsHide:true,stdio:['ignore',log,log]});
+fs.writeFileSync(path.join(root,'owned-pids.json'),JSON.stringify([owned[0],owned[1],server.pid]));
+console.log('Public frontend rebuilt with nullable-category contract correction and restarted');
+process.on('SIGTERM',()=>server.kill());process.on('SIGINT',()=>server.kill());
+const timer=setInterval(()=>{if(fs.existsSync(path.join(root,'stop-requested'))){clearInterval(timer);server.kill()}},1000);

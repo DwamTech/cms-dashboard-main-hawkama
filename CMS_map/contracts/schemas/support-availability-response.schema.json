@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Support availability response",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "properties": {
+        "individuals_enabled": {
+          "type": "boolean"
+        },
+        "institutions_enabled": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "individuals_enabled",
+        "institutions_enabled"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "data"
+  ],
+  "additionalProperties": false
+}

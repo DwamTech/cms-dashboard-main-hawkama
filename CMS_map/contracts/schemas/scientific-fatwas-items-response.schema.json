@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scientific fatwas items response",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "array",
+      "items": {
+        "$ref": "scientific-fatwa-card.schema.json"
+      }
+    },
+    "links": {
+      "type": "object",
+      "properties": {
+        "first": {
+          "type": "string"
+        },
+        "last": {
+          "type": "string"
+        },
+        "prev": {},
+        "next": {}
+      },
+      "required": [
+        "first",
+        "last",
+        "prev",
+        "next"
+      ],
+      "additionalProperties": true
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "current_page": {
+          "type": "integer"
+        },
+        "last_page": {
+          "type": "integer"
+        },
+        "per_page": {
+          "type": "integer"
+        },
+        "total": {
+          "type": "integer"
+        },
+        "from": {},
+        "to": {}
+      },
+      "required": [
+        "current_page",
+        "last_page",
+        "per_page",
+        "total",
+        "from",
+        "to"
+      ],
+      "additionalProperties": true
+    },
+    "filter_options": {
+      "type": "object",
+      "properties": {
+        "categories": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "categories"
+      ],
+      "additionalProperties": true
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "published_items": {
+          "type": "integer"
+        },
+        "categories": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "published_items",
+        "categories"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "data",
+    "links",
+    "meta",
+    "filter_options",
+    "stats"
+  ],
+  "additionalProperties": true
+}

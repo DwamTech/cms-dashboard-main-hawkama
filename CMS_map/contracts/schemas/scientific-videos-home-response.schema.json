@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scientific videos home response",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "array",
+      "items": {
+        "$ref": "scientific-video-card.schema.json"
+      }
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "items_count": {
+          "type": "integer"
+        },
+        "categories_count": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "items_count",
+        "categories_count"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "data",
+    "stats"
+  ],
+  "additionalProperties": true
+}

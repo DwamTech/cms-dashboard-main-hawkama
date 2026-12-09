@@ -1,0 +1,288 @@
+.stack {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.applicationTypeCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-block-size: 9rem;
+  color: inherit;
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.applicationTypeCard:hover {
+  border-color: color-mix(
+    in srgb,
+    var(--color-primary) 35%,
+    var(--color-border)
+  );
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.applicationTypeCard > span:last-child {
+  display: grid;
+  place-items: center;
+  inline-size: 2.4rem;
+  block-size: 2.4rem;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+  font-size: 1.15rem;
+}
+
+.applicationTypeCard h2,
+.detailHeading h2,
+.statusCard h2 {
+  margin: 5px 0;
+  color: var(--color-text);
+}
+
+.applicationTypeCard p {
+  margin: 0;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.eyebrow {
+  color: var(--color-primary);
+  font-size: 0.8rem;
+  font-weight: 900;
+}
+
+.filterPanel {
+  grid-template-columns: 1fr;
+}
+
+.filterPanel :global(.ui-filter-panel__body) {
+  grid-column: 1 / -1;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: 1fr minmax(210px, 0.35fr);
+  gap: 14px;
+}
+
+.filters label,
+.formGrid label,
+.statusCard label {
+  display: grid;
+  gap: 7px;
+  color: var(--color-text);
+  font-weight: 800;
+}
+
+.filters :global(.ui-input),
+.formGrid :global(.ui-input),
+.statusCard :global(.ui-input),
+.statusSelect {
+  inline-size: 100%;
+}
+
+.tableShell {
+  overflow: visible;
+  padding: 0;
+}
+
+.tableShell table {
+  width: 100%;
+  min-width: 0;
+  border-collapse: collapse;
+}
+
+.tableShell th,
+.tableShell td {
+  padding: 15px;
+  text-align: right;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.tableShell th {
+  color: var(--color-text-muted);
+  font-size: 0.78rem;
+  background: var(--color-surface-muted);
+}
+
+.tableShell td small {
+  display: block;
+  margin-top: 5px;
+  color: var(--color-text-muted);
+}
+
+.rowActions {
+  display: flex;
+  gap: 7px;
+}
+
+.error {
+  margin-block-end: var(--space-4);
+}
+
+.pagination,
+.formActions,
+.detailHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.detailActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.pagination {
+  justify-content: center;
+}
+
+.formGrid,
+.dataGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.wideField {
+  grid-column: 1 / -1;
+}
+
+.formActions {
+  justify-content: flex-start;
+  margin-top: 24px;
+}
+
+.hint {
+  color: var(--color-text-muted);
+}
+
+.fieldHint {
+  color: var(--color-text-muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.detailGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 20px;
+  align-items: start;
+}
+
+.dataGrid {
+  margin-top: 24px;
+}
+
+.personalPhoto {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  margin: 24px 0 0;
+}
+
+.personalPhoto a {
+  display: block;
+  overflow: hidden;
+  inline-size: 160px;
+  block-size: 160px;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  background: var(--color-surface-muted);
+  box-shadow: var(--shadow-sm);
+}
+
+.personalPhoto img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.personalPhoto figcaption {
+  color: var(--color-text-muted);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.dataGrid div {
+  padding: 14px;
+  background: var(--color-surface-muted);
+  border-radius: 12px;
+}
+
+.dataGrid dt {
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+}
+
+.dataGrid dd {
+  margin: 6px 0 0;
+  color: var(--color-text);
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.statusCard {
+  position: sticky;
+  top: 88px;
+  display: grid;
+  gap: 15px;
+}
+
+.statusCard small {
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.attachments {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-border);
+}
+
+.attachments a {
+  display: inline-flex;
+  padding: 9px 13px;
+  margin: 5px;
+  color: var(--color-primary);
+  text-decoration: none;
+  background: var(--color-surface-muted);
+  border-radius: 10px;
+}
+
+@media (max-width: 900px) {
+  .detailGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .statusCard {
+    position: static;
+  }
+}
+
+@media (max-width: 640px) {
+  .applicationTypeCard {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .filters,
+  .formGrid,
+  .dataGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .wideField {
+    grid-column: auto;
+  }
+}

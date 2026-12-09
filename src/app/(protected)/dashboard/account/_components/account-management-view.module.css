@@ -1,0 +1,539 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+  overflow: hidden;
+  margin-block-end: var(--space-6);
+  padding: clamp(1.4rem, 3vw, 2.2rem);
+  border: 1px solid color-mix(in srgb, var(--color-green) 16%, transparent);
+  border-radius: 1.5rem;
+  background:
+    linear-gradient(120deg, rgb(255 255 255 / 94%), rgb(245 250 247 / 88%)),
+    var(--color-surface);
+  box-shadow:
+    0 20px 55px color-mix(in srgb, var(--color-dark-green) 9%, transparent),
+    inset 0 1px rgb(255 255 255 / 80%);
+}
+
+.heroGlow {
+  position: absolute;
+  z-index: -1;
+  inset-block-start: -7rem;
+  inset-inline-end: -2rem;
+  inline-size: 21rem;
+  block-size: 21rem;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--color-gold) 22%, transparent),
+    transparent 68%
+  );
+  pointer-events: none;
+}
+
+.identity {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+}
+
+.avatar,
+.miniAvatar {
+  display: grid;
+  place-items: center;
+  flex: none;
+  border: 3px solid rgb(255 255 255 / 80%);
+  background: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-brand-gradient-end)
+  );
+  color: var(--color-primary-foreground);
+  box-shadow: 0 14px 30px var(--color-brand-shadow);
+  font-weight: 800;
+}
+
+.avatar {
+  inline-size: 4.5rem;
+  block-size: 4.5rem;
+  border-radius: 1.4rem;
+  font-size: 1.5rem;
+}
+
+.eyebrow {
+  display: block;
+  margin-block-end: 0.25rem;
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.identity h1 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(1.55rem, 3vw, 2.1rem);
+  line-height: 1.25;
+}
+
+.identity p {
+  margin: 0.45rem 0 0;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.roleBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex: none;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid color-mix(in srgb, var(--color-green) 22%, transparent);
+  border-radius: 999px;
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.onlineDot {
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-green) 13%, transparent);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(15rem, 19rem);
+  align-items: start;
+  gap: var(--space-5);
+}
+
+.forms {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.card,
+.summaryCard,
+.securityCard {
+  border: 1px solid var(--color-border);
+  background: var(--color-glass-card);
+  box-shadow: 0 14px 35px
+    color-mix(in srgb, var(--color-dark-green) 7%, transparent);
+  backdrop-filter: blur(12px);
+}
+
+.card {
+  overflow: hidden;
+  border-radius: 1.25rem;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: 1.35rem 1.5rem;
+  border-block-end: 1px solid var(--color-border);
+}
+
+.cardHeader h2,
+.summaryCard h2,
+.securityCard h3 {
+  margin: 0;
+  color: var(--color-text);
+}
+
+.cardHeader h2 {
+  font-size: 1.05rem;
+}
+
+.cardHeader p {
+  margin: 0.25rem 0 0;
+  color: var(--color-text-muted);
+  font-size: 0.84rem;
+}
+
+.iconBox {
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  border-radius: 0.9rem;
+  background: var(--color-surface-muted);
+  color: var(--color-text-muted);
+}
+
+.primaryIcon {
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.accentIcon {
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+
+.fieldsGrid,
+.passwordGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+  padding: 1.5rem;
+}
+
+.passwordGrid {
+  padding-block-end: var(--space-4);
+}
+
+.field {
+  display: grid;
+  gap: 0.55rem;
+  color: var(--color-text);
+  font-size: 0.82rem;
+  font-weight: 750;
+}
+
+.fullField {
+  grid-column: 1 / -1;
+}
+
+.inputWrap {
+  position: relative;
+  display: block;
+}
+
+.inputWrap svg {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 0.9rem;
+  width: 1.15rem;
+  height: 1.15rem;
+  color: var(--color-text-muted);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.inputWrap input {
+  inline-size: 100%;
+  min-block-size: 3.05rem;
+  padding: 0.75rem 2.7rem 0.75rem 0.9rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.8rem;
+  outline: none;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-weight: 600;
+  transition:
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    transform 160ms ease;
+}
+
+.inputWrap input:hover {
+  border-color: color-mix(in srgb, var(--color-green) 34%, transparent);
+}
+
+.inputWrap input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 4px var(--color-primary-soft);
+}
+
+.inputWrap input[aria-invalid="true"] {
+  border-color: var(--color-danger);
+  box-shadow: 0 0 0 3px var(--color-danger-surface);
+}
+
+.fieldError {
+  color: var(--color-danger);
+  font-size: 0.75rem;
+  font-weight: 650;
+}
+
+.notice {
+  margin: 1.1rem 1.5rem 0;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid;
+  border-radius: 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.success {
+  border-color: color-mix(in srgb, var(--color-green) 24%, transparent);
+  background: var(--color-success-surface);
+  color: var(--color-success);
+}
+
+.error {
+  border-color: rgb(220 38 38 / 20%);
+  background: var(--color-danger-surface);
+  color: var(--color-danger-foreground);
+}
+
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: 1rem 1.5rem;
+  border-block-start: 1px solid var(--color-border);
+  background: rgb(237 242 238 / 48%);
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+}
+
+.primaryButton,
+.secondaryButton {
+  min-block-size: 2.75rem;
+  padding: 0.65rem 1.1rem;
+  border: 0;
+  border-radius: 0.78rem;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 800;
+  transition:
+    transform 150ms ease,
+    box-shadow 150ms ease,
+    opacity 150ms ease;
+}
+
+.primaryButton {
+  background: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-brand-gradient-end)
+  );
+  color: var(--color-primary-foreground);
+  box-shadow: 0 9px 22px var(--color-brand-shadow);
+}
+
+.secondaryButton {
+  background: var(--color-sidebar);
+  color: var(--color-sidebar-text);
+  box-shadow: 0 8px 20px var(--color-sidebar-shadow);
+}
+
+.primaryButton:hover:not(:disabled),
+.secondaryButton:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.primaryButton:disabled,
+.secondaryButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.48;
+  box-shadow: none;
+}
+
+.passwordChecks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem var(--space-4);
+  padding: 0 1.5rem 1.4rem;
+}
+
+.passwordChecks span {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+}
+
+.passwordChecks i {
+  display: grid;
+  place-items: center;
+  inline-size: 1.15rem;
+  block-size: 1.15rem;
+  border-radius: 50%;
+  background: var(--color-surface-muted);
+  font-style: normal;
+}
+
+.passwordChecks .checkMet {
+  color: var(--color-success);
+}
+
+.passwordChecks .checkMet i {
+  background: var(--color-success-surface);
+}
+
+.showPassword {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.showPassword input {
+  accent-color: var(--color-primary);
+}
+
+.aside {
+  position: sticky;
+  inset-block-start: 6rem;
+  display: grid;
+  gap: var(--space-4);
+}
+
+.summaryCard,
+.securityCard {
+  border-radius: 1.2rem;
+}
+
+.summaryCard {
+  display: grid;
+  justify-items: center;
+  padding: 1.7rem 1.2rem;
+  text-align: center;
+}
+
+.miniAvatar {
+  inline-size: 4rem;
+  block-size: 4rem;
+  margin-block-end: 0.9rem;
+  border-radius: 1.2rem;
+  font-size: 1.3rem;
+}
+
+.summaryCard h2 {
+  max-inline-size: 100%;
+  overflow: hidden;
+  font-size: 1rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.summaryCard p {
+  max-inline-size: 100%;
+  overflow: hidden;
+  margin: 0.35rem 0 0.8rem;
+  color: var(--color-text-muted);
+  font-size: 0.74rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.accountId {
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  background: var(--color-surface-muted);
+  color: var(--color-text-muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.securityCard {
+  display: flex;
+  gap: var(--space-3);
+  padding: 1.1rem;
+  border-color: color-mix(in srgb, var(--color-green) 22%, transparent);
+}
+
+.securityCard .iconBox {
+  inline-size: 2.4rem;
+  block-size: 2.4rem;
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+
+.securityCard h3 {
+  font-size: 0.85rem;
+}
+
+.securityCard p {
+  margin: 0.35rem 0 0;
+  color: var(--color-text-muted);
+  font-size: 0.72rem;
+  line-height: 1.7;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero,
+  .card,
+  .aside {
+    animation: account-enter 420ms ease-out both;
+  }
+
+  .card:nth-child(2) {
+    animation-delay: 70ms;
+  }
+
+  .aside {
+    animation-delay: 120ms;
+  }
+}
+
+@keyframes account-enter {
+  from {
+    opacity: 0;
+    transform: translateY(0.65rem);
+  }
+}
+
+@media (max-width: 64rem) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .aside {
+    position: static;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 42rem) {
+  .hero {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .identity {
+    align-items: flex-start;
+  }
+
+  .avatar {
+    inline-size: 3.6rem;
+    block-size: 3.6rem;
+    border-radius: 1.1rem;
+  }
+
+  .fieldsGrid,
+  .passwordGrid,
+  .passwordChecks,
+  .aside {
+    grid-template-columns: 1fr;
+  }
+
+  .cardFooter {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .primaryButton,
+  .secondaryButton {
+    inline-size: 100%;
+  }
+}
+
+.developerNote {
+  margin: 0 0 1rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid color-mix(in srgb, var(--color-gold) 45%, var(--color-border));
+  border-radius: 0.8rem;
+  background: color-mix(in srgb, var(--color-gold) 10%, #fff);
+  color: var(--color-text);
+  font-size: 0.86rem;
+  font-weight: 700;
+}

@@ -1,0 +1,199 @@
+{
+  "topology": "Real Laravel + isolated SQLite",
+  "passed": true,
+  "requests": [
+    {
+      "actor": "category_manage",
+      "method": "POST",
+      "path": "/api/admin/donation-project-categories",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "actor": "category_manage",
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories/7",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "actor": "category_view",
+      "method": "POST",
+      "path": "/api/admin/donation-project-categories",
+      "status": 403,
+      "expected": 403
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/5/publish",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/6/publish",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/7/publish",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/8/publish",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/9/publish",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/10/publish",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/11/publish",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/12/publish",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/13/publish",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/14/publish",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "status": 201,
+      "expected": 201
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/15/publish",
+      "status": 200,
+      "expected": 200
+    }
+  ],
+  "screenshots": [
+    "1440-public-page2.png",
+    "390-public-page2.png"
+  ],
+  "created_project_ids": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "published_total": 13
+}

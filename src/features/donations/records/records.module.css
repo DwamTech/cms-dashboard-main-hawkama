@@ -1,0 +1,76 @@
+.stack {
+  display: grid;
+  gap: var(--space-4);
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: var(--space-3);
+}
+.filters > div {
+  display: grid;
+  gap: var(--space-2);
+  min-inline-size: 0;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+.table {
+  inline-size: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+.table th:nth-child(1) {
+  inline-size: 28%;
+}
+.table th:nth-child(2) {
+  inline-size: 25%;
+}
+.table th:nth-child(3) {
+  inline-size: 19%;
+}
+.table th:nth-child(4) {
+  inline-size: 28%;
+}
+.table td,
+.table th {
+  text-align: start;
+  padding: var(--space-3);
+  border-block-end: 1px solid var(--color-border);
+  overflow-wrap: anywhere;
+}
+.table caption {
+  padding: var(--space-3);
+  text-align: start;
+}
+@container responsive-table (max-width: 60rem) {
+  .table caption {
+    display: block;
+    inline-size: 100%;
+  }
+}
+.table p {
+  margin-block: var(--space-2);
+}
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: var(--space-4);
+}
+.facts div {
+  min-inline-size: 0;
+}
+.facts dd {
+  margin: 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.money {
+  direction: ltr;
+  overflow-wrap: anywhere;
+}

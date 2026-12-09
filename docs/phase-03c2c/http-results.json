@@ -1,0 +1,880 @@
+{
+  "topology": "Real Laravel + isolated SQLite",
+  "passed": true,
+  "checks": 97,
+  "project": 2,
+  "category": 2,
+  "requests": [
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/dashboard/login",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "project",
+      "method": "POST",
+      "path": "/api/dashboard/login",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "project",
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "category_view",
+      "method": "POST",
+      "path": "/api/dashboard/login",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "category_view",
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "category_manage",
+      "method": "POST",
+      "path": "/api/dashboard/login",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "category_manage",
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "donor",
+      "method": "POST",
+      "path": "/api/dashboard/login",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "donor",
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "donation",
+      "method": "POST",
+      "path": "/api/dashboard/login",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "donation",
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "both",
+      "method": "POST",
+      "path": "/api/dashboard/login",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "both",
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "denied",
+      "method": "POST",
+      "path": "/api/dashboard/login",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "denied",
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "GET",
+      "path": "/api/admin/donors",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "admin",
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "project",
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "project",
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "project",
+      "method": "GET",
+      "path": "/api/admin/donors",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "project",
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "project",
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "category_view",
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "category_view",
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "category_view",
+      "method": "GET",
+      "path": "/api/admin/donors",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "category_view",
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "category_view",
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "category_manage",
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "category_manage",
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "category_manage",
+      "method": "GET",
+      "path": "/api/admin/donors",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "category_manage",
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "category_manage",
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "donor",
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "donor",
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "donor",
+      "method": "GET",
+      "path": "/api/admin/donors",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "donor",
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "donor",
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "donation",
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "donation",
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "donation",
+      "method": "GET",
+      "path": "/api/admin/donors",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "donation",
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "donation",
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "both",
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "both",
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "both",
+      "method": "GET",
+      "path": "/api/admin/donors",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "both",
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "both",
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "denied",
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "denied",
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "denied",
+      "method": "GET",
+      "path": "/api/admin/donors",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "denied",
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "denied",
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "anonymous",
+      "method": "GET",
+      "path": "/api/admin/donation-projects",
+      "status": 401,
+      "expected": 401,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "anonymous",
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "status": 401,
+      "expected": 401,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "anonymous",
+      "method": "GET",
+      "path": "/api/admin/donors",
+      "status": 401,
+      "expected": 401,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "anonymous",
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "status": 401,
+      "expected": 401,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "anonymous",
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "status": 401,
+      "expected": 401,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "donation",
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "donation",
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "donation",
+      "method": "GET",
+      "path": "/api/admin/donations/1",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "donation",
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "donation",
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "donation",
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "status": 422,
+      "expected": 422,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "donation",
+      "method": "GET",
+      "path": "/api/admin/donations/999999",
+      "status": 404,
+      "expected": 404,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "donor",
+      "method": "GET",
+      "path": "/api/admin/donors/1",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "both",
+      "method": "GET",
+      "path": "/api/admin/donors/1/contributions",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "both",
+      "method": "GET",
+      "path": "/api/admin/donors/1/contributions/1",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "both",
+      "method": "GET",
+      "path": "/api/admin/donors/2/contributions/1",
+      "status": 404,
+      "expected": 404,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "donor",
+      "method": "GET",
+      "path": "/api/admin/donors/1/contributions",
+      "status": 403,
+      "expected": 403,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "admin",
+      "method": "GET",
+      "path": "/api/donation-receipts/00000000-0000-4000-8000-000000000001/download",
+      "status": 404,
+      "expected": 404,
+      "private": true,
+      "no_store": true
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-project-categories",
+      "status": 201,
+      "expected": 201,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects",
+      "status": 201,
+      "expected": 201,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "GET",
+      "path": "/api/admin/donation-projects/2",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "anonymous",
+      "method": "GET",
+      "path": "/api/donation-projects/2",
+      "status": 404,
+      "expected": 404,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "PATCH",
+      "path": "/api/admin/donation-projects/2",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "GET",
+      "path": "/api/admin/donation-projects/2",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/2/publish",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "anonymous",
+      "method": "GET",
+      "path": "/api/donation-projects/2",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/2/pause",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "anonymous",
+      "method": "GET",
+      "path": "/api/donation-projects/2",
+      "status": 404,
+      "expected": 404,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/2/resume",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "anonymous",
+      "method": "GET",
+      "path": "/api/donation-projects/2",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/gallery-media",
+      "status": 201,
+      "expected": 201,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/2/media",
+      "status": 201,
+      "expected": 201,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/2/media",
+      "status": 201,
+      "expected": 201,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/2/media",
+      "status": 201,
+      "expected": 201,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "PUT",
+      "path": "/api/admin/donation-projects/2/media/2/cover",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "PUT",
+      "path": "/api/admin/donation-projects/2/media/reorder",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "GET",
+      "path": "/api/admin/donation-projects/2",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "DELETE",
+      "path": "/api/admin/donation-projects/2/media/1",
+      "status": 204,
+      "expected": 204,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "admin",
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "status": 200,
+      "expected": 200,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "project",
+      "method": "POST",
+      "path": "/api/admin/donation-projects/2/media",
+      "status": 422,
+      "expected": 422,
+      "private": true,
+      "no_store": false
+    },
+    {
+      "actor": "invalid-token",
+      "method": "GET",
+      "path": "/api/admin/donations",
+      "status": 401,
+      "expected": 401
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Support individual response",
+  "type": "object",
+  "properties": {
+    "message": {
+      "type": "string"
+    },
+    "request_number": {
+      "type": "string"
+    },
+    "phone_number": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "message",
+    "request_number",
+    "phone_number"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,834 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "order": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "status": {
+          "enum": [
+            "pending",
+            "confirmed",
+            "preparing",
+            "out_for_delivery",
+            "delivered",
+            "cancelled",
+            "completed"
+          ]
+        },
+        "payment_method": {
+          "enum": [
+            "cash_on_delivery",
+            "online"
+          ]
+        },
+        "payment_status": {
+          "enum": [
+            "unpaid",
+            "paid"
+          ]
+        },
+        "can_cancel": {
+          "type": "boolean"
+        },
+        "cancelled_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cancelled_by": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cancellation_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "completed_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "completed_by": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 20
+        },
+        "customer": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "phone": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "name",
+            "phone"
+          ]
+        },
+        "shipping": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "address": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "city": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "governorate": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "area": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "street": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "building": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "floor": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "apartment": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "landmark": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "notes": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "fee": {
+              "type": "string",
+              "pattern": "^-?[0-9]+\\.[0-9]{2}$"
+            }
+          },
+          "required": [
+            "address",
+            "city",
+            "governorate",
+            "area",
+            "street",
+            "building",
+            "floor",
+            "apartment",
+            "landmark",
+            "notes",
+            "fee"
+          ]
+        },
+        "subtotal": {
+          "type": "string",
+          "pattern": "^-?[0-9]+\\.[0-9]{2}$"
+        },
+        "discount_amount": {
+          "type": "string",
+          "pattern": "^-?[0-9]+\\.[0-9]{2}$"
+        },
+        "shipping_amount": {
+          "type": "string",
+          "pattern": "^-?[0-9]+\\.[0-9]{2}$"
+        },
+        "tax_rate": {
+          "type": "string",
+          "pattern": "^-?[0-9]+\\.[0-9]{2}$"
+        },
+        "tax_amount": {
+          "type": "string",
+          "pattern": "^-?[0-9]+\\.[0-9]{2}$"
+        },
+        "total": {
+          "type": "string",
+          "pattern": "^-?[0-9]+\\.[0-9]{2}$"
+        },
+        "total_amount": {
+          "type": "string",
+          "pattern": "^-?[0-9]+\\.[0-9]{2}$"
+        },
+        "coupon_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "coupon_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "coupon_value": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^-?[0-9]+\\.[0-9]{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "delivery": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "zone_id": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "zone_name": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "governorate": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "city": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "area": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "free_shipping_applied": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "zone_id",
+            "zone_name",
+            "governorate",
+            "city",
+            "area",
+            "free_shipping_applied"
+          ]
+        },
+        "order_type": {
+          "enum": [
+            "normal",
+            "replacement"
+          ]
+        },
+        "replacement": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "original_order_id": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "return_request_id": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "return_number": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "original_order_id",
+                "return_request_id"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "replacement_shipping": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "customer_shipping_amount": {
+              "type": "string",
+              "pattern": "^-?[0-9]+\\.[0-9]{2}$"
+            },
+            "shipping_provider": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "tracking_number": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "shipped_at": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "delivered_at": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "customer_shipping_amount",
+            "shipping_provider",
+            "tracking_number",
+            "shipped_at",
+            "delivered_at"
+          ]
+        },
+        "invoices_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "latest_invoice": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "invoice_number": {
+                  "type": "string"
+                },
+                "version_number": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "order_status": {
+                  "enum": [
+                    "pending",
+                    "confirmed",
+                    "preparing",
+                    "out_for_delivery",
+                    "delivered",
+                    "cancelled",
+                    "completed"
+                  ]
+                },
+                "total": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^-?[0-9]+\\.[0-9]{2}$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "invoice_number",
+                "version_number",
+                "order_status",
+                "total"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "product_id": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "product_variant_id": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "product_name": {
+                "type": "string"
+              },
+              "variant_options": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "attribute": {
+                          "type": "string"
+                        },
+                        "value": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "attribute",
+                        "value"
+                      ]
+                    }
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "quantity": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "unit_price": {
+                "type": "string",
+                "pattern": "^-?[0-9]+\\.[0-9]{2}$"
+              },
+              "line_total": {
+                "type": "string",
+                "pattern": "^-?[0-9]+\\.[0-9]{2}$"
+              }
+            },
+            "required": [
+              "id",
+              "product_id",
+              "product_variant_id",
+              "product_name",
+              "variant_options",
+              "quantity",
+              "unit_price",
+              "line_total"
+            ]
+          }
+        },
+        "items_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "returns_summary": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "has_returns": {
+              "type": "boolean"
+            },
+            "requests_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "active_requests_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "returned_items_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "refunded_amount": {
+              "type": "number"
+            },
+            "replacement_orders_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "can_request_return": {
+              "type": "boolean"
+            },
+            "return_window_days": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "return_window_ends_at": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "has_returns",
+            "requests_count",
+            "active_requests_count",
+            "returned_items_count",
+            "refunded_amount",
+            "replacement_orders_count",
+            "can_request_return",
+            "return_window_days",
+            "return_window_ends_at"
+          ]
+        },
+        "status_history": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "from_status": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "pending",
+                      "confirmed",
+                      "preparing",
+                      "out_for_delivery",
+                      "delivered",
+                      "cancelled",
+                      "completed"
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "to_status": {
+                "enum": [
+                  "pending",
+                  "confirmed",
+                  "preparing",
+                  "out_for_delivery",
+                  "delivered",
+                  "cancelled",
+                  "completed"
+                ]
+              },
+              "note": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "changed_by": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "name": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "name"
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "created_at": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "from_status",
+              "to_status",
+              "note",
+              "created_at"
+            ]
+          }
+        },
+        "created_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "updated_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "payment_method",
+        "payment_status",
+        "can_cancel",
+        "cancelled_at",
+        "cancelled_by",
+        "cancellation_reason",
+        "completed_at",
+        "completed_by",
+        "customer",
+        "shipping",
+        "subtotal",
+        "discount_amount",
+        "shipping_amount",
+        "tax_rate",
+        "tax_amount",
+        "total",
+        "total_amount",
+        "coupon_code",
+        "coupon_type",
+        "coupon_value",
+        "delivery",
+        "order_type",
+        "replacement",
+        "created_at",
+        "updated_at"
+      ]
+    }
+  }
+}

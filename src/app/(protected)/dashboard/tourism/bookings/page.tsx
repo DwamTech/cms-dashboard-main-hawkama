@@ -1,0 +1,1 @@
+import{BookingsView}from"@/features/tourism/presentation/bookings-view";import{requireDashboardPermission}from"@/server/dal/app-auth-guards";export default async function Page(){await requireDashboardPermission("tourism.bookings.view");return <BookingsView/>}

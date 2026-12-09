@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "cart": {
+          "$ref": "store-models.schema.json#/$defs/cart"
+        },
+        "merge_results": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "product_id": {
+                "type": "integer"
+              },
+              "variant_id": {
+                "type": "integer"
+              },
+              "requested_quantity": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "accepted_quantity": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "status": {
+                "enum": [
+                  "accepted",
+                  "adjusted",
+                  "rejected"
+                ]
+              },
+              "code": {
+                "enum": [
+                  "ACCEPTED",
+                  "QUANTITY_ADJUSTED",
+                  "OUT_OF_STOCK",
+                  "PRODUCT_UNAVAILABLE",
+                  "VARIANT_UNAVAILABLE",
+                  "INVALID_ITEM"
+                ]
+              }
+            },
+            "required": [
+              "product_id",
+              "variant_id",
+              "requested_quantity",
+              "accepted_quantity",
+              "status",
+              "code"
+            ]
+          }
+        }
+      },
+      "required": [
+        "cart",
+        "merge_results"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ]
+}

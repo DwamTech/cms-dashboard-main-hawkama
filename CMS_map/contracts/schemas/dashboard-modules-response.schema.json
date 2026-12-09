@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dashboard modules response",
+  "type": "object",
+  "properties": {
+    "modules": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "boolean"
+      }
+    },
+    "unavailable": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "runtime_managed": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "modules",
+    "unavailable",
+    "runtime_managed"
+  ],
+  "additionalProperties": false
+}

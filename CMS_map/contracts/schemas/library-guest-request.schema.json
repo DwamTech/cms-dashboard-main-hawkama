@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 180
+    },
+    "title": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 180
+    },
+    "visit_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    }
+  },
+  "required": [
+    "name",
+    "title"
+  ],
+  "additionalProperties": false
+}

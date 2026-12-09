@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Site articles list",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "is_pinned": {
+            "type": "boolean"
+          },
+          "content_type": {
+            "enum": [
+              "news",
+              "testimonial",
+              "activity"
+            ]
+          },
+          "slug": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "excerpt": {
+            "type": "string"
+          },
+          "featured_image_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "date_label": {
+            "type": "string"
+          },
+          "reading_minutes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "reading_time_label": {
+            "type": "string"
+          },
+          "views_count": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "content_type",
+          "slug",
+          "title",
+          "category",
+          "excerpt",
+          "featured_image_url",
+          "date_label",
+          "reading_minutes",
+          "reading_time_label",
+          "views_count"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "links": {
+      "type": "object",
+      "properties": {
+        "first": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "last": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prev": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "next": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "first",
+        "last",
+        "prev",
+        "next"
+      ],
+      "additionalProperties": false
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "current_page": {
+          "type": "integer"
+        },
+        "last_page": {
+          "type": "integer"
+        },
+        "per_page": {
+          "type": "integer"
+        },
+        "total": {
+          "type": "integer"
+        },
+        "from": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "to": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "current_page",
+        "last_page",
+        "per_page",
+        "total",
+        "from",
+        "to"
+      ],
+      "additionalProperties": false
+    },
+    "filter_options": {
+      "type": "object",
+      "properties": {
+        "categories": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "categories"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "data",
+    "links",
+    "meta",
+    "filter_options"
+  ],
+  "additionalProperties": false
+}

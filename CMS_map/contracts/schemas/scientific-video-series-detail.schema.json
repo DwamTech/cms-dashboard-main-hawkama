@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scientific video series detail",
+  "type": "object",
+  "properties": {
+    "data": {
+      "$ref": "scientific-video-series-card.schema.json"
+    },
+    "videos": {
+      "$ref": "scientific-videos-items-response.schema.json"
+    }
+  },
+  "required": [
+    "data",
+    "videos"
+  ]
+}

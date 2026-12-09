@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "item": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "slug": {
+              "type": "string"
+            },
+            "title": {
+              "type": "string"
+            },
+            "category": {
+              "type": "string"
+            },
+            "description": {
+              "type": "string"
+            },
+            "duration_minutes": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "duration_label": {
+              "type": "string"
+            },
+            "date_label": {
+              "type": "string"
+            },
+            "thumbnail_url": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "views_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "source_type": {
+              "enum": [
+                "file",
+                "link",
+                "embed"
+              ]
+            },
+            "source_url": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "watch_url": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "embed_url": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "download_allowed": {
+              "type": "boolean"
+            },
+            "download_url": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "slug",
+            "title",
+            "category",
+            "description",
+            "duration_minutes",
+            "duration_label",
+            "date_label",
+            "thumbnail_url",
+            "views_count",
+            "source_type",
+            "source_url",
+            "watch_url",
+            "embed_url",
+            "download_allowed",
+            "download_url"
+          ]
+        },
+        "related_items": {
+          "type": "array",
+          "items": {
+            "$ref": "scientific-video-card.schema.json"
+          }
+        }
+      },
+      "required": [
+        "item",
+        "related_items"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ]
+}

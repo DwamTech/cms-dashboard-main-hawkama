@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "profile": {
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "full_name": {
+              "type": "string"
+            },
+            "gender": {
+              "type": "string"
+            },
+            "nationality": {
+              "type": "string"
+            },
+            "region": {
+              "type": "string"
+            },
+            "city": {
+              "type": "string"
+            },
+            "detailed_address": {
+              "type": "string"
+            },
+            "housing_type": {
+              "type": "string"
+            },
+            "housing_type_other": {
+              "type": "string"
+            },
+            "birth_date": {
+              "type": "string"
+            },
+            "identity_expiry_date": {
+              "type": "string"
+            },
+            "whatsapp_number": {
+              "type": "string"
+            },
+            "is_whatsapp_available": {
+              "type": "boolean"
+            },
+            "email": {
+              "type": "string"
+            },
+            "marital_status": {
+              "type": "string"
+            }
+          },
+          "required": []
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "institution_name": {
+              "type": "string"
+            },
+            "email": {
+              "type": "string"
+            },
+            "phone_number": {
+              "type": "string"
+            },
+            "ceo_name": {
+              "type": "string"
+            },
+            "whatsapp_number": {
+              "type": "string"
+            },
+            "city": {
+              "type": "string"
+            },
+            "activity_type": {
+              "type": "string"
+            },
+            "activity_type_other": {
+              "type": "string"
+            }
+          },
+          "required": []
+        }
+      ]
+    }
+  },
+  "required": [
+    "profile"
+  ]
+}

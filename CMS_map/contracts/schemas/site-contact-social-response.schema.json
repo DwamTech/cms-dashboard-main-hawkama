@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Site contact social response",
+  "type": "object",
+  "properties": {
+    "youtube": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "twitter": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "facebook": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "snapchat": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "instagram": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "tiktok": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "linkedin": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "telegram": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "threads": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "whatsapp_channel": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "youtube",
+    "twitter",
+    "facebook",
+    "snapchat",
+    "instagram",
+    "tiktok",
+    "linkedin",
+    "telegram",
+    "threads",
+    "whatsapp_channel"
+  ],
+  "additionalProperties": false
+}

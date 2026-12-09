@@ -1,0 +1,87 @@
+@import "../../../design-system/styles/globals.css";
+
+.shell {
+  --admin-sidebar-width: 17.5rem;
+
+  position: relative;
+  display: flex;
+  block-size: 100vh;
+  block-size: 100dvh;
+  min-block-size: 0;
+  overflow: hidden;
+  background: var(--color-background);
+  color: var(--color-text);
+  isolation: isolate;
+}
+.sidebarCollapsed {
+  --admin-sidebar-width: 5.25rem;
+}
+.shell::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background:
+    radial-gradient(
+      circle at 15% 10%,
+      var(--color-primary-soft),
+      transparent 28rem
+    ),
+    radial-gradient(
+      circle at 78% 92%,
+      var(--color-accent-soft),
+      transparent 32rem
+    );
+  content: "";
+  pointer-events: none;
+}
+.content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  block-size: 100%;
+  min-inline-size: 0;
+  min-block-size: 0;
+  overflow: hidden;
+  margin-inline-start: var(--admin-sidebar-width);
+  transition: margin-inline-start 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.body {
+  display: flex;
+  flex: 1;
+  min-block-size: 0;
+}
+.main {
+  flex: 1;
+  min-inline-size: 0;
+  min-block-size: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  direction: rtl;
+}
+.mainInner {
+  inline-size: 100%;
+  max-inline-size: var(--layout-content-max-width);
+  min-inline-size: 0;
+  min-block-size: 100%;
+  overflow-x: clip;
+  padding: var(--layout-content-padding);
+  margin-inline: auto;
+  direction: rtl;
+}
+@media (max-width: 48rem) {
+  .shell {
+    display: block;
+  }
+  .content {
+    margin-inline-start: 0;
+  }
+  .mainInner {
+    padding: var(--space-4);
+  }
+}
+
+/* Shared by every site; existing light/dark brand tokens remain authoritative. */
+.sharedSurfaces { --color-border: color-mix(in srgb,var(--color-text) 24%,var(--color-surface)); --color-border-strong: color-mix(in srgb,var(--color-text) 50%,var(--color-surface)); --color-text-muted: color-mix(in srgb,var(--color-text) 80%,var(--color-surface)); }
+.sharedSurfaces :global(.ui-input), .sharedSurfaces :global(.ui-textarea) { border-color: var(--color-border-strong); background: var(--color-surface); }
+.sharedSurfaces :global(.ui-input:focus-visible), .sharedSurfaces :global(.ui-textarea:focus-visible) { outline: 3px solid var(--color-primary); outline-offset: 2px; }

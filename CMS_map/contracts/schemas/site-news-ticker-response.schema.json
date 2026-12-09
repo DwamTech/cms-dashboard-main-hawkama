@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Site news ticker response",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "resource_id": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1
+              },
+              {
+                "type": "string"
+              }
+            ]
+          },
+          "section": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "key": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "key",
+              "label"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "href": {
+            "type": "string",
+            "pattern": "^/[^/].*"
+          },
+          "content_category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "published_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "excerpt": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "image_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "key",
+          "source",
+          "resource_id",
+          "section",
+          "title",
+          "href",
+          "content_category",
+          "published_at",
+          "excerpt",
+          "image_url"
+        ]
+      }
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "contract_version": {
+          "type": "integer"
+        },
+        "count": {
+          "type": "integer"
+        },
+        "generated_at": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "contract_version",
+        "count",
+        "generated_at"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "data",
+    "meta"
+  ],
+  "additionalProperties": true
+}

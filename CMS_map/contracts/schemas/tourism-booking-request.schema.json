@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Tourism booking request",
+  "type": "object",
+  "properties": {
+    "booking_type": {
+      "enum": [
+        "package",
+        "guide_direct"
+      ]
+    },
+    "package_slot_id": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "guide_slot_id": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "name": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "age": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 130
+    },
+    "gender": {
+      "type": "string",
+      "maxLength": 32
+    },
+    "phone": {
+      "type": "string",
+      "maxLength": 32
+    },
+    "alternative_phone": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "email": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "adults_count": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 65535
+    },
+    "children_count": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 65535
+    },
+    "has_health_condition": {
+      "type": "boolean"
+    },
+    "health_condition_details": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "terms_accepted": {
+      "const": true
+    }
+  },
+  "required": [
+    "booking_type",
+    "name",
+    "age",
+    "gender",
+    "phone",
+    "adults_count",
+    "children_count",
+    "has_health_condition",
+    "terms_accepted"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "booking_type": {
+            "const": "package"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "package_slot_id"
+        ],
+        "properties": {
+          "package_slot_id": {
+            "type": "integer"
+          }
+        }
+      },
+      "else": {
+        "required": [
+          "guide_slot_id"
+        ],
+        "properties": {
+          "guide_slot_id": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "has_health_condition": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "health_condition_details"
+        ],
+        "properties": {
+          "health_condition_details": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}

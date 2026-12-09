@@ -1,0 +1,66 @@
+{
+  "topology": "Real Laravel + isolated SQLite",
+  "passed": true,
+  "checks": [
+    {
+      "actor": "admin",
+      "method": "GET",
+      "path": "/api/admin/donors/3",
+      "status": 200,
+      "cache_control": "no-cache, private"
+    },
+    {
+      "actor": "donation",
+      "method": "GET",
+      "path": "/api/admin/donors/3",
+      "status": 403,
+      "cache_control": "no-cache, private"
+    },
+    {
+      "actor": "admin",
+      "path": "/dashboard/donations/donors",
+      "private_contacts_absent": true,
+      "credentials_absent": true,
+      "no_private_app_storage": true
+    },
+    {
+      "actor": "admin",
+      "path": "/dashboard/donations/records",
+      "private_contacts_absent": true,
+      "credentials_absent": true,
+      "no_private_app_storage": true
+    },
+    {
+      "actor": "admin",
+      "path": "/dashboard/donations/records/9007199254740993",
+      "private_contacts_absent": true,
+      "credentials_absent": true,
+      "no_private_app_storage": true
+    },
+    {
+      "actor": "donation",
+      "path": "/dashboard/donations/records",
+      "private_contacts_absent": true,
+      "credentials_absent": true,
+      "no_private_app_storage": true
+    },
+    {
+      "actor": "donation",
+      "path": "/dashboard/donations/records/9007199254740993",
+      "private_contacts_absent": true,
+      "credentials_absent": true,
+      "no_private_app_storage": true
+    },
+    {
+      "actor": "donor",
+      "path": "/dashboard/donations/donors",
+      "private_contacts_absent": true,
+      "credentials_absent": true,
+      "no_private_app_storage": true
+    }
+  ],
+  "screenshots": [
+    "390-admin-persisted-large-id.png",
+    "390-donation-persisted-large-id.png"
+  ]
+}

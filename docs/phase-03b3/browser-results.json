@@ -1,0 +1,2871 @@
+{
+  "result": "PASS",
+  "observations": [
+    "1440px: current/empty cover, gallery/video, caption wrapping, authorized image page2 and video selection, duplicate refusal, caption validation, MIME bypass rejection, cover PUT, draft/confirmed image order preserving cover0, cancelled and double-confirm DELETE204/refetch with shared asset retained, wrong-parent422, missing-file/ownership422, network failure no retry, viewer, independent Gallery permissions, denied actors/no protected reads or writes, incomplete catalog fail-closed, cover attach and editor/publication compatibility; no overflow/page errors",
+    "390px: current/empty cover, gallery/video, caption wrapping, authorized image page2 and video selection, duplicate refusal, caption validation, MIME bypass rejection, cover PUT, draft/confirmed image order preserving cover0, cancelled and double-confirm DELETE204/refetch with shared asset retained, wrong-parent422, missing-file/ownership422, network failure no retry, viewer, independent Gallery permissions, denied actors/no protected reads or writes, incomplete catalog fail-closed, cover attach and editor/publication compatibility; no overflow/page errors"
+  ],
+  "screenshots": [
+    "1440-viewer-existing.png",
+    "1440-viewer-video.png",
+    "1440-broken-preview.png",
+    "1440-manager-current.png",
+    "1440-duplicate-422.png",
+    "1440-caption-validation.png",
+    "1440-image-attached.png",
+    "1440-video-attached.png",
+    "1440-cover-confirmed.png",
+    "1440-order-draft.png",
+    "1440-order-confirmed.png",
+    "1440-detach-confirmation.png",
+    "1440-wrong-parent-422.png",
+    "1440-detached-204.png",
+    "1440-network-unconfirmed.png",
+    "1440-no-gallery-permission.png",
+    "1440-unauthorized.png",
+    "1440-incomplete-gallery.png",
+    "1440-empty.png",
+    "1440-cover-attachment.png",
+    "1440-lifecycle-compatible.png",
+    "390-viewer-existing.png",
+    "390-viewer-video.png",
+    "390-broken-preview.png",
+    "390-manager-current.png",
+    "390-duplicate-422.png",
+    "390-caption-validation.png",
+    "390-image-attached.png",
+    "390-video-attached.png",
+    "390-cover-confirmed.png",
+    "390-order-draft.png",
+    "390-order-confirmed.png",
+    "390-detach-confirmation.png",
+    "390-wrong-parent-422.png",
+    "390-detached-204.png",
+    "390-network-unconfirmed.png",
+    "390-no-gallery-permission.png",
+    "390-unauthorized.png",
+    "390-incomplete-gallery.png",
+    "390-empty.png",
+    "390-cover-attachment.png",
+    "390-lifecycle-compatible.png"
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/media",
+      "query": "",
+      "persona": "manager",
+      "body": {
+        "gallery_media_id": 1,
+        "role": "gallery",
+        "caption": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/media",
+      "query": "",
+      "persona": "manager",
+      "body": {
+        "gallery_media_id": 101,
+        "role": "gallery",
+        "caption": "صورة من الصفحة الثانية للمعرض"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/media",
+      "query": "",
+      "persona": "manager",
+      "body": {
+        "gallery_media_id": 102,
+        "role": "video",
+        "caption": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/media",
+      "query": "",
+      "persona": "manager",
+      "body": {
+        "gallery_media_id": 102,
+        "role": "video",
+        "caption": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/donation-projects/1/media/11/cover",
+      "query": "",
+      "persona": "manager",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/donation-projects/1/media/reorder",
+      "query": "",
+      "persona": "manager",
+      "body": {
+        "items": [
+          {
+            "id": 11,
+            "sort_order": 0
+          },
+          {
+            "id": 10,
+            "sort_order": 1
+          },
+          {
+            "id": 14,
+            "sort_order": 2
+          },
+          {
+            "id": 12,
+            "sort_order": 3
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/donation-projects/1/media/14",
+      "query": "",
+      "persona": "manager",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/donation-projects/1/media/14",
+      "query": "",
+      "persona": "manager",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/media",
+      "query": "",
+      "persona": "manager",
+      "body": {
+        "gallery_media_id": 101,
+        "role": "gallery",
+        "caption": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/media",
+      "query": "",
+      "persona": "manager",
+      "body": {
+        "gallery_media_id": 101,
+        "role": "gallery",
+        "caption": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/media",
+      "query": "",
+      "persona": "manager",
+      "body": {
+        "gallery_media_id": 101,
+        "role": "gallery",
+        "caption": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "noGallery"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "noGallery"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "noGallery"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "noGallery"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "galleryOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "galleryOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "galleryOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "galleryOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "galleryOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "galleryOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/media",
+      "query": "",
+      "persona": "admin",
+      "body": {
+        "gallery_media_id": 101,
+        "role": "cover",
+        "caption": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin",
+      "body": {
+        "title": "عنوان تحريري مع وسائط",
+        "short_description": "بيانات اصطناعية",
+        "description": "لا توجد ملفات أو تبرعات حقيقية.",
+        "country_code": "EG",
+        "beneficiary_count": 10
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/publish",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "viewer"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/media",
+      "query": "",
+      "persona": "manager",
+      "body": {
+        "gallery_media_id": 1,
+        "role": "gallery",
+        "caption": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/media",
+      "query": "",
+      "persona": "manager",
+      "body": {
+        "gallery_media_id": 101,
+        "role": "gallery",
+        "caption": "صورة من الصفحة الثانية للمعرض"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/media",
+      "query": "",
+      "persona": "manager",
+      "body": {
+        "gallery_media_id": 102,
+        "role": "video",
+        "caption": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/media",
+      "query": "",
+      "persona": "manager",
+      "body": {
+        "gallery_media_id": 102,
+        "role": "video",
+        "caption": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/donation-projects/1/media/11/cover",
+      "query": "",
+      "persona": "manager",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/donation-projects/1/media/reorder",
+      "query": "",
+      "persona": "manager",
+      "body": {
+        "items": [
+          {
+            "id": 11,
+            "sort_order": 0
+          },
+          {
+            "id": 10,
+            "sort_order": 1
+          },
+          {
+            "id": 14,
+            "sort_order": 2
+          },
+          {
+            "id": 12,
+            "sort_order": 3
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/donation-projects/1/media/14",
+      "query": "",
+      "persona": "manager",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/donation-projects/1/media/14",
+      "query": "",
+      "persona": "manager",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/media",
+      "query": "",
+      "persona": "manager",
+      "body": {
+        "gallery_media_id": 101,
+        "role": "gallery",
+        "caption": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/media",
+      "query": "",
+      "persona": "manager",
+      "body": {
+        "gallery_media_id": 101,
+        "role": "gallery",
+        "caption": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/media",
+      "query": "",
+      "persona": "manager",
+      "body": {
+        "gallery_media_id": 101,
+        "role": "gallery",
+        "caption": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "manager"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "noGallery"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "noGallery"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "noGallery"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "noGallery"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "writeOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "galleryOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "galleryOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "galleryOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "galleryOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "galleryOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "galleryOnly"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "denied"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/media",
+      "query": "",
+      "persona": "admin",
+      "body": {
+        "gallery_media_id": 101,
+        "role": "cover",
+        "caption": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/gallery-media",
+      "query": "?page=2&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin",
+      "body": {
+        "title": "عنوان تحريري مع وسائط",
+        "short_description": "بيانات اصطناعية",
+        "description": "لا توجد ملفات أو تبرعات حقيقية.",
+        "country_code": "EG",
+        "beneficiary_count": 10
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-project-categories",
+      "query": "?page=1&per_page=100",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/donation-projects/1/publish",
+      "query": "",
+      "persona": "admin",
+      "body": {}
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard/me",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/support/settings/update-all",
+      "query": "",
+      "persona": "admin"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/donation-projects/1",
+      "query": "",
+      "persona": "admin"
+    }
+  ]
+}

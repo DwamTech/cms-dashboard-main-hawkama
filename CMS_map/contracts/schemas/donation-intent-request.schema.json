@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Donation intent request",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 255
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "maxLength": 255
+    },
+    "phone": {
+      "type": "string",
+      "pattern": "^\\+?[0-9][0-9\\s\\-()]{5,31}$"
+    },
+    "amount": {
+      "type": "string",
+      "maxLength": 32
+    },
+    "donation_project_id": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "is_public_anonymous": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "name",
+    "email",
+    "phone",
+    "amount"
+  ],
+  "additionalProperties": false
+}

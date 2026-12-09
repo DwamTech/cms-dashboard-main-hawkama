@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scientific video series listing",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "array",
+      "items": {
+        "$ref": "scientific-video-series-card.schema.json"
+      }
+    },
+    "current_page": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "last_page": {
+      "type": "integer",
+      "minimum": 1
+    }
+  },
+  "required": [
+    "data",
+    "current_page",
+    "last_page"
+  ]
+}

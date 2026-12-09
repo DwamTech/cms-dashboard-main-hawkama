@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "message": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "receipt_uuid": {
+          "type": "string",
+          "format": "uuid"
+        }
+      },
+      "required": [
+        "receipt_uuid"
+      ]
+    }
+  },
+  "required": [
+    "message",
+    "data"
+  ]
+}

@@ -1,0 +1,2226 @@
+{
+  "backendCommit": "1bcce6f61534c207a1b69000ab314ef3496d3d4a",
+  "mysql": "8.4.11",
+  "scenarios": [
+    {
+      "id": "articles",
+      "operation": "articles",
+      "status": 200,
+      "schema": "articles-response.schema.json"
+    },
+    {
+      "id": "audios",
+      "operation": "audios",
+      "status": 200,
+      "schema": "audios-response.schema.json"
+    },
+    {
+      "id": "dissertations",
+      "operation": "dissertations",
+      "status": 200,
+      "schema": "dissertations-response.schema.json"
+    },
+    {
+      "id": "dissertations-home",
+      "operation": "dissertations-home",
+      "status": 200,
+      "schema": "dissertations-home-response.schema.json"
+    },
+    {
+      "id": "donation-projects",
+      "operation": "donation-projects",
+      "status": 200,
+      "schema": "donation-projects-response.schema.json"
+    },
+    {
+      "id": "galleries",
+      "operation": "galleries",
+      "status": 200,
+      "schema": "galleries-response.schema.json"
+    },
+    {
+      "id": "gallery-media",
+      "operation": "gallery-media",
+      "status": 200,
+      "schema": "gallery-media-response.schema.json"
+    },
+    {
+      "id": "governance-pages",
+      "operation": "governance-pages",
+      "status": 200,
+      "schema": "governance-pages-response.schema.json"
+    },
+    {
+      "id": "hadith-cards-home",
+      "operation": "hadith-cards-home",
+      "status": 200,
+      "schema": "hadith-cards-home-response.schema.json"
+    },
+    {
+      "id": "hadith-cards-projects",
+      "operation": "hadith-cards-projects",
+      "status": 200,
+      "schema": "hadith-cards-projects-response.schema.json"
+    },
+    {
+      "id": "issues",
+      "operation": "issues",
+      "status": 200,
+      "schema": "issues-response.schema.json"
+    },
+    {
+      "id": "library-indexes-golden-visits",
+      "operation": "library-indexes-golden-visits",
+      "status": 200,
+      "schema": "library-indexes-golden-visits-response.schema.json"
+    },
+    {
+      "id": "library-indexes-guests",
+      "operation": "library-indexes-guests",
+      "status": 200,
+      "schema": "library-indexes-guests-response.schema.json"
+    },
+    {
+      "id": "library-subject-indexes",
+      "operation": "library-subject-indexes",
+      "status": 200,
+      "schema": "library-subject-indexes-response.schema.json"
+    },
+    {
+      "id": "library-books",
+      "operation": "library-books",
+      "status": 200,
+      "schema": "library-books-response.schema.json"
+    },
+    {
+      "id": "listening-home",
+      "operation": "listening-home",
+      "status": 200,
+      "schema": "listening-home-response.schema.json"
+    },
+    {
+      "id": "listening-series",
+      "operation": "listening-series",
+      "status": 200,
+      "schema": "listening-series-response.schema.json"
+    },
+    {
+      "id": "locations-governorates",
+      "operation": "locations-governorates",
+      "status": 200,
+      "schema": "locations-governorates-response.schema.json"
+    },
+    {
+      "id": "product-categories",
+      "operation": "product-categories",
+      "status": 200,
+      "schema": "product-categories-response.schema.json"
+    },
+    {
+      "id": "products",
+      "operation": "products",
+      "status": 200,
+      "schema": "products-response.schema.json"
+    },
+    {
+      "id": "public-pages-navigation",
+      "operation": "public-pages-navigation",
+      "status": 200,
+      "schema": "public-pages-navigation-response.schema.json"
+    },
+    {
+      "id": "scientific-fatwas-items",
+      "operation": "scientific-fatwas-items",
+      "status": 200,
+      "schema": "scientific-fatwas-items-response.schema.json"
+    },
+    {
+      "id": "scientific-library-catalog",
+      "operation": "scientific-library-catalog",
+      "status": 200,
+      "schema": "scientific-library-catalog-response.schema.json"
+    },
+    {
+      "id": "scientific-library-items",
+      "operation": "scientific-library-items",
+      "status": 200,
+      "schema": "scientific-library-items-response.schema.json"
+    },
+    {
+      "id": "scientific-videos-home",
+      "operation": "scientific-videos-home",
+      "status": 200,
+      "schema": "scientific-videos-home-response.schema.json"
+    },
+    {
+      "id": "scientific-videos-items",
+      "operation": "scientific-videos-items",
+      "status": 200,
+      "schema": "scientific-videos-items-response.schema.json"
+    },
+    {
+      "id": "site-news-ticker",
+      "operation": "site-news-ticker",
+      "status": 200,
+      "schema": "site-news-ticker-response.schema.json"
+    },
+    {
+      "id": "tour-guides",
+      "operation": "tour-guides",
+      "status": 200,
+      "schema": "tour-guides-response.schema.json"
+    },
+    {
+      "id": "tourism-guides",
+      "operation": "tourism-guides",
+      "status": 200,
+      "schema": "tourism-guides-response.schema.json"
+    },
+    {
+      "id": "tourism-packages",
+      "operation": "tourism-packages",
+      "status": 200,
+      "schema": "tourism-package-list.schema.json"
+    },
+    {
+      "id": "tourism-past-trips",
+      "operation": "tourism-past-trips",
+      "status": 200,
+      "schema": "tourism-past-trips-response.schema.json"
+    },
+    {
+      "id": "visuals",
+      "operation": "visuals",
+      "status": 200,
+      "schema": "visuals-response.schema.json"
+    },
+    {
+      "id": "testimonials-home",
+      "operation": "testimonials-home",
+      "status": 200,
+      "schema": "site-articles-home.schema.json"
+    },
+    {
+      "id": "testimonials-list",
+      "operation": "testimonials-list",
+      "status": 200,
+      "schema": "site-articles-list.schema.json"
+    },
+    {
+      "id": "activities-list",
+      "operation": "activities-list",
+      "status": 200,
+      "schema": "site-articles-list.schema.json"
+    },
+    {
+      "id": "identity-configured",
+      "operation": "site-identity",
+      "status": 200,
+      "schema": "site-identity-response.schema.json"
+    },
+    {
+      "id": "identity-etag",
+      "operation": "site-identity",
+      "status": 304,
+      "schema": null
+    },
+    {
+      "id": "logo_url",
+      "operation": "site-identity",
+      "status": 200,
+      "schema": null
+    },
+    {
+      "id": "logo_dark_url",
+      "operation": "site-identity",
+      "status": 200,
+      "schema": null
+    },
+    {
+      "id": "favicon_url",
+      "operation": "site-identity",
+      "status": 200,
+      "schema": null
+    },
+    {
+      "id": "contact-two-channels",
+      "operation": "site-contact",
+      "status": 200,
+      "schema": "site-contact-response.schema.json"
+    },
+    {
+      "id": "site-contact-business",
+      "operation": "site-contact-business",
+      "status": 200,
+      "schema": "site-contact-business-response.schema.json"
+    },
+    {
+      "id": "site-contact-phones",
+      "operation": "site-contact-phones",
+      "status": 200,
+      "schema": "site-contact-phones-response.schema.json"
+    },
+    {
+      "id": "site-contact-social",
+      "operation": "site-contact-social",
+      "status": 200,
+      "schema": "site-contact-social-response.schema.json"
+    },
+    {
+      "id": "library-navigation",
+      "operation": "library-navigation",
+      "status": 200,
+      "schema": "library-navigation-response.schema.json"
+    },
+    {
+      "id": "library-stats",
+      "operation": "library-stats",
+      "status": 200,
+      "schema": "library-stats-response.schema.json"
+    },
+    {
+      "id": "site-statistics",
+      "operation": "site-statistics",
+      "status": 200,
+      "schema": "site-statistics-response.schema.json"
+    },
+    {
+      "id": "modules-active",
+      "operation": "dashboard-modules",
+      "status": 200,
+      "schema": "dashboard-modules-response.schema.json"
+    },
+    {
+      "id": "site-open",
+      "operation": "site-status",
+      "status": 200,
+      "schema": "site-status-response.schema.json"
+    },
+    {
+      "id": "intake-open",
+      "operation": "support-availability",
+      "status": 200,
+      "schema": "support-availability-response.schema.json"
+    },
+    {
+      "id": "system-site_identity",
+      "operation": "system-content",
+      "status": 200,
+      "schema": "system-content-response.schema.json"
+    },
+    {
+      "id": "system-about_waqf",
+      "operation": "system-content",
+      "status": 200,
+      "schema": "system-content-response.schema.json"
+    },
+    {
+      "id": "system-masaref_alre3",
+      "operation": "system-content",
+      "status": 200,
+      "schema": "system-content-response.schema.json"
+    },
+    {
+      "id": "system-synthetic_unknown",
+      "operation": "system-content",
+      "status": 200,
+      "schema": "system-content-response.schema.json"
+    },
+    {
+      "id": "system-public-content",
+      "operation": "system-content",
+      "status": 200,
+      "schema": "system-content-response.schema.json"
+    },
+    {
+      "id": "admin-anonymous",
+      "operation": "admin-auth-boundary",
+      "status": 401,
+      "schema": null
+    },
+    {
+      "id": "store-anonymous",
+      "operation": "orders",
+      "status": 401,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "missing-book",
+      "operation": "library-book",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "library-search",
+      "operation": "library-books",
+      "status": 200,
+      "schema": "library-books-response.schema.json"
+    },
+    {
+      "id": "library-slug",
+      "operation": "library-book",
+      "status": 200,
+      "schema": "library-book-details.schema.json"
+    },
+    {
+      "id": "library-id",
+      "operation": "library-book",
+      "status": 200,
+      "schema": "library-book-details.schema.json"
+    },
+    {
+      "id": "library-draft",
+      "operation": "library-book",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "missing-page",
+      "operation": "page-resolver",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "missing-booking",
+      "operation": "booking-track",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "booking-invalid-query",
+      "operation": "booking-availability",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "booking-closed",
+      "operation": "booking-availability",
+      "status": 200,
+      "schema": "booking-availability-response.schema.json"
+    },
+    {
+      "id": "booking-day-closed",
+      "operation": "booking-day",
+      "status": 200,
+      "schema": "booking-availability-response.schema.json"
+    },
+    {
+      "id": "booking-day-open",
+      "operation": "booking-day",
+      "status": 200,
+      "schema": "booking-availability-response.schema.json"
+    },
+    {
+      "id": "booking-submit",
+      "operation": "booking-submit",
+      "status": 201,
+      "schema": "booking-created.schema.json"
+    },
+    {
+      "id": "booking-over-capacity",
+      "operation": "booking-submit",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "booking-track",
+      "operation": "booking-track",
+      "status": 200,
+      "schema": "booking-track.schema.json"
+    },
+    {
+      "id": "search-preview-empty",
+      "operation": "search-preview",
+      "status": 200,
+      "schema": "search-preview.schema.json"
+    },
+    {
+      "id": "search-results-empty",
+      "operation": "search-results",
+      "status": 200,
+      "schema": "search-results.schema.json"
+    },
+    {
+      "id": "search-invalid",
+      "operation": "search-results",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "seo-missing",
+      "operation": "seo-meta",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "seo-invalid",
+      "operation": "seo-meta",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "sitemap-xml",
+      "operation": "sitemap",
+      "status": 200,
+      "schema": "sitemap-body.schema.json"
+    },
+    {
+      "id": "robots-text",
+      "operation": "robots",
+      "status": 200,
+      "schema": "robots-body.schema.json"
+    },
+    {
+      "id": "news-home",
+      "operation": "news-home",
+      "status": 200,
+      "schema": "site-articles-home.schema.json"
+    },
+    {
+      "id": "news-page-1",
+      "operation": "news-list",
+      "status": 200,
+      "schema": "site-articles-list.schema.json"
+    },
+    {
+      "id": "news-page-2",
+      "operation": "news-list",
+      "status": 200,
+      "schema": "site-articles-list.schema.json"
+    },
+    {
+      "id": "news-search",
+      "operation": "news-list",
+      "status": 200,
+      "schema": "site-articles-list.schema.json"
+    },
+    {
+      "id": "news-detail",
+      "operation": "news-detail",
+      "status": 200,
+      "schema": "site-articles-detail.schema.json"
+    },
+    {
+      "id": "news-missing",
+      "operation": "news-detail",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "news-invalid",
+      "operation": "news-list",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "news-view",
+      "operation": "news-view",
+      "status": 200,
+      "schema": "site-articles-view.schema.json"
+    },
+    {
+      "id": "comment-submit",
+      "operation": "comment-submit",
+      "status": 201,
+      "schema": "comment-receipt.schema.json"
+    },
+    {
+      "id": "comments-pending-private",
+      "operation": "comments-list",
+      "status": 200,
+      "schema": "comment-index-response.schema.json"
+    },
+    {
+      "id": "support-invalid",
+      "operation": "support-individual",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "support-submit",
+      "operation": "support-individual",
+      "status": 201,
+      "schema": "support-individual-response.schema.json"
+    },
+    {
+      "id": "support-match",
+      "operation": "support-individual-track",
+      "status": 200,
+      "schema": "support-tracking-response.schema.json"
+    },
+    {
+      "id": "support-mismatch",
+      "operation": "support-individual-track",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "prefill-inactive",
+      "operation": "beneficiary-prefill",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "tourism-invalid",
+      "operation": "tourism-booking",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "tourism-package-list",
+      "operation": "tourism-packages",
+      "status": 200,
+      "schema": "tourism-package-list.schema.json"
+    },
+    {
+      "id": "tourism-package-detail",
+      "operation": "tourism-package",
+      "status": 200,
+      "schema": "tourism-package-detail.schema.json"
+    },
+    {
+      "id": "tourism-package-slots",
+      "operation": "tourism-package-slots",
+      "status": 200,
+      "schema": "tourism-package-slots.schema.json"
+    },
+    {
+      "id": "tourism-booking",
+      "operation": "tourism-booking",
+      "status": 201,
+      "schema": "tourism-booking-response.schema.json"
+    },
+    {
+      "id": "tourism-slot-full",
+      "operation": "tourism-booking",
+      "status": 409,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "tourism-track",
+      "operation": "tourism-track",
+      "status": 200,
+      "schema": "tourism-tracking-response.schema.json"
+    },
+    {
+      "id": "tourism-track-mismatch",
+      "operation": "tourism-track",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "feedback-rating",
+      "operation": "feedback-submit",
+      "status": 201,
+      "schema": "feedback-response.schema.json"
+    },
+    {
+      "id": "feedback-invalid",
+      "operation": "feedback-submit",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "donation-no-header",
+      "operation": "donation-intent",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "donation-intent",
+      "operation": "donation-intent",
+      "status": 201,
+      "schema": "donation-intent-response.schema.json"
+    },
+    {
+      "id": "store-registration",
+      "operation": "store-auth-register",
+      "status": 201,
+      "schema": "store-auth-session.schema.json"
+    },
+    {
+      "id": "store-other-buyer",
+      "operation": "store-auth-register",
+      "status": 201,
+      "schema": "store-auth-session.schema.json"
+    },
+    {
+      "id": "store-me-anonymous",
+      "operation": "store-auth-me",
+      "status": 401,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "store-me",
+      "operation": "store-auth-me",
+      "status": 200,
+      "schema": "store-auth-me.schema.json"
+    },
+    {
+      "id": "store-login-invalid",
+      "operation": "store-auth-login",
+      "status": 401,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "store-login",
+      "operation": "store-auth-login",
+      "status": 200,
+      "schema": "store-auth-session.schema.json"
+    },
+    {
+      "id": "store-profile",
+      "operation": "store-auth-profile",
+      "status": 200,
+      "schema": "store-auth-profile-result.schema.json"
+    },
+    {
+      "id": "store-password-invalid",
+      "operation": "store-auth-password",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "store-password",
+      "operation": "store-auth-password",
+      "status": 200,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "store-auth-forgot-password",
+      "operation": "store-auth-forgot-password",
+      "status": 200,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "store-auth-reset-invalid",
+      "operation": "store-auth-reset-password",
+      "status": 422,
+      "schema": "store-auth-reset-error.schema.json"
+    },
+    {
+      "id": "store-auth-reset-password",
+      "operation": "store-auth-reset-password",
+      "status": 200,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "store-reset-revokes",
+      "operation": "store-auth-me",
+      "status": 401,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "store-login-after-reset",
+      "operation": "store-auth-login",
+      "status": 200,
+      "schema": "store-auth-session.schema.json"
+    },
+    {
+      "id": "store-governorates",
+      "operation": "locations-governorates",
+      "status": 200,
+      "schema": "locations-governorates-response.schema.json"
+    },
+    {
+      "id": "store-cities",
+      "operation": "store-location-cities",
+      "status": 200,
+      "schema": "store-location-cities.schema.json"
+    },
+    {
+      "id": "store-areas",
+      "operation": "store-location-areas",
+      "status": 200,
+      "schema": "store-location-areas.schema.json"
+    },
+    {
+      "id": "store-address-create",
+      "operation": "store-address-create",
+      "status": 201,
+      "schema": "store-address.schema.json"
+    },
+    {
+      "id": "store-address-secondary",
+      "operation": "store-address-create",
+      "status": 201,
+      "schema": "store-address.schema.json"
+    },
+    {
+      "id": "store-address-default",
+      "operation": "store-address-default",
+      "status": 200,
+      "schema": "store-address.schema.json"
+    },
+    {
+      "id": "store-address-list",
+      "operation": "store-address-list",
+      "status": 200,
+      "schema": "store-address-list.schema.json"
+    },
+    {
+      "id": "store-address-read",
+      "operation": "store-address-get",
+      "status": 200,
+      "schema": "store-address.schema.json"
+    },
+    {
+      "id": "store-address-other",
+      "operation": "store-address-get",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "store-address-update",
+      "operation": "store-address-update",
+      "status": 200,
+      "schema": "store-address.schema.json"
+    },
+    {
+      "id": "store-address-incomplete-hierarchy",
+      "operation": "store-address-update",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "store-address-delete",
+      "operation": "store-address-delete",
+      "status": 204,
+      "schema": null
+    },
+    {
+      "id": "store-address-promote-next",
+      "operation": "store-address-get",
+      "status": 200,
+      "schema": "store-address.schema.json"
+    },
+    {
+      "id": "store-catalog-filter",
+      "operation": "products",
+      "status": 200,
+      "schema": "products-response.schema.json"
+    },
+    {
+      "id": "store-product",
+      "operation": "store-product",
+      "status": 200,
+      "schema": "store-product.schema.json"
+    },
+    {
+      "id": "store-cart-empty",
+      "operation": "store-cart-get",
+      "status": 200,
+      "schema": "store-cart.schema.json"
+    },
+    {
+      "id": "store-cart-set",
+      "operation": "store-cart-set",
+      "status": 200,
+      "schema": "store-cart.schema.json"
+    },
+    {
+      "id": "store-cart-increment",
+      "operation": "store-cart-increment",
+      "status": 200,
+      "schema": "store-cart.schema.json"
+    },
+    {
+      "id": "store-cart-stock-validation",
+      "operation": "store-cart-update",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "store-cart-other",
+      "operation": "store-cart-update",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "store-cart-update",
+      "operation": "store-cart-update",
+      "status": 200,
+      "schema": "store-cart.schema.json"
+    },
+    {
+      "id": "store-cart-merge",
+      "operation": "store-cart-merge",
+      "status": 200,
+      "schema": "store-cart-merge.schema.json"
+    },
+    {
+      "id": "store-cart-merge-replay",
+      "operation": "store-cart-merge",
+      "status": 200,
+      "schema": "store-cart-merge.schema.json"
+    },
+    {
+      "id": "store-cart-delete",
+      "operation": "store-cart-delete",
+      "status": 200,
+      "schema": "store-cart.schema.json"
+    },
+    {
+      "id": "store-cart-clear",
+      "operation": "store-cart-clear",
+      "status": 200,
+      "schema": "store-cart.schema.json"
+    },
+    {
+      "id": "store-wishlist-add",
+      "operation": "store-wishlist-save",
+      "status": 201,
+      "schema": "store-wishlist-entry.schema.json"
+    },
+    {
+      "id": "store-wishlist-repeat",
+      "operation": "store-wishlist-save",
+      "status": 200,
+      "schema": "store-wishlist-entry.schema.json"
+    },
+    {
+      "id": "store-wishlist-list",
+      "operation": "store-wishlist-list",
+      "status": 200,
+      "schema": "store-wishlist-page.schema.json"
+    },
+    {
+      "id": "store-account-summary",
+      "operation": "store-account-summary",
+      "status": 200,
+      "schema": "store-account-summary.schema.json"
+    },
+    {
+      "id": "store-wishlist-delete",
+      "operation": "store-wishlist-delete",
+      "status": 200,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "store-notifications",
+      "operation": "store-notifications",
+      "status": 200,
+      "schema": "store-notification-page.schema.json"
+    },
+    {
+      "id": "store-notification-other",
+      "operation": "store-notifications-read",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "store-notification-read",
+      "operation": "store-notifications-read",
+      "status": 200,
+      "schema": "store-notification.schema.json"
+    },
+    {
+      "id": "store-notifications-count",
+      "operation": "store-notifications-count",
+      "status": 200,
+      "schema": "store-notification-count.schema.json"
+    },
+    {
+      "id": "store-notifications-read-all",
+      "operation": "store-notifications-read-all",
+      "status": 200,
+      "schema": "store-notification-read-all.schema.json"
+    },
+    {
+      "id": "store-support",
+      "operation": "store-support",
+      "status": 201,
+      "schema": "store-support-receipt.schema.json"
+    },
+    {
+      "id": "store-delivery-quote",
+      "operation": "store-delivery-quote",
+      "status": 200,
+      "schema": "store-delivery-quote.schema.json"
+    },
+    {
+      "id": "store-checkout-set",
+      "operation": "store-cart-set",
+      "status": 200,
+      "schema": "store-cart.schema.json"
+    },
+    {
+      "id": "store-checkout-quote",
+      "operation": "store-checkout-quote",
+      "status": 200,
+      "schema": "store-checkout-quote.schema.json"
+    },
+    {
+      "id": "store-online-order-disabled",
+      "operation": "store-online-order",
+      "status": 503,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "store-checkout-cash",
+      "operation": "store-checkout-cash",
+      "status": 201,
+      "schema": "store-order-result.schema.json"
+    },
+    {
+      "id": "store-checkout-replay",
+      "operation": "store-checkout-cash",
+      "status": 200,
+      "schema": "store-order-result.schema.json"
+    },
+    {
+      "id": "store-orders",
+      "operation": "orders",
+      "status": 200,
+      "schema": "store-order-page.schema.json"
+    },
+    {
+      "id": "store-order",
+      "operation": "store-order",
+      "status": 200,
+      "schema": "store-order-result.schema.json"
+    },
+    {
+      "id": "store-order-other",
+      "operation": "store-order",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "store-order-tracking",
+      "operation": "store-order-tracking",
+      "status": 200,
+      "schema": "store-order-tracking.schema.json"
+    },
+    {
+      "id": "store-cash-has-no-checkout",
+      "operation": "store-online-checkout",
+      "status": 422,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "store-confirm-pending",
+      "operation": "store-order-confirm-receipt",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "store-invoice",
+      "operation": "store-invoice-latest",
+      "status": 200,
+      "schema": "store-invoice.schema.json"
+    },
+    {
+      "id": "store-invoice-versions",
+      "operation": "store-invoice-versions",
+      "status": 200,
+      "schema": "store-invoice-page.schema.json"
+    },
+    {
+      "id": "store-invoice-version",
+      "operation": "store-invoice-version",
+      "status": 200,
+      "schema": "store-invoice.schema.json"
+    },
+    {
+      "id": "store-invoices",
+      "operation": "store-invoices",
+      "status": 200,
+      "schema": "store-invoice-page.schema.json"
+    },
+    {
+      "id": "store-invoice-latest-pdf",
+      "operation": "store-invoice-latest-pdf",
+      "status": 200,
+      "schema": null
+    },
+    {
+      "id": "store-invoice-version-pdf",
+      "operation": "store-invoice-version-pdf",
+      "status": 200,
+      "schema": null
+    },
+    {
+      "id": "store-order-confirm-received",
+      "operation": "store-order-confirm-receipt",
+      "status": 200,
+      "schema": "store-order-result.schema.json"
+    },
+    {
+      "id": "store-return-request",
+      "operation": "store-return-create",
+      "status": 201,
+      "schema": "store-return.schema.json"
+    },
+    {
+      "id": "store-returns-order",
+      "operation": "store-return-for-order",
+      "status": 200,
+      "schema": "store-return-page.schema.json"
+    },
+    {
+      "id": "store-returns-owned",
+      "operation": "store-return-list",
+      "status": 200,
+      "schema": "store-return-page.schema.json"
+    },
+    {
+      "id": "store-return-detail",
+      "operation": "store-return-detail",
+      "status": 200,
+      "schema": "store-return.schema.json"
+    },
+    {
+      "id": "store-return-protected",
+      "operation": "store-return-detail",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "store-return-destination",
+      "operation": "store-return-refund-destination",
+      "status": 200,
+      "schema": "store-return.schema.json"
+    },
+    {
+      "id": "store-credit-note-not-issued",
+      "operation": "store-credit-note",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "store-credit-note-pdf-not-issued",
+      "operation": "store-credit-note-download",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "store-credit-notes",
+      "operation": "store-credit-notes",
+      "status": 200,
+      "schema": "store-credit-note-page.schema.json"
+    },
+    {
+      "id": "store-order-cancel-completed",
+      "operation": "store-order-cancel",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "store-logout",
+      "operation": "store-auth-logout",
+      "status": 200,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "store-logout-revokes",
+      "operation": "store-auth-me",
+      "status": 401,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "fundraising-list",
+      "operation": "donation-projects",
+      "status": 200,
+      "schema": "donation-projects-response.schema.json"
+    },
+    {
+      "id": "fundraising-detail",
+      "operation": "donation-project-show",
+      "status": 200,
+      "schema": "donation-project-response.schema.json"
+    },
+    {
+      "id": "fundraising-media",
+      "operation": "donation-project-media",
+      "status": 200,
+      "schema": null
+    },
+    {
+      "id": "fundraising-updates",
+      "operation": "donation-project-updates",
+      "status": 200,
+      "schema": "donation-project-update-page.schema.json"
+    },
+    {
+      "id": "fundraising-update",
+      "operation": "donation-project-update",
+      "status": 200,
+      "schema": "donation-project-update-response.schema.json"
+    },
+    {
+      "id": "fundraising-register",
+      "operation": "donor-register",
+      "status": 201,
+      "schema": "donor-session-response.schema.json"
+    },
+    {
+      "id": "fundraising-other",
+      "operation": "donor-register",
+      "status": 201,
+      "schema": "donor-session-response.schema.json"
+    },
+    {
+      "id": "fundraising-login",
+      "operation": "donor-login",
+      "status": 200,
+      "schema": "donor-session-response.schema.json"
+    },
+    {
+      "id": "fundraising-profile",
+      "operation": "donor-profile",
+      "status": 200,
+      "schema": "donor-profile-response.schema.json"
+    },
+    {
+      "id": "fundraising-profile-update",
+      "operation": "donor-profile-update",
+      "status": 200,
+      "schema": "donor-profile-response.schema.json"
+    },
+    {
+      "id": "fundraising-preferences",
+      "operation": "donor-preferences",
+      "status": 200,
+      "schema": "donor-profile-response.schema.json"
+    },
+    {
+      "id": "fundraising-preferences-update",
+      "operation": "donor-preferences-update",
+      "status": 200,
+      "schema": "donor-profile-response.schema.json"
+    },
+    {
+      "id": "fundraising-intent",
+      "operation": "donor-intent",
+      "status": 201,
+      "schema": "donor-intent-response.schema.json"
+    },
+    {
+      "id": "fundraising-intent-replay",
+      "operation": "donor-intent",
+      "status": 200,
+      "schema": "donor-intent-response.schema.json"
+    },
+    {
+      "id": "fundraising-reserve",
+      "operation": "donor-reserve",
+      "status": 200,
+      "schema": "donation-reservation.schema.json"
+    },
+    {
+      "id": "fundraising-history",
+      "operation": "donor-history",
+      "status": 200,
+      "schema": "donor-history-page.schema.json"
+    },
+    {
+      "id": "fundraising-history-detail",
+      "operation": "donor-history-detail",
+      "status": 200,
+      "schema": "donor-history-detail.schema.json"
+    },
+    {
+      "id": "fundraising-history-other",
+      "operation": "donor-history-detail",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "fundraising-not-ready-checkout",
+      "operation": "donor-checkout",
+      "status": 409,
+      "schema": "donor-checkout-conflict.schema.json"
+    },
+    {
+      "id": "fundraising-cancel",
+      "operation": "donor-cancel",
+      "status": 200,
+      "schema": "donation-cancellation.schema.json"
+    },
+    {
+      "id": "fundraising-recovery-opaque",
+      "operation": "donation-receipt-request",
+      "status": 202,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "fundraising-recovery-invalid",
+      "operation": "donation-receipt-exchange",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "fundraising-receipt-missing",
+      "operation": "donation-receipt",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "fundraising-logout",
+      "operation": "donor-logout",
+      "status": 200,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "fundraising-logout-revokes",
+      "operation": "donor-profile",
+      "status": 401,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "dissertation-filters",
+      "operation": "dissertation-filters",
+      "status": 200,
+      "schema": "dissertation-filters.schema.json"
+    },
+    {
+      "id": "dissertation-stats",
+      "operation": "dissertation-stats",
+      "status": 200,
+      "schema": "dissertation-stats.schema.json"
+    },
+    {
+      "id": "dissertation-detail",
+      "operation": "dissertation-detail",
+      "status": 200,
+      "schema": "dissertation-detail.schema.json"
+    },
+    {
+      "id": "dissertation-read",
+      "operation": "dissertation-read",
+      "status": 200,
+      "schema": null
+    },
+    {
+      "id": "dissertation-view",
+      "operation": "dissertation-view",
+      "status": 200,
+      "schema": "public-view-counter.schema.json"
+    },
+    {
+      "id": "dissertation-missing",
+      "operation": "dissertation-detail",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "listening-series-detail",
+      "operation": "listening-series-detail",
+      "status": 200,
+      "schema": "listening-series-detail.schema.json"
+    },
+    {
+      "id": "listening-session-detail",
+      "operation": "listening-session-detail",
+      "status": 200,
+      "schema": "listening-session-detail.schema.json"
+    },
+    {
+      "id": "listening-series-view",
+      "operation": "listening-series-view",
+      "status": 200,
+      "schema": "public-view-counter.schema.json"
+    },
+    {
+      "id": "listening-session-view",
+      "operation": "listening-session-view",
+      "status": 200,
+      "schema": "public-view-counter.schema.json"
+    },
+    {
+      "id": "scientific-fatwa-options",
+      "operation": "scientific-fatwa-options",
+      "status": 200,
+      "schema": "scientific-fatwa-options.schema.json"
+    },
+    {
+      "id": "scientific-fatwa-home",
+      "operation": "scientific-fatwa-home",
+      "status": 200,
+      "schema": "scientific-fatwa-home.schema.json"
+    },
+    {
+      "id": "scientific-fatwa-detail",
+      "operation": "scientific-fatwa-detail",
+      "status": 200,
+      "schema": "scientific-fatwa-detail.schema.json"
+    },
+    {
+      "id": "scientific-fatwa-view",
+      "operation": "scientific-fatwa-view",
+      "status": 200,
+      "schema": "public-view-counter.schema.json"
+    },
+    {
+      "id": "scientific-library-filters",
+      "operation": "scientific-library-filters",
+      "status": 200,
+      "schema": "scientific-library-filters.schema.json"
+    },
+    {
+      "id": "scientific-library-home",
+      "operation": "scientific-library-home",
+      "status": 200,
+      "schema": "scientific-library-home.schema.json"
+    },
+    {
+      "id": "scientific-library-detail",
+      "operation": "scientific-library-detail",
+      "status": 200,
+      "schema": "scientific-library-detail.schema.json"
+    },
+    {
+      "id": "scientific-library-read",
+      "operation": "scientific-library-read",
+      "status": 200,
+      "schema": null
+    },
+    {
+      "id": "scientific-library-download",
+      "operation": "scientific-library-download",
+      "status": 200,
+      "schema": null
+    },
+    {
+      "id": "scientific-library-download-disabled",
+      "operation": "scientific-library-download",
+      "status": 403,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "scientific-library-view",
+      "operation": "scientific-library-view",
+      "status": 200,
+      "schema": "public-view-counter.schema.json"
+    },
+    {
+      "id": "scientific-video-filters",
+      "operation": "scientific-video-filters",
+      "status": 200,
+      "schema": "scientific-video-filters.schema.json"
+    },
+    {
+      "id": "scientific-video-detail",
+      "operation": "scientific-video-detail",
+      "status": 200,
+      "schema": "scientific-video-detail.schema.json"
+    },
+    {
+      "id": "scientific-video-range",
+      "operation": "scientific-video-stream",
+      "status": 206,
+      "schema": null
+    },
+    {
+      "id": "scientific-video-attachment",
+      "operation": "scientific-video-download",
+      "status": 200,
+      "schema": null
+    },
+    {
+      "id": "scientific-video-redirect",
+      "operation": "scientific-video-download",
+      "status": 302,
+      "schema": null
+    },
+    {
+      "id": "scientific-video-view",
+      "operation": "scientific-video-view",
+      "status": 200,
+      "schema": "public-view-counter.schema.json"
+    },
+    {
+      "id": "hadith-project-detail",
+      "operation": "hadith-project-detail",
+      "status": 200,
+      "schema": "hadith-project-detail.schema.json"
+    },
+    {
+      "id": "hadith-project-gallery",
+      "operation": "hadith-project-gallery",
+      "status": 200,
+      "schema": "hadith-project-gallery.schema.json"
+    },
+    {
+      "id": "hadith-gallery-invalid-page",
+      "operation": "hadith-project-gallery",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "hadith-project-view",
+      "operation": "hadith-project-view",
+      "status": 200,
+      "schema": "public-view-counter.schema.json"
+    },
+    {
+      "id": "populated-dissertations",
+      "operation": "dissertations",
+      "status": 200,
+      "schema": "dissertations-response.schema.json"
+    },
+    {
+      "id": "populated-listening-series",
+      "operation": "listening-series",
+      "status": 200,
+      "schema": "listening-series-response.schema.json"
+    },
+    {
+      "id": "populated-scientific-fatwas-items",
+      "operation": "scientific-fatwas-items",
+      "status": 200,
+      "schema": "scientific-fatwas-items-response.schema.json"
+    },
+    {
+      "id": "populated-scientific-library-items",
+      "operation": "scientific-library-items",
+      "status": 200,
+      "schema": "scientific-library-items-response.schema.json"
+    },
+    {
+      "id": "populated-scientific-videos-items",
+      "operation": "scientific-videos-items",
+      "status": 200,
+      "schema": "scientific-videos-items-response.schema.json"
+    },
+    {
+      "id": "populated-hadith-cards-projects",
+      "operation": "hadith-cards-projects",
+      "status": 200,
+      "schema": "hadith-cards-projects-response.schema.json"
+    },
+    {
+      "id": "guide-portal-anonymous",
+      "operation": "guide-me",
+      "status": 401,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "guide-portal-sign-in",
+      "operation": "guide-cms-sign-in",
+      "status": 200,
+      "schema": "guide-cms-session-response.schema.json"
+    },
+    {
+      "id": "guide-unlinked-sign-in",
+      "operation": "guide-cms-sign-in",
+      "status": 200,
+      "schema": "guide-cms-session-response.schema.json"
+    },
+    {
+      "id": "guide-portal-unlinked",
+      "operation": "guide-me",
+      "status": 403,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "guide-portal-session",
+      "operation": "guide-cms-token-check",
+      "status": 200,
+      "schema": "guide-cms-token-response.schema.json"
+    },
+    {
+      "id": "guide-portal-profile",
+      "operation": "guide-me",
+      "status": 200,
+      "schema": "guide-portal-profile.schema.json"
+    },
+    {
+      "id": "guide-portal-create-tour",
+      "operation": "guide-tour-create",
+      "status": 201,
+      "schema": "guide-tour.schema.json"
+    },
+    {
+      "id": "guide-portal-view-tour",
+      "operation": "guide-tour",
+      "status": 200,
+      "schema": "guide-tour.schema.json"
+    },
+    {
+      "id": "guide-portal-edit-tour-put",
+      "operation": "guide-tour-edit-put",
+      "status": 200,
+      "schema": "guide-tour.schema.json"
+    },
+    {
+      "id": "guide-portal-commission-history",
+      "operation": "guide-commission-list",
+      "status": 200,
+      "schema": "guide-commission-list.schema.json"
+    },
+    {
+      "id": "guide-portal-slot-create",
+      "operation": "guide-slot-create",
+      "status": 201,
+      "schema": "guide-slot.schema.json"
+    },
+    {
+      "id": "guide-portal-slot-list",
+      "operation": "guide-slot-list",
+      "status": 200,
+      "schema": "guide-slot-list.schema.json"
+    },
+    {
+      "id": "guide-portal-slot-edit-put",
+      "operation": "guide-slot-edit-put",
+      "status": 200,
+      "schema": "guide-slot.schema.json"
+    },
+    {
+      "id": "guide-portal-slot-delete",
+      "operation": "guide-slot-delete",
+      "status": 200,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "guide-portal-new-availability",
+      "operation": "guide-availability-create",
+      "status": 201,
+      "schema": "guide-availability.schema.json"
+    },
+    {
+      "id": "guide-portal-availability-list",
+      "operation": "guide-availability-list",
+      "status": 200,
+      "schema": "guide-availability-list.schema.json"
+    },
+    {
+      "id": "guide-portal-edit-availability-put",
+      "operation": "guide-availability-edit-put",
+      "status": 200,
+      "schema": "guide-availability.schema.json"
+    },
+    {
+      "id": "guide-portal-delete-availability",
+      "operation": "guide-availability-delete",
+      "status": 200,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "guide-portal-delete-tour",
+      "operation": "guide-tour-delete",
+      "status": 200,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "guide-portal-notifications",
+      "operation": "guide-notifications",
+      "status": 200,
+      "schema": "guide-notifications.schema.json"
+    },
+    {
+      "id": "guide-portal-notify-read",
+      "operation": "guide-notifications-read",
+      "status": 200,
+      "schema": "guide-notification-read.schema.json"
+    },
+    {
+      "id": "guide-portal-notify-read-all",
+      "operation": "guide-notifications-read-all",
+      "status": 200,
+      "schema": "guide-notification-read-all.schema.json"
+    },
+    {
+      "id": "guide-portal-assignments",
+      "operation": "guide-assignments",
+      "status": 200,
+      "schema": "guide-assignment-list.schema.json"
+    },
+    {
+      "id": "guide-portal-assignment",
+      "operation": "guide-assignment",
+      "status": 200,
+      "schema": "guide-assignment.schema.json"
+    },
+    {
+      "id": "guide-portal-assignment-reject",
+      "operation": "guide-assignment-reject",
+      "status": 200,
+      "schema": "guide-assignment.schema.json"
+    },
+    {
+      "id": "guide-portal-bookings",
+      "operation": "guide-bookings",
+      "status": 200,
+      "schema": "guide-booking-page.schema.json"
+    },
+    {
+      "id": "guide-portal-booking",
+      "operation": "guide-booking",
+      "status": 200,
+      "schema": "guide-booking-detail.schema.json"
+    },
+    {
+      "id": "guide-directory-profile",
+      "operation": "tour-guide-detail",
+      "status": 200,
+      "schema": "tour-guide-catalogue-detail.schema.json"
+    },
+    {
+      "id": "guide-tourism-profile",
+      "operation": "tourism-guide-detail",
+      "status": 200,
+      "schema": "tourism-public-guide.schema.json"
+    },
+    {
+      "id": "guide-portal-sign-out",
+      "operation": "guide-cms-sign-out",
+      "status": 200,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "guide-portal-token-revoked",
+      "operation": "guide-cms-token-check",
+      "status": 401,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "legacy-sections",
+      "operation": "legacy-sections",
+      "status": 200,
+      "schema": "legacy-sections.schema.json"
+    },
+    {
+      "id": "legacy-section-detail",
+      "operation": "legacy-section-detail",
+      "status": 200,
+      "schema": "legacy-section-item.schema.json"
+    },
+    {
+      "id": "legacy-article-detail",
+      "operation": "article-detail",
+      "status": 200,
+      "schema": "article-detail.schema.json"
+    },
+    {
+      "id": "publication-media-filename",
+      "operation": "publication-media-filename",
+      "status": 200,
+      "schema": null
+    },
+    {
+      "id": "publication-media",
+      "operation": "publication-media",
+      "status": 200,
+      "schema": null
+    },
+    {
+      "id": "published-page-navigation",
+      "operation": "public-pages-navigation",
+      "status": 200,
+      "schema": "public-pages-navigation-response.schema.json"
+    },
+    {
+      "id": "published-page-resolver",
+      "operation": "page-resolver",
+      "status": 200,
+      "schema": "published-page.schema.json"
+    },
+    {
+      "id": "published-page-preview",
+      "operation": "page-preview",
+      "status": 200,
+      "schema": "page-preview.schema.json"
+    },
+    {
+      "id": "legacy-support-settings",
+      "operation": "support-settings",
+      "status": 200,
+      "schema": "support-settings-response.schema.json"
+    },
+    {
+      "id": "cms-map-testimonial-view",
+      "operation": "testimonials-view",
+      "status": 200,
+      "schema": "site-articles-view.schema.json"
+    },
+    {
+      "id": "cms-map-activity-detail",
+      "operation": "activities-detail",
+      "status": 200,
+      "schema": "site-articles-detail.schema.json"
+    },
+    {
+      "id": "legacy-audio-published-list",
+      "operation": "audios",
+      "status": 200,
+      "schema": "audios-response.schema.json"
+    },
+    {
+      "id": "legacy-audio-detail",
+      "operation": "legacy-audio-detail",
+      "status": 200,
+      "schema": "legacy-audio-detail.schema.json"
+    },
+    {
+      "id": "legacy-gallery-published-list",
+      "operation": "galleries",
+      "status": 200,
+      "schema": "galleries-response.schema.json"
+    },
+    {
+      "id": "legacy-gallery-detail",
+      "operation": "legacy-gallery-detail",
+      "status": 200,
+      "schema": "legacy-gallery-detail.schema.json"
+    },
+    {
+      "id": "legacy-visual-published-list",
+      "operation": "visuals",
+      "status": 200,
+      "schema": "visuals-response.schema.json"
+    },
+    {
+      "id": "legacy-visual-detail",
+      "operation": "legacy-visual-detail",
+      "status": 200,
+      "schema": "legacy-visual-detail.schema.json"
+    },
+    {
+      "id": "legacy-issue-published-list",
+      "operation": "issues",
+      "status": 200,
+      "schema": "issues-response.schema.json"
+    },
+    {
+      "id": "legacy-issue-draft-hidden",
+      "operation": "issue-detail",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "legacy-issue-archived-hidden",
+      "operation": "issue-detail",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "legacy-issue-unscheduled-hidden",
+      "operation": "issue-detail",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "legacy-issue-scheduled-hidden",
+      "operation": "issue-detail",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "issue-detail",
+      "operation": "issue-detail",
+      "status": 200,
+      "schema": "issue-detail.schema.json"
+    },
+    {
+      "id": "legacy-profile-sign-in",
+      "operation": "guide-cms-sign-in",
+      "status": 200,
+      "schema": "guide-cms-session-response.schema.json"
+    },
+    {
+      "id": "legacy-self-profile",
+      "operation": "legacy-profile",
+      "status": 200,
+      "schema": "legacy-user-profile.schema.json"
+    },
+    {
+      "id": "legacy-self-profile-update",
+      "operation": "legacy-profile-update",
+      "status": 200,
+      "schema": "legacy-user-updated.schema.json"
+    },
+    {
+      "id": "legacy-feedback-submit",
+      "operation": "legacy-feedback-submit",
+      "status": 201,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "platform-rating-aggregate",
+      "operation": "platform-rating",
+      "status": 200,
+      "schema": "platform-rating-response.schema.json"
+    },
+    {
+      "id": "platform-rating-submit",
+      "operation": "platform-rating-submit",
+      "status": 200,
+      "schema": "platform-rating-response.schema.json"
+    },
+    {
+      "id": "platform-rating-repeat",
+      "operation": "platform-rating-submit",
+      "status": 429,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "facility-statistics",
+      "operation": "facility-statistics",
+      "status": 200,
+      "schema": "facility-statistics.schema.json"
+    },
+    {
+      "id": "generic-documents-index",
+      "operation": "documents-index",
+      "status": 200,
+      "schema": "documents-index.schema.json"
+    },
+    {
+      "id": "generic-document-detail",
+      "operation": "document-detail",
+      "status": 200,
+      "schema": "document-detail.schema.json"
+    },
+    {
+      "id": "generic-document-download",
+      "operation": "document-register-download",
+      "status": 200,
+      "schema": "document-download-result.schema.json"
+    },
+    {
+      "id": "site-closed",
+      "operation": "site-status",
+      "status": 200,
+      "schema": "site-status-response.schema.json"
+    },
+    {
+      "id": "intake-closed",
+      "operation": "support-availability",
+      "status": 200,
+      "schema": "support-availability-response.schema.json"
+    },
+    {
+      "id": "support-closed",
+      "operation": "support-individual",
+      "status": 403,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "news-disabled",
+      "operation": "news-list",
+      "status": 403,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "modules-disabled",
+      "operation": "dashboard-modules",
+      "status": 200,
+      "schema": "dashboard-modules-response.schema.json"
+    },
+    {
+      "id": "identity-fallback",
+      "operation": "site-identity",
+      "status": 200,
+      "schema": "site-identity-response.schema.json"
+    },
+    {
+      "id": "support-bahrain-individual-missing-file",
+      "operation": "support-individual",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "support-bahrain-individual-submit",
+      "operation": "support-individual",
+      "status": 201,
+      "schema": "support-individual-response.schema.json"
+    },
+    {
+      "id": "support-bahrain-individual-status",
+      "operation": "support-individual-track",
+      "status": 200,
+      "schema": "support-tracking-response.schema.json"
+    },
+    {
+      "id": "support-bahrain-individual-invalid-track",
+      "operation": "support-individual-track",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "support-bahrain-institutional-missing-file",
+      "operation": "support-institution",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "support-bahrain-institutional-omitted-whatsapp",
+      "operation": "support-institution",
+      "status": 201,
+      "schema": "support-institutional-response.schema.json"
+    },
+    {
+      "id": "support-bahrain-institutional-submit",
+      "operation": "support-institution",
+      "status": 201,
+      "schema": "support-institutional-response.schema.json"
+    },
+    {
+      "id": "support-bahrain-institutional-status",
+      "operation": "support-institutional-track",
+      "status": 200,
+      "schema": "support-tracking-response.schema.json"
+    },
+    {
+      "id": "support-bahrain-institutional-invalid-track",
+      "operation": "support-institutional-track",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "support-bahrain-individual-prefill",
+      "operation": "beneficiary-prefill",
+      "status": 200,
+      "schema": "support-prefill-response.schema.json"
+    },
+    {
+      "id": "support-bahrain-individual-prefill-mismatch",
+      "operation": "beneficiary-prefill",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "support-bahrain-institutional-prefill",
+      "operation": "beneficiary-prefill",
+      "status": 200,
+      "schema": "support-prefill-response.schema.json"
+    },
+    {
+      "id": "support-bahrain-institutional-prefill-mismatch",
+      "operation": "beneficiary-prefill",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "support-bahrain-receipt-capability",
+      "operation": "support-individual-track",
+      "status": 200,
+      "schema": "support-tracking-response.schema.json"
+    },
+    {
+      "id": "support-bahrain-receipt-download",
+      "operation": "support-operation-receipt",
+      "status": 200,
+      "schema": null
+    },
+    {
+      "id": "support-bahrain-receipt-invalid",
+      "operation": "support-operation-receipt",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "support-bahrain-workflow-upload",
+      "operation": "support-workflow-upload",
+      "status": 200,
+      "schema": "support-workflow-result.schema.json"
+    },
+    {
+      "id": "support-bahrain-intake-closed",
+      "operation": "support-institution",
+      "status": 403,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "support-bahrain-prefill-closed",
+      "operation": "beneficiary-prefill",
+      "status": 403,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "support-legacy-individual-missing-file",
+      "operation": "support-individual",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "support-legacy-individual-submit",
+      "operation": "support-individual",
+      "status": 201,
+      "schema": "support-individual-response.schema.json"
+    },
+    {
+      "id": "support-legacy-individual-status",
+      "operation": "support-individual-track",
+      "status": 200,
+      "schema": "support-tracking-response.schema.json"
+    },
+    {
+      "id": "support-legacy-individual-invalid-track",
+      "operation": "support-individual-track",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "support-legacy-institutional-missing-file",
+      "operation": "support-institution",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "support-legacy-institutional-omitted-whatsapp-required",
+      "operation": "support-institution",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "support-legacy-institutional-submit",
+      "operation": "support-institution",
+      "status": 201,
+      "schema": "support-institutional-response.schema.json"
+    },
+    {
+      "id": "support-legacy-institutional-status",
+      "operation": "support-institutional-track",
+      "status": 200,
+      "schema": "support-tracking-response.schema.json"
+    },
+    {
+      "id": "support-legacy-institutional-invalid-track",
+      "operation": "support-institutional-track",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "support-legacy-workflow-upload",
+      "operation": "support-workflow-upload",
+      "status": 200,
+      "schema": "support-workflow-result.schema.json"
+    },
+    {
+      "id": "support-legacy-intake-closed",
+      "operation": "support-institution",
+      "status": 403,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "support-binqasim-individual-missing-file",
+      "operation": "support-individual",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "support-binqasim-individual-submit",
+      "operation": "support-individual",
+      "status": 201,
+      "schema": "support-individual-response.schema.json"
+    },
+    {
+      "id": "support-binqasim-individual-status",
+      "operation": "support-individual-track",
+      "status": 200,
+      "schema": "support-tracking-response.schema.json"
+    },
+    {
+      "id": "support-binqasim-individual-invalid-track",
+      "operation": "support-individual-track",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "support-binqasim-institutional-missing-file",
+      "operation": "support-institution",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "support-binqasim-institutional-omitted-whatsapp-required",
+      "operation": "support-institution",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "support-binqasim-institutional-submit",
+      "operation": "support-institution",
+      "status": 201,
+      "schema": "support-institutional-response.schema.json"
+    },
+    {
+      "id": "support-binqasim-institutional-status",
+      "operation": "support-institutional-track",
+      "status": 200,
+      "schema": "support-tracking-response.schema.json"
+    },
+    {
+      "id": "support-binqasim-institutional-invalid-track",
+      "operation": "support-institutional-track",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "support-binqasim-workflow-upload",
+      "operation": "support-workflow-upload",
+      "status": 200,
+      "schema": "support-workflow-result.schema.json"
+    },
+    {
+      "id": "support-binqasim-intake-closed",
+      "operation": "support-institution",
+      "status": 403,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "support-touristmecca-individual-missing-file",
+      "operation": "support-individual",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "support-touristmecca-individual-submit",
+      "operation": "support-individual",
+      "status": 201,
+      "schema": "support-individual-response.schema.json"
+    },
+    {
+      "id": "support-touristmecca-individual-status",
+      "operation": "support-individual-track",
+      "status": 200,
+      "schema": "support-tracking-response.schema.json"
+    },
+    {
+      "id": "support-touristmecca-individual-invalid-track",
+      "operation": "support-individual-track",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "support-touristmecca-institutional-missing-file",
+      "operation": "support-institution",
+      "status": 422,
+      "schema": "validation-response.schema.json"
+    },
+    {
+      "id": "support-touristmecca-institutional-submit",
+      "operation": "support-institution",
+      "status": 201,
+      "schema": "support-institutional-response.schema.json"
+    },
+    {
+      "id": "support-touristmecca-institutional-status",
+      "operation": "support-institutional-track",
+      "status": 200,
+      "schema": "support-tracking-response.schema.json"
+    },
+    {
+      "id": "support-touristmecca-institutional-invalid-track",
+      "operation": "support-institutional-track",
+      "status": 404,
+      "schema": "message-response.schema.json"
+    },
+    {
+      "id": "support-touristmecca-workflow-upload",
+      "operation": "support-workflow-upload",
+      "status": 200,
+      "schema": "support-workflow-result.schema.json"
+    },
+    {
+      "id": "support-touristmecca-intake-closed",
+      "operation": "support-institution",
+      "status": 403,
+      "schema": "message-response.schema.json"
+    }
+  ]
+}

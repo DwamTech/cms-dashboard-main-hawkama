@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Beneficiary prefill request",
+  "type": "object",
+  "properties": {
+    "phone": {
+      "type": "string"
+    },
+    "identifier": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "phone",
+    "identifier"
+  ],
+  "additionalProperties": false
+}

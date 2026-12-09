@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "$ref": "donation-public-models.schema.json#/$defs/project"
+    }
+  },
+  "required": [
+    "data"
+  ]
+}

@@ -1,0 +1,37 @@
+.header,
+.row,
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.65rem 1rem;
+}
+.header p,
+.row p {
+  margin-block: 0.25rem 0;
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+}
+.body,
+.message {
+  margin-block-start: 0.85rem;
+}
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.row {
+  padding-block: 0.65rem;
+  border-block-end: 1px solid var(--color-border);
+}
+.link {
+  color: var(--color-primary);
+  font-weight: 700;
+  text-underline-offset: 0.18em;
+  overflow-wrap: anywhere;
+}
+.pagination {
+  margin-block-start: 0.75rem;
+}

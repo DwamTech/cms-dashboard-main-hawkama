@@ -1,0 +1,241 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Site articles detail",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "is_pinned": {
+          "type": "boolean"
+        },
+        "content_type": {
+          "enum": [
+            "news",
+            "testimonial",
+            "activity"
+          ]
+        },
+        "slug": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "excerpt": {
+          "type": "string"
+        },
+        "featured_image_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "date_label": {
+          "type": "string"
+        },
+        "reading_minutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "reading_time_label": {
+          "type": "string"
+        },
+        "views_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "content": {
+          "type": "string"
+        },
+        "author_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "media": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "integer"
+              },
+              "type": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              },
+              "original_name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "mime_type": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "size": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "sort_order": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "id",
+              "type",
+              "url",
+              "original_name",
+              "mime_type",
+              "size",
+              "sort_order"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "gallery_images": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "integer"
+              },
+              "url": {
+                "type": "string"
+              },
+              "alt": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "url",
+              "alt"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "published_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "content_type",
+        "slug",
+        "title",
+        "category",
+        "excerpt",
+        "featured_image_url",
+        "date_label",
+        "reading_minutes",
+        "reading_time_label",
+        "views_count",
+        "content",
+        "author_name",
+        "media",
+        "gallery_images",
+        "keywords",
+        "published_at"
+      ],
+      "additionalProperties": false
+    },
+    "related_articles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "is_pinned": {
+            "type": "boolean"
+          },
+          "content_type": {
+            "enum": [
+              "news",
+              "testimonial",
+              "activity"
+            ]
+          },
+          "slug": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "excerpt": {
+            "type": "string"
+          },
+          "featured_image_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "date_label": {
+            "type": "string"
+          },
+          "reading_minutes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "reading_time_label": {
+            "type": "string"
+          },
+          "views_count": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "content_type",
+          "slug",
+          "title",
+          "category",
+          "excerpt",
+          "featured_image_url",
+          "date_label",
+          "reading_minutes",
+          "reading_time_label",
+          "views_count"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "data",
+    "related_articles"
+  ],
+  "additionalProperties": false
+}

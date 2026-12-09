@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "national_id": {
+      "type": "string",
+      "pattern": "^[0-9]{10}$"
+    },
+    "birth_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Must be before today"
+    },
+    "gender": {
+      "enum": [
+        "male",
+        "female"
+      ]
+    },
+    "phone": {
+      "type": "string",
+      "pattern": "^\\+?[0-9]+$",
+      "description": "Tourist Mecca requires 05 followed by eight digits"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "maxLength": 255
+    },
+    "account_username": {
+      "type": "string",
+      "minLength": 4,
+      "maxLength": 50,
+      "pattern": "^[A-Za-z0-9._-]+$"
+    },
+    "password": {
+      "type": "string",
+      "minLength": 8,
+      "description": "Requires at least one letter and one number"
+    },
+    "password_confirmation": {
+      "type": "string",
+      "minLength": 8,
+      "description": "Must equal password"
+    },
+    "accepted_terms": {
+      "enum": [
+        true,
+        1,
+        "1",
+        "yes",
+        "on",
+        "true"
+      ]
+    },
+    "nationality": {
+      "type": "string",
+      "maxLength": 100
+    },
+    "social_status": {
+      "type": "string",
+      "maxLength": 100,
+      "description": "Tourist Mecca: single, married, divorced, widowed"
+    },
+    "blood_type": {
+      "enum": [
+        "A+",
+        "A-",
+        "B+",
+        "B-",
+        "AB+",
+        "AB-",
+        "O+",
+        "O-"
+      ]
+    },
+    "emergency_phone": {
+      "type": "string",
+      "pattern": "^\\+?[0-9]+$",
+      "description": "Tourist Mecca requires 05 followed by eight digits"
+    },
+    "region": {
+      "type": "string",
+      "maxLength": 100
+    },
+    "city": {
+      "type": "string",
+      "maxLength": 100
+    },
+    "identity_image": {
+      "type": "string",
+      "format": "binary",
+      "description": "JPG, JPEG, PNG or WebP, up to 5120 KiB"
+    },
+    "personal_photo": {
+      "type": "string",
+      "format": "binary",
+      "description": "JPG, JPEG, PNG or WebP, up to 5120 KiB"
+    }
+  },
+  "required": [
+    "full_name",
+    "national_id",
+    "birth_date",
+    "gender",
+    "phone",
+    "email",
+    "account_username",
+    "password",
+    "password_confirmation",
+    "accepted_terms",
+    "nationality",
+    "social_status",
+    "blood_type",
+    "emergency_phone",
+    "region",
+    "city",
+    "identity_image",
+    "personal_photo"
+  ],
+  "additionalProperties": false
+}

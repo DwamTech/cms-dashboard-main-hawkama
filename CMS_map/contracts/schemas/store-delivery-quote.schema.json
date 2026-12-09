@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "available": {
+          "const": true
+        },
+        "zone_id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "zone_name": {
+          "type": "string"
+        },
+        "shipping_amount": {
+          "type": "string",
+          "pattern": "^-?[0-9]+\\.[0-9]{2}$"
+        },
+        "free_shipping_threshold": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^-?[0-9]+\\.[0-9]{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "qualifies_for_free_shipping": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "available",
+        "zone_id",
+        "zone_name",
+        "shipping_amount",
+        "free_shipping_threshold",
+        "qualifies_for_free_shipping"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ]
+}

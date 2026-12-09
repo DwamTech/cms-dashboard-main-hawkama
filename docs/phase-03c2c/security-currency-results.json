@@ -1,0 +1,40 @@
+{
+  "topology": "Real Laravel + isolated SQLite",
+  "passed": true,
+  "checks": [
+    {
+      "width": 1440,
+      "currency": "missing",
+      "foreign_origin_status": 403
+    },
+    {
+      "width": 1440,
+      "currency": "mismatch",
+      "foreign_origin_status": 403
+    },
+    {
+      "width": 390,
+      "currency": "missing",
+      "foreign_origin_status": 403
+    },
+    {
+      "width": 390,
+      "currency": "mismatch",
+      "foreign_origin_status": 403
+    },
+    {
+      "case": "actual persisted Sanctum token expiry redirects authenticated Dashboard session to login"
+    },
+    {
+      "case": "SQLite persisted id above JS safe integer serializes exact decimal string; independent synthetic financial states",
+      "id": "9007199254740993"
+    }
+  ],
+  "screenshots": [
+    "1440-currency-missing.png",
+    "1440-currency-mismatch.png",
+    "390-currency-missing.png",
+    "390-currency-mismatch.png",
+    "390-expired-laravel-token.png"
+  ]
+}

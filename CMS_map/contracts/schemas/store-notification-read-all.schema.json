@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "updated": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "updated"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ]
+}

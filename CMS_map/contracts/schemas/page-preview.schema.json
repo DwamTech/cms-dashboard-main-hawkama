@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[^/].*$"
+        },
+        "title": {
+          "type": "string"
+        },
+        "content": {
+          "$ref": "published-content-components.schema.json"
+        },
+        "seo": {
+          "description": "Editor-provided JSON metadata. The Backend supports both associative and list PHP arrays and does not normalize SEO keys in Pages.",
+          "anyOf": [
+            {
+              "type": "object"
+            },
+            {
+              "type": "array"
+            }
+          ]
+        },
+        "media": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "integer"
+              },
+              "type": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              },
+              "mime_type": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "size": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "type",
+              "url",
+              "mime_type",
+              "name",
+              "size"
+            ],
+            "additionalProperties": false
+          },
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^[1-9][0-9]*$"
+          }
+        },
+        "is_preview": {
+          "enum": [
+            true
+          ]
+        }
+      },
+      "required": [
+        "path",
+        "title",
+        "content",
+        "seo",
+        "media",
+        "is_preview"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ]
+}

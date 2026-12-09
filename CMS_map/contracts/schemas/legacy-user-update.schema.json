@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "type": "string",
+      "maxLength": 1048576
+    },
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "current_password": {
+      "type": "string"
+    },
+    "new_password": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 8
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "new_password_confirmation": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 8
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [],
+  "dependentRequired": {
+    "new_password": [
+      "current_password",
+      "new_password_confirmation"
+    ]
+  }
+}

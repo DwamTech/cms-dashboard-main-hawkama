@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testcase name="all eleven billing fields are required, including floor, apartment and explicit country" time="0.003025" classname="test" file="D:\Code\Donations\donations-frontend\tests\billing-flow.test.mjs"/>
+	<testcase name="billing normalizes whitespace, phone digits and country case without invented identity/address" time="0.000374" classname="test" file="D:\Code\Donations\donations-frontend\tests\billing-flow.test.mjs"/>
+	<testcase name="field lengths mirror request/DTO maxima and count Unicode characters" time="0.000595" classname="test" file="D:\Code\Donations\donations-frontend\tests\billing-flow.test.mjs"/>
+	<testcase name="placeholder values, control characters and invalid Unicode are rejected" time="0.001197" classname="test" file="D:\Code\Donations\donations-frontend\tests\billing-flow.test.mjs"/>
+	<testcase name="billing email and phone are validated beyond the request's string rules" time="0.000347" classname="test" file="D:\Code\Donations\donations-frontend\tests\billing-flow.test.mjs"/>
+	<testcase name="billing country follows the DTO's EG-only contract, not the broader discovery country list" time="0.000310" classname="test" file="D:\Code\Donations\donations-frontend\tests\billing-flow.test.mjs"/>
+	<testcase name="validated donor contact is reused without splitting names or selecting a country" time="0.001191" classname="test" file="D:\Code\Donations\donations-frontend\tests\billing-flow.test.mjs"/>
+	<testcase name="back/forward retains drafts and updates untouched contact while preserving billing edits, including clearing" time="0.000776" classname="test" file="D:\Code\Donations\donations-frontend\tests\billing-flow.test.mjs"/>
+	<testcase name="final review requires valid donor and billing data and keeps their contact separate" time="0.001072" classname="test" file="D:\Code\Donations\donations-frontend\tests\billing-flow.test.mjs"/>
+	<testcase name="both edit actions invalidate final review and amount edits require a fresh review" time="0.000668" classname="test" file="D:\Code\Donations\donations-frontend\tests\billing-flow.test.mjs"/>
+	<testcase name="duplicate navigation cannot skip billing or double-advance review" time="0.000253" classname="test" file="D:\Code\Donations\donations-frontend\tests\billing-flow.test.mjs"/>
+	<testcase name="real billing markup has Arabic labels, required fields, empty country selection and no native PII serialization" time="0.014856" classname="test" file="D:\Code\Donations\donations-frontend\tests\billing-flow.test.mjs"/>
+	<testcase name="real final review renders billing and donation facts with separate local edit buttons and escaped address text" time="0.025762" classname="test" file="D:\Code\Donations\donations-frontend\tests\billing-flow.test.mjs"/>
+	<testcase name="financial activation fails closed without every explicit environment approval and configuration" time="0.004633" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="snapshot explicitly maps canonical major units and eleven billing fields with separate secure UUID-v4 keys" time="0.002390" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="changed unsent review gets a fresh operation identity; invalid donors, billing and Egypt-only country cannot submit" time="0.000638" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="four-stage orchestration sends exact relative routes, browser credentials and distinct operation headers" time="0.004651" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="double clicks share one in-flight operation" time="0.001165" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="confirmed rejection permits an identical-key intent retry including a valid 200 replay envelope" time="0.001579" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="payment unavailable retry retains immutable billing/key and never recreates confirmed intent or reservation" time="0.000961" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="intent: ambiguous disconnect stops without duplicate operations or a redirect" time="0.000342" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="intent: malformed success requires attention and never advances" time="0.000391" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="reserve: ambiguous disconnect stops without duplicate operations or a redirect" time="0.000392" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="reserve: malformed success requires attention and never advances" time="0.002418" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="payment: ambiguous disconnect stops without duplicate operations or a redirect" time="0.000360" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="payment: malformed success requires attention and never advances" time="0.000378" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="checkout: ambiguous disconnect stops without duplicate operations or a redirect" time="0.000574" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="checkout: malformed success requires attention and never advances" time="0.000491" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="actual abort timeout during payment needs attention because guest capability may have been consumed" time="0.032363" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="capacity conflict and concealed capability denial never imply project deletion or payment success" time="0.002759" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="invalid billing, expired authority and conflict responses stop payment without checkout" time="0.000825" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="explicit reservation conflict retries only that same donation and does not invent capacity" time="0.000504" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="expired reservation prevents payment and malformed error HTML cannot authorize retries" time="0.000502" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="intent mismatches including unsafe integer money cannot advance to reservation" time="0.000696" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="hosted checkout requires an exact approved HTTPS host, no credentials and a future expiry" time="0.000546" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="unapproved checkout response never navigates after payment creation" time="0.000376" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="disabled real review has no submission action; started review disables both edit buttons and avoids false creation claims" time="0.022237" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="transaction modules never persist, inspect cookies, log payloads or infer return status" time="0.001787" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="isolated HTTP mock sequence exercises transport and simulated cookie delivery without a financial proxy" time="0.054282" classname="test" file="D:\Code\Donations\donations-frontend\tests\checkout.test.mjs"/>
+	<testcase name="money preserves backend precision for EGP, JPY, KWD, BHD and fallback" time="0.025979" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="large string integers remain exact; unsafe JSON numbers fail" time="0.002351" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="real resource shape includes nullable category fields and media" time="0.001272" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="Laravel null category relationships render in mixed lists and detail without changing the response" time="0.001038" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="null category support still rejects missing or malformed categories and unsafe finances" time="0.001357" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="malformed data and imprecise money fail without inventing zero values" time="0.000613" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="empty pages and out-of-range source progress are preserved" time="0.000227" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="country input follows the backend ISO registry and normalizes case" time="0.018405" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="category IDs remain exact positive backend bigint identifiers" time="0.000484" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="combined filters survive pagination and URL roundtrip" time="0.000718" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="filter changes and individual removal reset page and preserve remaining state" time="0.001720" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="malformed pages, repeated filters and unsupported parameters normalize safely" time="0.000478" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="all supported descending sort keys are forwarded, other keys are not" time="0.001992" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="detail identifiers are bounded positive numeric IDs, not UUIDs/slugs/references" time="0.000268" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="detail envelopes use the same strict project validation with nullable media" time="0.000578" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="media URLs reject executable schemes, protocol-relative URLs, credentials and backslashes" time="0.000551" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="gallery retains resource order and removes only unusable image URLs" time="0.000265" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="native video requires an approved browser MIME and a safe actual URL" time="0.000202" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="dates omit invalid values; metadata summarizes real text without markup" time="0.007719" classname="test" file="D:\Code\Donations\donations-frontend\tests\contracts.test.mjs"/>
+	<testcase name="major-unit strings convert exactly with backend currency precision" time="0.001454" classname="test" file="D:\Code\Donations\donations-frontend\tests\guest-draft.test.mjs"/>
+	<testcase name="Arabic, Persian and Latin numerals have unambiguous exact normalization" time="0.000225" classname="test" file="D:\Code\Donations\donations-frontend\tests\guest-draft.test.mjs"/>
+	<testcase name="zero, negatives, excess precision, ambiguous separators and exponent notation fail without rounding" time="0.000193" classname="test" file="D:\Code\Donations\donations-frontend\tests\guest-draft.test.mjs"/>
+	<testcase name="large amounts preserve exactness and respect technical or supplied lower ceilings" time="0.000136" classname="test" file="D:\Code\Donations\donations-frontend\tests\guest-draft.test.mjs"/>
+	<testcase name="guest requirements map to their own fields and preserve supported anonymity" time="0.000517" classname="test" file="D:\Code\Donations\donations-frontend\tests\guest-draft.test.mjs"/>
+	<testcase name="review and edit use the same in-memory reducer as the real component" time="0.000268" classname="test" file="D:\Code\Donations\donations-frontend\tests\guest-draft.test.mjs"/>
+	<testcase name="real initial React form has labeled controls and cannot natively serialize guest data" time="0.007535" classname="test" file="D:\Code\Donations\donations-frontend\tests\guest-draft.test.mjs"/>
+	<testcase name="donation entry contains no network, storage, capability, analytics or logging operations" time="0.004151" classname="test" file="D:\Code\Donations\donations-frontend\tests\guest-draft.test.mjs"/>
+	<testcase name="neutral return is a server-only page with no request state, status transport or financial orchestration" time="0.005657" classname="test" file="D:\Code\Donations\donations-frontend\tests\payment-return.test.mjs"/>
+	<testcase name="capture removes the fragment before explicit exchange, repeated effects preserve pending authority and state hides secrets" time="0.008819" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-exchange.test.mjs"/>
+	<testcase name="cleanup failure, missing and invalid fragments never permit network actions" time="0.000705" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-exchange.test.mjs"/>
+	<testcase name="double clicks, repeated effects and new hashes cannot repeat an in-flight or consumed exchange" time="0.001148" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-exchange.test.mjs"/>
+	<testcase name="unsent fragment replacement discards old credentials while a new page cannot restore a cleared fragment" time="0.000653" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-exchange.test.mjs"/>
+	<testcase name="receipt UUID parser follows canonical backend route syntax, supports multiple versions and rejects token substitution" time="0.000557" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-exchange.test.mjs"/>
+	<testcase name="missing or malformed success locator becomes uncertain and never offers PDF or retries" time="0.001905" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-exchange.test.mjs"/>
+	<testcase name="concealed, expired, used and unavailable exchange responses are sanitized and terminal for the token" time="0.002789" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-exchange.test.mjs"/>
+	<testcase name="disconnect, malformed JSON, unexpected status and timeout after possible consumption never retry" time="0.029725" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-exchange.test.mjs"/>
+	<testcase name="only the validated response UUID forms the protected GET, with no secret or automatic download" time="0.004243" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-exchange.test.mjs"/>
+	<testcase name="protected access denial removes the download action without re-exchanging or inferring nonexistence" time="0.001137" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-exchange.test.mjs"/>
+	<testcase name="download outage, throttling and invalid PDF permit only explicit protected GET retries" time="0.003753" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-exchange.test.mjs"/>
+	<testcase name="PDF validation requires private/no-store attachment headers, signature and bounded size" time="0.011546" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-exchange.test.mjs"/>
+	<testcase name="PDF object URLs are revoked after dispatch, replacement, failed click and unmount disposal" time="0.028186" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-exchange.test.mjs"/>
+	<testcase name="unmount disposal clears pending authority, aborts work and suppresses late PDF/state delivery" time="0.000587" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-exchange.test.mjs"/>
+	<testcase name="loopback recovery exchange and PDF require simulated scope/capability cookies and reject replay/cross-receipt access" time="0.079057" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-exchange.test.mjs"/>
+	<testcase name="request validation requires the exact receipt-number/email fields with verified length bounds" time="0.002254" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-recovery.test.mjs"/>
+	<testcase name="request transport maps only allowed JSON fields, relative paths and browser credentials" time="0.003307" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-recovery.test.mjs"/>
+	<testcase name="invalid requests never send and repeated clicks cannot enqueue another email request" time="0.000568" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-recovery.test.mjs"/>
+	<testcase name="202 remains non-enumerating regardless of server message content" time="0.001919" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-recovery.test.mjs"/>
+	<testcase name="validation, throttling and unavailable errors are sanitized and need manual resubmission" time="0.003009" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-recovery.test.mjs"/>
+	<testcase name="malformed or lost responses never claim email delivery and never retry automatically" time="0.000915" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-recovery.test.mjs"/>
+	<testcase name="actual request timeout becomes uncertain without another send" time="0.024042" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-recovery.test.mjs"/>
+	<testcase name="factory-shaped fragments parse exact token fields without inventing a receipt UUID" time="0.000769" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-recovery.test.mjs"/>
+	<testcase name="missing, malformed, duplicate, conflicting and extra fragment parameters are rejected" time="0.000436" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-recovery.test.mjs"/>
+	<testcase name="fragment capture cleans the URL before validation, exposes only status and survives repeated effects" time="0.000650" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-recovery.test.mjs"/>
+	<testcase name="real SSR form cannot natively serialize PII and landing renders no credentials or exchange/download actions" time="0.009301" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-recovery.test.mjs"/>
+	<testcase name="receipt feature never persists/logs PII or capabilities, polls status or bypasses authorization" time="0.002151" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-recovery.test.mjs"/>
+	<testcase name="isolated HTTP recovery-request transport uses a fixed path and no personal-data URL" time="0.034396" classname="test" file="D:\Code\Donations\donations-frontend\tests\receipt-recovery.test.mjs"/>
+	<testcase name="public guidance describes local review and disabled payment with functional receipt navigation" time="0.016738" classname="test" file="D:\Code\Donations\donations-frontend\tests\seo.test.mjs"/>
+	<testcase name="public origin accepts only configured HTTP(S) origins without credentials or extra URL components" time="0.000479" classname="test" file="D:\Code\Donations\donations-frontend\tests\seo.test.mjs"/>
+	<testcase name="sitemap fails closed without public origin and degrades to public editorial paths on outage" time="0.002082" classname="test" file="D:\Code\Donations\donations-frontend\tests\seo.test.mjs"/>
+	<testcase name="sitemap bounds and deduplicates public numeric IDs without leaking project payload or workflow URLs" time="0.000880" classname="test" file="D:\Code\Donations\donations-frontend\tests\seo.test.mjs"/>
+	<!-- tests 99 -->
+	<!-- suites 0 -->
+	<!-- pass 99 -->
+	<!-- fail 0 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 0 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 716.9382 -->
+</testsuites>

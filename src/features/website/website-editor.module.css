@@ -1,0 +1,410 @@
+.page {
+  max-width: 1400px;
+  margin: auto;
+  color: var(--color-text);
+  display: grid;
+  gap: 24px;
+  min-width: 0;
+}
+.header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 32px;
+  border-radius: 24px;
+  background: linear-gradient(
+    120deg,
+    var(--color-teal),
+    var(--color-dark-green)
+  );
+  color: white;
+  overflow: hidden;
+}
+.header::after {
+  content: "";
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  border: 1px solid color-mix(in srgb, var(--color-gold) 14.51%, transparent);
+  border-radius: 50%;
+  inset-inline-end: -100px;
+  top: -125px;
+  box-shadow: 0 0 0 38px color-mix(in srgb, var(--color-gold) 3.14%, transparent);
+  pointer-events: none;
+}
+.header h1 {
+  margin: 8px 0 12px;
+  font-size: clamp(25px, 3vw, 34px);
+  line-height: 1.5;
+}
+.header p {
+  margin: 0;
+  line-height: 1.9;
+  font-size: 13px;
+  color: #d6e6df;
+}
+.header p:first-child {
+  color: var(--color-gold);
+  font-size: 12px;
+  font-weight: 700;
+}
+.header > :last-child {
+  flex-shrink: 0;
+  z-index: 1;
+}
+.modules {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 14px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  border-radius: 16px;
+}
+.modules a {
+  padding: 9px 13px;
+  border-radius: 9px;
+  background: var(--color-surface-muted);
+  color: var(--color-text);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.modules a:hover {
+  background: var(--color-primary-soft);
+  color: var(--color-green);
+}
+.workspace {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+}
+.sidebar {
+  min-width: 0;
+  position: sticky;
+  top: 16px;
+  padding: 20px 12px 12px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+}
+.sidebarTitle {
+  margin: 0 8px 6px;
+  font-size: 15px;
+  font-weight: 700;
+}
+.sidebarHint {
+  margin: 0 8px 20px;
+  font-size: 11px;
+  line-height: 1.8;
+  color: var(--color-text-muted);
+}
+.sectionNav {
+  display: grid;
+  gap: 5px;
+}
+.sectionNav button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px;
+  width: 100%;
+  border: 0;
+  border-radius: 10px;
+  text-align: start;
+  background: transparent;
+  color: var(--color-text-muted);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.sectionNav small {
+  min-width: 26px;
+  padding: 2px 5px;
+  border-radius: 6px;
+  background: var(--color-background);
+  text-align: center;
+  font-size: 10px;
+}
+.sectionNav button:hover {
+  background: var(--color-surface-muted);
+}
+.sectionNav button[aria-pressed="true"] {
+  background: var(--color-primary-soft);
+  color: var(--color-green);
+  box-shadow: inset -3px 0 var(--color-green);
+}
+.sectionNav button[aria-pressed="true"] small {
+  background: var(--color-surface);
+}
+.editor {
+  min-width: 0;
+}
+.editorHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.editorHead h2 {
+  font-size: 21px;
+  margin: 0 0 5px;
+}
+.editorHead p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+.search {
+  display: grid;
+  gap: 6px;
+  width: min(100%, 320px);
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+.search input,
+.field :is(input:not([type="file"]), textarea) {
+  display: block;
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.8;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+.search input:focus,
+.field :is(input, textarea):focus {
+  outline: none;
+  border-color: var(--color-green);
+  box-shadow: 0 0 0 3px var(--color-primary-soft);
+}
+.fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+.field {
+  min-width: 0;
+  display: grid;
+  gap: 12px;
+  padding: 22px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  border-radius: 16px;
+  overflow-wrap: anywhere;
+}
+.field.changed {
+  border-color: color-mix(in srgb, var(--color-gold) 75%, var(--color-border));
+}
+.wide {
+  grid-column: 1 / -1;
+}
+.fieldMeta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  font-size: 10px;
+  color: var(--color-text-muted);
+}
+.fieldMeta > span:first-child {
+  margin-inline-end: auto;
+}
+.fieldMeta > span:last-of-type {
+  background: var(--color-background);
+  padding: 3px 8px;
+  border-radius: 5px;
+}
+.fieldMeta b {
+  color: var(--color-brown);
+  font-weight: 600;
+}
+.field > label {
+  line-height: 1.9;
+  font-size: 13px;
+  font-weight: 600;
+}
+.field textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+.mediaField > input {
+  font-size: 11px !important;
+}
+.mediaPreview {
+  min-height: 150px;
+  display: grid;
+  place-items: center;
+  background: var(--color-surface-muted);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  padding: 10px;
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+.preview {
+  display: block;
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+.upload {
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  border: 1px dashed var(--color-border);
+  border-radius: 10px;
+  background: var(--color-surface-muted);
+}
+.upload input {
+  width: 100%;
+  min-width: 0;
+  color: var(--color-text-muted);
+  font: inherit;
+  font-size: 11px;
+}
+.upload input::file-selector-button {
+  padding: 7px 10px;
+  margin-inline-end: 8px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background: var(--color-surface);
+  color: var(--color-green);
+  font: inherit;
+  cursor: pointer;
+}
+.saveBar {
+  position: sticky;
+  bottom: 12px;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  background: var(--color-surface);
+  box-shadow: 0 8px 35px #10231f12;
+}
+.saveBar strong {
+  font-size: 13px;
+}
+.saveBar p {
+  margin: 5px 0 0;
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+.success,
+.error,
+.empty {
+  padding: 20px;
+  border-radius: 12px;
+  margin: 0;
+  line-height: 1.9;
+}
+.success {
+  background: var(--color-success-surface);
+  color: var(--color-success);
+  border: 1px solid color-mix(in srgb, var(--color-success) 25%, transparent);
+}
+.error {
+  background: var(--color-danger-surface);
+  color: var(--color-danger-foreground);
+}
+.empty {
+  text-align: center;
+  background: var(--color-surface);
+  border: 1px dashed var(--color-border);
+  padding-block: 60px;
+}
+.empty p {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+.page button:focus-visible,
+.page a:focus-visible {
+  outline: 2px solid var(--color-green);
+  outline-offset: 3px;
+}
+@media (max-width: 1100px) {
+  .workspace {
+    grid-template-columns: 185px minmax(0, 1fr);
+    gap: 16px;
+  }
+  .fields {
+    grid-template-columns: 1fr;
+  }
+  .header {
+    padding: 24px;
+  }
+}
+@media (max-width: 700px) {
+  .page {
+    gap: 16px;
+  }
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+    border-radius: 18px;
+    padding: 22px;
+  }
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+  .sidebar {
+    position: static;
+    padding: 14px;
+  }
+  .sidebarHint {
+    margin-bottom: 10px;
+  }
+  .sectionNav {
+    display: flex;
+    overflow-x: auto;
+    padding-block: 4px;
+  }
+  .sectionNav button {
+    width: auto;
+    flex-shrink: 0;
+  }
+  .sectionNav small {
+    display: none;
+  }
+  .editorHead {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .search {
+    width: 100%;
+  }
+  .field {
+    padding: 17px;
+  }
+  .saveBar {
+    bottom: 6px;
+    padding: 14px;
+  }
+  .saveBar p {
+    max-width: 180px;
+    line-height: 1.8;
+  }
+  .saveBar > button {
+    flex-shrink: 0;
+  }
+}

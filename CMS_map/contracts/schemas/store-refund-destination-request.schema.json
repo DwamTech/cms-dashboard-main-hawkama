@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "preferred_method": {
+      "enum": [
+        "bank_transfer",
+        "cash"
+      ]
+    },
+    "account_holder_name": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 255
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "bank_name": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 255
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "iban": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 100
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "account_number": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 100
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "customer_note": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 1000
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "preferred_method"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "preferred_method": {
+            "const": "bank_transfer"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "account_holder_name",
+          "bank_name"
+        ],
+        "properties": {
+          "account_holder_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "bank_name": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "anyOf": [
+          {
+            "required": [
+              "iban"
+            ],
+            "properties": {
+              "iban": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          {
+            "required": [
+              "account_number"
+            ],
+            "properties": {
+              "account_number": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

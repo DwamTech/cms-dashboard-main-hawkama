@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "integer"
+      },
+      "guide": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "name"
+        ],
+        "additionalProperties": false
+      },
+      "starts_at": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "ends_at": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "capacity": {
+        "type": "integer"
+      },
+      "booked_seats": {
+        "type": "integer"
+      },
+      "available_seats": {
+        "type": "integer"
+      },
+      "is_full": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "id",
+      "guide",
+      "starts_at",
+      "ends_at",
+      "capacity",
+      "booked_seats",
+      "available_seats",
+      "is_full"
+    ],
+    "additionalProperties": false
+  }
+}

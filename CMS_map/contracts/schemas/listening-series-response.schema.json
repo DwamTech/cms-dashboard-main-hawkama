@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Listening series response",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "slug": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "short_title": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "period_label": {
+            "type": "string"
+          },
+          "visual_variant": {
+            "enum": [
+              "gold",
+              "sage",
+              "clay",
+              "bronze",
+              "slate"
+            ]
+          },
+          "sessions_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "first_session_slug": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "views_count": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "slug",
+          "title",
+          "short_title",
+          "category",
+          "description",
+          "period_label",
+          "visual_variant",
+          "sessions_count",
+          "first_session_slug",
+          "views_count"
+        ]
+      }
+    },
+    "links": {
+      "type": "object",
+      "properties": {
+        "first": {
+          "type": "string"
+        },
+        "last": {
+          "type": "string"
+        },
+        "prev": {},
+        "next": {}
+      },
+      "required": [
+        "first",
+        "last",
+        "prev",
+        "next"
+      ],
+      "additionalProperties": true
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "current_page": {
+          "type": "integer"
+        },
+        "from": {},
+        "last_page": {
+          "type": "integer"
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "url": {},
+              "label": {
+                "type": "string"
+              },
+              "page": {},
+              "active": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "url",
+              "label",
+              "page",
+              "active"
+            ],
+            "additionalProperties": true
+          }
+        },
+        "path": {
+          "type": "string"
+        },
+        "per_page": {
+          "type": "integer"
+        },
+        "to": {},
+        "total": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "current_page",
+        "from",
+        "last_page",
+        "links",
+        "path",
+        "per_page",
+        "to",
+        "total"
+      ],
+      "additionalProperties": true
+    },
+    "filter_options": {
+      "type": "object",
+      "properties": {
+        "categories": {
+          "type": "array"
+        }
+      },
+      "required": [
+        "categories"
+      ],
+      "additionalProperties": true
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "total_series": {
+          "type": "integer"
+        },
+        "total_sessions": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "total_series",
+        "total_sessions"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "data",
+    "links",
+    "meta",
+    "filter_options",
+    "stats"
+  ],
+  "additionalProperties": true
+}

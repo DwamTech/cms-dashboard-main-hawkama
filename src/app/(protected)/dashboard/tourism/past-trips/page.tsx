@@ -1,0 +1,1 @@
+import{PastTripsList}from"@/features/tourism/presentation/past-trips-list";import{requireDashboardPermission}from"@/server/dal/app-auth-guards";export default async function Page(){await requireDashboardPermission("tourism.past_trips.manage");return <PastTripsList/>}

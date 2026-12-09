@@ -1,0 +1,12 @@
+{
+  "topology": "Real Laravel + isolated SQLite; corrected public production build",
+  "passed": true,
+  "screenshots": [
+    "1440-corrected-public-page1.png",
+    "1440-corrected-public-page2.png",
+    "1440-real-storage-cover.png",
+    "390-corrected-public-page1.png",
+    "390-corrected-public-page2.png",
+    "390-real-storage-cover.png"
+  ]
+}

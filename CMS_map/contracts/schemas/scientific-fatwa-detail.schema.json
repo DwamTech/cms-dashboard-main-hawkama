@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "slug": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "category_id": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "date_label": {
+          "type": "string"
+        },
+        "is_featured": {
+          "type": "boolean"
+        },
+        "published_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "views_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "question": {
+          "type": "string"
+        },
+        "answer": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "is_listed": {
+          "type": "boolean"
+        },
+        "public_url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "slug",
+        "title",
+        "category",
+        "category_id",
+        "date_label",
+        "is_featured",
+        "published_at",
+        "views_count",
+        "question",
+        "answer",
+        "sources",
+        "keywords",
+        "is_listed",
+        "public_url"
+      ]
+    },
+    "related": {
+      "type": "array",
+      "items": {
+        "$ref": "scientific-fatwa-card.schema.json"
+      }
+    }
+  },
+  "required": [
+    "data",
+    "related"
+  ]
+}

@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {spawnSync} from 'node:child_process';
+import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url),ts=require('D:/Code/Donations/donations-frontend/node_modules/typescript');
+const out=path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Z]:)/,'$1'));
+const original=spawnSync('git',['-c','safe.directory=D:/Code/Donations/donations-frontend','-C','D:/Code/Donations/donations-frontend','show','HEAD:src/features/projects/data/contract.ts'],{encoding:'utf8'});assert.equal(original.status,0);
+const load=async source=>import('data:text/javascript;base64,'+Buffer.from(ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ESNext,target:ts.ScriptTarget.ES2020}}).outputText).toString('base64'));
+const before=await load(original.stdout),after=await load(fs.readFileSync('D:/Code/Donations/donations-frontend/src/features/projects/data/contract.ts','utf8'));
+const response=await fetch('http://127.0.0.1:3380/api/donation-projects?per_page=12');assert.equal(response.status,200);const payload=await response.json();const uncategorized=payload.data.find(p=>p.category===null);assert(uncategorized);assert.throws(()=>before.parseProjectPage(payload));const parsed=after.parseProjectPage(payload);assert.deepEqual(parsed.data.find(p=>p.id===uncategorized.id).category,{id:null,name:null,slug:null});
+for(let i=0;i<payload.data.length;i++)for(const key of ['target_amount_minor','collected_amount_minor','remaining_amount_minor','currency','progress_percent'])assert.equal(parsed.data[i][key],payload.data[i][key]);
+const page=await fetch('http://127.0.0.1:3382/projects');const html=await page.text();assert.equal(page.status,200);assert(html.includes(uncategorized.title));
+fs.writeFileSync(path.join(out,'category-contract-results.json'),JSON.stringify({topology:'Real Laravel + isolated SQLite',passed:true,upstream_status:response.status,upstream_path:'/api/donation-projects',uncategorized_project_id:uncategorized.id,actual_category:null,original_parser_rejected_actual_response:true,corrected_parser_accepted:true,financial_fields_unchanged:true,corrected_public_html_includes_uncategorized_project:true},null,2));console.log('Actual nullable-category contract reproduced before correction and verified after correction');

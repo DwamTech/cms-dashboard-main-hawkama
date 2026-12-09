@@ -1,0 +1,313 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "reference": {
+          "type": "string",
+          "pattern": "^DON-[A-Z0-9]+$"
+        },
+        "amount_minor": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "amount_minor_exact": {
+          "type": "string",
+          "pattern": "^[0-9]+$"
+        },
+        "currency": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "reservation_state": {
+          "type": "string"
+        },
+        "created_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "is_public_anonymous": {
+          "type": "boolean"
+        },
+        "is_general": {
+          "type": "boolean"
+        },
+        "payment_status": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "checkout": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "state": {
+              "enum": [
+                "unavailable",
+                "requires_review",
+                "completed",
+                "awaiting_confirmation",
+                "processing",
+                "expired",
+                "not_ready",
+                "project_unavailable",
+                "insufficient_time",
+                "resumable"
+              ]
+            },
+            "can_resume": {
+              "type": "boolean"
+            },
+            "can_start_new": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "state",
+            "can_resume",
+            "can_start_new"
+          ]
+        },
+        "project": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "reference": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "cover_image": {
+                  "anyOf": [
+                    {
+                      "$ref": "donation-public-models.schema.json#/$defs/media"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "reference",
+                "title",
+                "cover_image"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "refunded_amount_minor": {
+          "type": "string",
+          "pattern": "^[0-9]+$"
+        },
+        "receipts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "uuid": {
+                "type": "string",
+                "format": "uuid"
+              },
+              "number": {
+                "type": "string"
+              },
+              "generation_status": {
+                "type": "string"
+              },
+              "issued_at": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "uuid",
+              "number",
+              "generation_status",
+              "issued_at"
+            ]
+          }
+        }
+      },
+      "required": [
+        "id",
+        "reference",
+        "amount_minor",
+        "amount_minor_exact",
+        "currency",
+        "status",
+        "reservation_state",
+        "created_at",
+        "is_public_anonymous",
+        "is_general",
+        "payment_status",
+        "checkout",
+        "project",
+        "refunded_amount_minor",
+        "receipts"
+      ]
+    },
+    "checkout_review": {
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "billing": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "first_name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120
+                },
+                "last_name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120
+                },
+                "phone_number": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 32,
+                  "pattern": "^\\+?[0-9][0-9\\s\\-()]{5,31}$"
+                },
+                "email": {
+                  "type": "string",
+                  "format": "email",
+                  "maxLength": 255
+                },
+                "street": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 255
+                },
+                "building": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100
+                },
+                "floor": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 50
+                },
+                "apartment": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 50
+                },
+                "city": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120
+                },
+                "state": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 120
+                },
+                "country": {
+                  "enum": [
+                    "EG",
+                    "eg",
+                    "Eg",
+                    "eG"
+                  ]
+                }
+              },
+              "required": [
+                "first_name",
+                "last_name",
+                "phone_number",
+                "email",
+                "street",
+                "building",
+                "floor",
+                "apartment",
+                "city",
+                "state",
+                "country"
+              ]
+            },
+            "can_continue": {
+              "type": "boolean"
+            },
+            "state": {
+              "enum": [
+                "unavailable",
+                "requires_review",
+                "completed",
+                "awaiting_confirmation",
+                "processing",
+                "expired",
+                "not_ready",
+                "project_unavailable",
+                "insufficient_time",
+                "resumable"
+              ]
+            },
+            "stage": {
+              "const": "checkout"
+            }
+          },
+          "required": [
+            "billing",
+            "can_continue",
+            "state",
+            "stage"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "data",
+    "checkout_review"
+  ]
+}

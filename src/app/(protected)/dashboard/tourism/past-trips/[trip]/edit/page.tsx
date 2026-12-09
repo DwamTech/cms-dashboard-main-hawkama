@@ -1,0 +1,1 @@
+import{PastTripForm}from"@/features/tourism/presentation/past-trip-view";import{requireDashboardPermission}from"@/server/dal/app-auth-guards";export default async function Page({params}:{params:Promise<{trip:string}>}){await requireDashboardPermission("tourism.past_trips.manage");return <PastTripForm id={(await params).trip}/>}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "partnerships": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "publications": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "institutions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "individuals": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "partnerships",
+        "publications",
+        "institutions",
+        "individuals"
+      ]
+    }
+  },
+  "required": [
+    "data"
+  ]
+}

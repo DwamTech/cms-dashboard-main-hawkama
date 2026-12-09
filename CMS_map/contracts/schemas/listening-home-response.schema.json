@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Listening home response",
+  "type": "object",
+  "properties": {
+    "data": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "slug": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "short_title": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "period_label": {
+            "type": "string"
+          },
+          "visual_variant": {
+            "enum": [
+              "gold",
+              "sage",
+              "clay",
+              "bronze",
+              "slate"
+            ]
+          },
+          "sessions_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "first_session_slug": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "views_count": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "slug",
+          "title",
+          "short_title",
+          "category",
+          "description",
+          "period_label",
+          "visual_variant",
+          "sessions_count",
+          "first_session_slug",
+          "views_count"
+        ]
+      }
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "total_series": {
+          "type": "integer"
+        },
+        "total_sessions": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "total_series",
+        "total_sessions"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "required": [
+    "data",
+    "stats"
+  ],
+  "additionalProperties": true
+}

@@ -1,0 +1,112 @@
+{
+  "categories": {
+    "operational": {
+      "total": 16,
+      "documented": 0,
+      "excluded": 16,
+      "gap": 0
+    },
+    "administrative": {
+      "total": 759,
+      "documented": 0,
+      "excluded": 759,
+      "gap": 0
+    },
+    "authenticated-customer": {
+      "total": 100,
+      "documented": 92,
+      "excluded": 8,
+      "gap": 0
+    },
+    "anonymous-read": {
+      "total": 134,
+      "documented": 134,
+      "excluded": 0,
+      "gap": 0
+    },
+    "customer-authentication": {
+      "total": 6,
+      "documented": 3,
+      "excluded": 3,
+      "gap": 0
+    },
+    "anonymous-submission": {
+      "total": 33,
+      "documented": 33,
+      "excluded": 0,
+      "gap": 0
+    },
+    "conditional": {
+      "total": 19,
+      "documented": 19,
+      "excluded": 0,
+      "gap": 0
+    },
+    "server-bff": {
+      "total": 6,
+      "documented": 6,
+      "excluded": 0,
+      "gap": 0
+    }
+  },
+  "totals": {
+    "total": 1073,
+    "documented": 287,
+    "excluded": 786,
+    "gap": 0
+  },
+  "operations": 290,
+  "runtimeOperations": 230,
+  "runtimeSuccessfulProjections": 209,
+  "scenarios": 370,
+  "sourceOnly": 3,
+  "sourceOnlyOperations": [
+    "library-subject-index-lookup",
+    "library-subject-index-word",
+    "scientific-video-series-list"
+  ],
+  "runtimeErrorOnly": [
+    "seo-meta",
+    "store-online-order",
+    "store-online-checkout",
+    "store-credit-note",
+    "store-credit-note-download",
+    "store-order-cancel",
+    "donor-checkout",
+    "donation-receipt-exchange",
+    "donation-receipt"
+  ],
+  "runtimeBinarySuccesses": 11,
+  "priorPaymentOperations": 2,
+  "featureEvidence": {
+    "existing-feature-test": {
+      "cases": 136,
+      "operations": 135
+    },
+    "fake-provider": {
+      "cases": 11,
+      "operations": 3
+    },
+    "synthetic-settlement-and-mail": {
+      "cases": 8,
+      "operations": 10
+    },
+    "mock-provider-http": {
+      "cases": 9,
+      "operations": 2
+    },
+    "existing-service-test": {
+      "cases": 2,
+      "operations": 1
+    }
+  },
+  "depths": {
+    "projected-response": 270,
+    "bibliographic-projection": 2,
+    "closed-envelope": 2,
+    "profile-contract": 3,
+    "default-profile": 1,
+    "source-profile": 4,
+    "source-projection": 8
+  }
+}

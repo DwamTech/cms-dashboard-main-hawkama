@@ -1,0 +1,30 @@
+.stack,
+.fields,
+.item {
+  display: grid;
+  gap: var(--space-4);
+  min-inline-size: 0;
+}
+.fields {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: var(--space-4);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.caption {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.stack img {
+  max-inline-size: 100%;
+  object-fit: contain;
+}

@@ -1,0 +1,149 @@
+.gallery {
+  display: grid;
+  gap: 1.5rem;
+  min-inline-size: 0;
+}
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.heading h2 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+.heading p {
+  color: var(--color-text-muted);
+  margin: 0.5rem 0 0;
+  font-size: 0.875rem;
+}
+.images {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.images figure,
+.videos figure {
+  margin: 0;
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  overflow: hidden;
+  min-inline-size: 0;
+  background: #f6f8f5;
+}
+.images .featured {
+  grid-column: 1/-1;
+}
+.preview {
+  display: block;
+  inline-size: 100%;
+  position: relative;
+  padding: 0;
+  border: 0;
+  background: #edf1ec;
+  cursor: zoom-in;
+}
+.preview:focus-visible {
+  outline: 3px solid #25715a;
+  outline-offset: -3px;
+}
+.preview img {
+  display: block;
+  inline-size: 100%;
+  block-size: 210px;
+  object-fit: contain;
+}
+.featured .preview img {
+  block-size: 360px;
+}
+.zoom {
+  position: absolute;
+  inset-inline-end: 0.75rem;
+  inset-block-end: 0.75rem;
+  background: #143e36e6;
+  color: #fff;
+  padding: 0.3rem 0.7rem;
+  border-radius: 0.5rem;
+  font-size: 0.75rem;
+}
+.images figcaption,
+.videos figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 1rem;
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+.empty {
+  border: 1px dashed #c6d5c9;
+  border-radius: 1rem;
+  background: #f7faf7;
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+}
+.empty p {
+  margin: 0.6rem 0 0;
+  color: var(--color-text-muted);
+}
+.unavailable {
+  display: grid;
+  place-items: center;
+  min-block-size: 210px;
+  padding: 2rem;
+  line-height: 1.9;
+}
+.videos > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.videos video {
+  display: block;
+  inline-size: 100%;
+  max-block-size: 340px;
+  background: #14251f;
+}
+.videos a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lightbox {
+  display: grid;
+  gap: 1rem;
+}
+.lightbox img {
+  inline-size: 100%;
+  block-size: auto;
+  max-block-size: 65vh;
+  object-fit: contain;
+}
+.lightbox a {
+  justify-self: start;
+}
+@media (max-width: 700px) {
+  .images {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .featured .preview img {
+    block-size: 250px;
+  }
+  .preview img {
+    block-size: 170px;
+  }
+  .videos > div {
+    grid-template-columns: 1fr;
+  }
+  .heading > a {
+    inline-size: 100%;
+  }
+}
+@media (max-width: 420px) {
+  .images {
+    grid-template-columns: 1fr;
+  }
+}

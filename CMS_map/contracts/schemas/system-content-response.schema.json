@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "System content response",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "key": {
+          "type": "string"
+        },
+        "content": {
+          "type": "string"
+        },
+        "exists": {
+          "const": false
+        }
+      },
+      "required": [
+        "key",
+        "content",
+        "exists"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "key": {
+          "enum": [
+            "about_waqf",
+            "masaref_alre3"
+          ]
+        },
+        "content": {
+          "type": "string"
+        },
+        "id": {
+          "type": "integer"
+        },
+        "created_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "updated_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "key",
+        "content",
+        "id",
+        "created_at",
+        "updated_at"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}
